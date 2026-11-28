@@ -1,40 +1,35 @@
 {
   "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "Analysis of historical performance indicates that deep relationship dynamics, specifically husband-wife complexities, significantly outperform general shayari or family relationship videos. Videos focusing on marital understanding (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' and 'पत्नी की ये बात हर पति को समझनी चाहिए') achieved nearly 1,700+ views, whereas poetry, single-perspective heartbreak, or secondary family members received notably lower traction.",
+  "overall_summary": "The channel shows clear outlier performance in husband-wife and relationship dynamic topics, outperforming general family or raw shayari formats significantly. High engagement is driven by relatable couple dynamics.",
   "winning_patterns": [
     {
-      "pattern": "Marital/Relationship Reality Checks",
-      "evidence": "Video 'my5mP9feI7s' (1,770 views) and 'or5gtaBpRVY' (1,679 views) focused on husband-wife dynamics and shared emotional realizations.",
-      "action": "Double down on core relationship and marriage dynamics instead of broad heartbreak or family tropes."
-    },
-    {
-      "pattern": "Actionable Empathy Hooks",
-      "evidence": "Titles framing a common psychological realization or unsaid truth (e.g., NO5fdHLxFL4 with 393 views) perform better than generic sad quotes.",
-      "action": "Use conversational, realization-based hooks that make the viewer pause and reflect on their partner."
+      "pattern": "Husband-Wife Relationship Realities",
+      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,679 views) drastically outperformed all other content.",
+      "action": "Double down on domestic relationship complexities, unsaid expectations between partners, and everyday emotional disconnects."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Sad Shayari & Poetry",
-      "evidence": "Videos like 'YdWh4cDOE64' (21 views) and 'jfmMztnam_A' (19 views) generated negligible interest.",
-      "action": "Avoid purely poetic or overly dramatic single-line poetry; ground the emotion in realistic daily scenarios."
+      "pattern": "Generic Poetry or Heavy Philosophical Shayari",
+      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received only 21 views.",
+      "action": "Avoid abstract, overly poetic, or bitter quotes; focus instead on grounded, observable everyday situations."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "नजरअंदाज होना",
-    "hook_style": "conversational realization",
+    "emotion": "Bittersweet realization",
+    "hook_style": "Observation-based direct question about silent fights",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A husband noticing how his wife stopped complaining about little things, realizing too late that silence in a marriage isn't peace, it's detachment.",
-    "opening_direction": "जब पत्नी शिकायत करना बंद कर दे, तो समझ लेना...",
-    "twist_direction": "शिकायतें खत्म होने का मतलब प्यार बढ़ना नहीं, उम्मीद टूटना होता है।",
+    "concept": "A couple sitting in absolute silence after a minor argument, where the husband wants to apologize but the ego stops him, realizing too late that silence is louder than words.",
+    "opening_direction": "Start with a relatable visual and audio cue of two people in the same room not looking at each other.",
+    "twist_direction": "Reveal that the fight wasn't about who was right, but about who would break the silence first.",
     "duration_seconds": 35,
-    "posting_window": "07:00 AM - 09:00 AM",
-    "reason": "Aligns with the proven high-performing husband-wife relationship category while testing a nuanced emotional twist on marital silence."
+    "posting_window": "07:00 PM - 09:00 PM IST",
+    "reason": "Aligns with the proven high-performing husband-wife relationship niche while leveraging prime evening relaxation viewing time."
   },
-  "experiment": "Testing if deep emotional detachment in marriage performs better than direct conflict or communication advice.",
-  "updated_at": "2026-11-28T13:26:10.482789+00:00",
+  "experiment": "Testing if narrowing down from general marriage topics to specific micro-moments of post-fight silence increases comment interaction.",
+  "updated_at": "2026-11-28T21:13:04.768217+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-11-28T13:26:13.038583+00:00"
+  "generated_at": "2026-11-28T21:13:06.766641+00:00"
 }
