@@ -1,45 +1,40 @@
 {
   "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "Analysis of historical performance shows clear audience preference for domestic and relationship dynamics, specifically husband-wife interactions, which generated outlier views (1.7k+ views). Broad philosophical sad shayari or niche family roles underperformed, proving that grounded, everyday relationship friction resonates best.",
+  "overall_summary": "Analysis of historical performance shows clear audience preference for nuanced relationship dynamics and husband-wife emotional realism (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1,770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1,679 views). General family member tropes like mothers and fathers also perform moderately well, whereas pure abstract shayari underperforms significantly.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relatable Dynamics",
-      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,679 views) massively outperformed all other topics.",
-      "action": "Double down on marriage and long-term relationship realities, conflicts, and unspoken emotional burdens."
+      "pattern": "Husband-Wife Relationship Realism",
+      "evidence": "Videos focusing on post-marriage dynamics ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?', 'पत्नी की ये बात हर पति को समझनी चाहिए') achieved the highest views on the channel (1,600+ to 1,700+ views).",
+      "action": "Prioritize deep-dive narrative scenarios exploring unspoken tensions and evolving love in modern marriages."
     },
     {
-      "pattern": "Direct, Empathetic Address to Common Pain Points",
-      "evidence": "'Har Baar Sorry Bolne Wala Galat Nahi Hota' achieved solid engagement (393 views) compared to generic shayari.",
-      "action": "Focus hooks on universal relationship compromises rather than abstract heartbreak."
+      "pattern": "Core Relatable Family Figures",
+      "evidence": "Content touching on parents (Maa and Papa) secures steady baseline engagement (140-260 views).",
+      "action": "Continue utilizing family-centric emotional anchors for mid-tier reliable reach."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract or Pure Sad Shayari",
-      "evidence": "'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received only 21 views.",
-      "action": "Avoid overly poetic, dramatic, or bitter shayari; ground the emotion in recognizable daily actions."
-    },
-    {
-      "pattern": "Under-explored Family Members",
-      "evidence": "The first upload for 'Sister' got 19 views, though a later repost hit 140. Overall, sibling content lags significantly behind romantic/marital relationships.",
-      "action": "Keep family content minimal unless tied to a strong universal emotional conflict."
+      "pattern": "Abstract or Pure Shayari Format",
+      "evidence": "Video 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' generated only 21 views, showing low appetite for direct heavy poetic rants without a situational hook.",
+      "action": "Avoid abstract poetic statements; always ground emotional delivery inside a concrete everyday situation."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "नजरअंदाजी और घुटन (Neglect and suffocation in long-term love)",
-    "hook_style": "Observation-based reality check",
+    "emotion": "अधूरापन और अपनापन",
+    "hook_style": "situational curiosity",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A couple sitting in absolute silence after years of marriage, where comfort has quietly morphed into emotional distance.",
-    "opening_direction": "शुरुआत इस बात से हो कि 'लड़ाई होना तो आम बात है, असली डर तब शुरू होता है जब बात होना बंद हो जाए।'",
-    "twist_direction": "अंत में ये अहसास दिलाना कि जब इंसान शिकायत करना छोड़ दे, तो समझो उसने रिश्ता छोड़ दिया है।",
+    "concept": "A husband notices his wife's silence late at night while folding clothes, realizing that sometimes a relationship doesn't break from fights, but from unexpressed daily exhaustion.",
+    "opening_direction": "रात के 2 बजे जब घर शांत होता है, तब सिर्फ घड़ियाँ नहीं चलतीं, कुछ पुरानी शिकायतें भी जाग जाती हैं।",
+    "twist_direction": "वो जो तुमसे कहती है 'मुझे कुछ नहीं कहना', असल में वो हार मान चुकी होती है कि तुम कभी समझोगे।",
     "duration_seconds": 35,
     "posting_window": "01:00 PM - 03:00 PM",
-    "reason": "Matches the proven high-performing husband-wife relationship narrative arc that historically brought the highest views and engagement on the channel."
+    "reason": "Capitalizes on the proven high-performing husband-wife relationship and late-night reflection niche while adhering to the simple-to-twist relatable narrative structure."
   },
-  "experiment": "Testing if shifting the husband-wife dynamic from direct advice ('wife ki ye baat samajhiye') to silent emotional observation improves retention and comments.",
-  "updated_at": "2026-11-29T10:51:10.872401+00:00",
+  "experiment": "Testing if pairing a late-night overthinking theme with a core husband-wife relationship dynamic can replicate the 1,500+ view success of previous marital relationship shorts.",
+  "updated_at": "2026-11-29T19:29:12.071188+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-11-29T10:51:14.303806+00:00"
+  "generated_at": "2026-11-29T19:29:14.765034+00:00"
 }
