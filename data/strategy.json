@@ -1,45 +1,45 @@
 {
   "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "Analysis of the historical performance data clearly shows that broad relationship dynamics, particularly husband-wife and complex emotional realities ('रिश्ते', 'ओवरथिंकिंग'), significantly outperform general family or generic shayari videos. Specifically, videos focusing on marital understanding (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' and 'पत्नी की ये बात हर पति को समझनी चाहिए') achieved the highest view counts (1,770 and 1,679 views), whereas niche family segments or generic sad shayari underperformed heavily. Confidence is moderate due to a limited sample size.",
+  "overall_summary": "Analysis of historical performance shows clear audience preference for domestic and relationship dynamics, specifically husband-wife interactions, which generated outlier views (1.7k+ views). Broad philosophical sad shayari or niche family roles underperformed, proving that grounded, everyday relationship friction resonates best.",
   "winning_patterns": [
     {
-      "pattern": "Marital/Couple Dynamics Focus",
-      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,679 views) massively outperformed all other content.",
-      "action": "Double down on husband-wife relationship realities, unspoken compromises, and post-marriage emotional shifts."
+      "pattern": "Husband-Wife Relatable Dynamics",
+      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,679 views) massively outperformed all other topics.",
+      "action": "Double down on marriage and long-term relationship realities, conflicts, and unspoken emotional burdens."
     },
     {
-      "pattern": "Relatable Behavioral Reality over Generic Shayari",
-      "evidence": "Videos addressing specific everyday psychology (e.g., 'Har Baar Sorry Bolne Wala Galat Nahi Hota' with 393 views) performed better than purely poetic content like 'जिस दिन सच लिखूंगा' (21 views).",
-      "action": "Frame hooks around universal relationship behaviors and mutual misunderstandings rather than abstract sadness."
+      "pattern": "Direct, Empathetic Address to Common Pain Points",
+      "evidence": "'Har Baar Sorry Bolne Wala Galat Nahi Hota' achieved solid engagement (393 views) compared to generic shayari.",
+      "action": "Focus hooks on universal relationship compromises rather than abstract heartbreak."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Sad Shayari & Abstract Poetry",
-      "evidence": "'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा 💔' received only 21 views.",
-      "action": "Avoid overly dramatic, poetic, or cryptic phrasing; ground the content in everyday realistic situations."
+      "pattern": "Abstract or Pure Sad Shayari",
+      "evidence": "'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received only 21 views.",
+      "action": "Avoid overly poetic, dramatic, or bitter shayari; ground the emotion in recognizable daily actions."
     },
     {
-      "pattern": "Under-optimized Niche Family Segments",
-      "evidence": "Videos specifically centered on siblings ('बहन सिर्फ घर की रौनक होती है' at 19 and 140 views) struggled to capture broad traction compared to couple dynamics.",
-      "action": "Keep family themes broad or pivot them strictly toward core relational maturity."
+      "pattern": "Under-explored Family Members",
+      "evidence": "The first upload for 'Sister' got 19 views, though a later repost hit 140. Overall, sibling content lags significantly behind romantic/marital relationships.",
+      "action": "Keep family content minimal unless tied to a strong universal emotional conflict."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "अधूरी मोहब्बत / समझदारी",
-    "hook_style": "Behavioral observation about modern silent treatment in relationships",
+    "emotion": "नजरअंदाजी और घुटन (Neglect and suffocation in long-term love)",
+    "hook_style": "Observation-based reality check",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A realization that the scariest part of a long-term relationship isn't fighting, but the silence when both stop trying to prove who is right.",
-    "opening_direction": "जब घर आकर दोनों फोन देखने लगें और बातें खत्म हो जाएं...",
-    "twist_direction": "दूरियां तब नहीं बढ़तीं जब लड़ाई होती है, दूरियां तब बढ़ती हैं जब कोई समझाना छोड़ देता है।",
+    "concept": "A couple sitting in absolute silence after years of marriage, where comfort has quietly morphed into emotional distance.",
+    "opening_direction": "शुरुआत इस बात से हो कि 'लड़ाई होना तो आम बात है, असली डर तब शुरू होता है जब बात होना बंद हो जाए।'",
+    "twist_direction": "अंत में ये अहसास दिलाना कि जब इंसान शिकायत करना छोड़ दे, तो समझो उसने रिश्ता छोड़ दिया है।",
     "duration_seconds": 35,
-    "posting_window": "13:00 - 14:00 (Early afternoon slot following the successful high-performer timing pattern)",
-    "reason": "Leverages the proven high-performing 'relationship reality' theme seen in the top husband-wife and apology videos, focusing on emotional maturity rather than generic heartbreak."
+    "posting_window": "01:00 PM - 03:00 PM",
+    "reason": "Matches the proven high-performing husband-wife relationship narrative arc that historically brought the highest views and engagement on the channel."
   },
-  "experiment": "Testing if a nuanced psychological observation about relationship silence converts engagement similarly to direct marriage-focused content.",
-  "updated_at": "2026-11-29T02:26:58.636745+00:00",
+  "experiment": "Testing if shifting the husband-wife dynamic from direct advice ('wife ki ye baat samajhiye') to silent emotional observation improves retention and comments.",
+  "updated_at": "2026-11-29T10:51:10.872401+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-11-29T02:27:01.336463+00:00"
+  "generated_at": "2026-11-29T10:51:14.303806+00:00"
 }
