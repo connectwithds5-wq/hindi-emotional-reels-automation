@@ -1,35 +1,45 @@
 {
   "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "The channel shows clear outlier performance in husband-wife and relationship dynamic topics, outperforming general family or raw shayari formats significantly. High engagement is driven by relatable couple dynamics.",
+  "overall_summary": "Analysis of the historical performance data clearly shows that broad relationship dynamics, particularly husband-wife and complex emotional realities ('रिश्ते', 'ओवरथिंकिंग'), significantly outperform general family or generic shayari videos. Specifically, videos focusing on marital understanding (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' and 'पत्नी की ये बात हर पति को समझनी चाहिए') achieved the highest view counts (1,770 and 1,679 views), whereas niche family segments or generic sad shayari underperformed heavily. Confidence is moderate due to a limited sample size.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Realities",
-      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,679 views) drastically outperformed all other content.",
-      "action": "Double down on domestic relationship complexities, unsaid expectations between partners, and everyday emotional disconnects."
+      "pattern": "Marital/Couple Dynamics Focus",
+      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,679 views) massively outperformed all other content.",
+      "action": "Double down on husband-wife relationship realities, unspoken compromises, and post-marriage emotional shifts."
+    },
+    {
+      "pattern": "Relatable Behavioral Reality over Generic Shayari",
+      "evidence": "Videos addressing specific everyday psychology (e.g., 'Har Baar Sorry Bolne Wala Galat Nahi Hota' with 393 views) performed better than purely poetic content like 'जिस दिन सच लिखूंगा' (21 views).",
+      "action": "Frame hooks around universal relationship behaviors and mutual misunderstandings rather than abstract sadness."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Poetry or Heavy Philosophical Shayari",
-      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received only 21 views.",
-      "action": "Avoid abstract, overly poetic, or bitter quotes; focus instead on grounded, observable everyday situations."
+      "pattern": "Generic Sad Shayari & Abstract Poetry",
+      "evidence": "'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा 💔' received only 21 views.",
+      "action": "Avoid overly dramatic, poetic, or cryptic phrasing; ground the content in everyday realistic situations."
+    },
+    {
+      "pattern": "Under-optimized Niche Family Segments",
+      "evidence": "Videos specifically centered on siblings ('बहन सिर्फ घर की रौनक होती है' at 19 and 140 views) struggled to capture broad traction compared to couple dynamics.",
+      "action": "Keep family themes broad or pivot them strictly toward core relational maturity."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "Bittersweet realization",
-    "hook_style": "Observation-based direct question about silent fights",
+    "emotion": "अधूरी मोहब्बत / समझदारी",
+    "hook_style": "Behavioral observation about modern silent treatment in relationships",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A couple sitting in absolute silence after a minor argument, where the husband wants to apologize but the ego stops him, realizing too late that silence is louder than words.",
-    "opening_direction": "Start with a relatable visual and audio cue of two people in the same room not looking at each other.",
-    "twist_direction": "Reveal that the fight wasn't about who was right, but about who would break the silence first.",
+    "concept": "A realization that the scariest part of a long-term relationship isn't fighting, but the silence when both stop trying to prove who is right.",
+    "opening_direction": "जब घर आकर दोनों फोन देखने लगें और बातें खत्म हो जाएं...",
+    "twist_direction": "दूरियां तब नहीं बढ़तीं जब लड़ाई होती है, दूरियां तब बढ़ती हैं जब कोई समझाना छोड़ देता है।",
     "duration_seconds": 35,
-    "posting_window": "07:00 PM - 09:00 PM IST",
-    "reason": "Aligns with the proven high-performing husband-wife relationship niche while leveraging prime evening relaxation viewing time."
+    "posting_window": "13:00 - 14:00 (Early afternoon slot following the successful high-performer timing pattern)",
+    "reason": "Leverages the proven high-performing 'relationship reality' theme seen in the top husband-wife and apology videos, focusing on emotional maturity rather than generic heartbreak."
   },
-  "experiment": "Testing if narrowing down from general marriage topics to specific micro-moments of post-fight silence increases comment interaction.",
-  "updated_at": "2026-11-28T21:13:04.768217+00:00",
+  "experiment": "Testing if a nuanced psychological observation about relationship silence converts engagement similarly to direct marriage-focused content.",
+  "updated_at": "2026-11-29T02:26:58.636745+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-11-28T21:13:06.766641+00:00"
+  "generated_at": "2026-11-29T02:27:01.336463+00:00"
 }
