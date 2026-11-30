@@ -1,40 +1,35 @@
 {
-  "confidence": "65%",
+  "confidence": "60%",
   "data_points": 14,
-  "overall_summary": "Analysis of historical performance shows clear audience preference for nuanced relationship dynamics and husband-wife emotional realism (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1,770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1,679 views). General family member tropes like mothers and fathers also perform moderately well, whereas pure abstract shayari underperforms significantly.",
+  "overall_summary": "Husband-wife relationship emotional themes significantly outperform family shayari and generic self-motivation videos, driving 80%+ of total channel views.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Realism",
-      "evidence": "Videos focusing on post-marriage dynamics ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?', 'पत्नी की ये बात हर पति को समझनी चाहिए') achieved the highest views on the channel (1,600+ to 1,700+ views).",
-      "action": "Prioritize deep-dive narrative scenarios exploring unspoken tensions and evolving love in modern marriages."
-    },
-    {
-      "pattern": "Core Relatable Family Figures",
-      "evidence": "Content touching on parents (Maa and Papa) secures steady baseline engagement (140-260 views).",
-      "action": "Continue utilizing family-centric emotional anchors for mid-tier reliable reach."
+      "pattern": "Husband-Wife / Marital Dynamic Insights",
+      "evidence": "'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,679 views) are top performers.",
+      "action": "Focus core content strategy around marriage, subtle unspoken relationship conflicts, and emotional gaps between partners."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract or Pure Shayari Format",
-      "evidence": "Video 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' generated only 21 views, showing low appetite for direct heavy poetic rants without a situational hook.",
-      "action": "Avoid abstract poetic statements; always ground emotional delivery inside a concrete everyday situation."
+      "pattern": "Generic Sibling Shayari & Abstract Poetic Lines",
+      "evidence": "'बहन सिर्फ घर की रौनक होती है' got 19 views and abstract shayari 'जिस दिन सच लिखूंगा' got 21 views.",
+      "action": "Avoid abstract poetic lines without explicit real-life situational context."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "अधूरापन और अपनापन",
-    "hook_style": "situational curiosity",
+    "emotion": "Heartache and Silent Care",
+    "hook_style": "Situational Curiosity Hook",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A husband notices his wife's silence late at night while folding clothes, realizing that sometimes a relationship doesn't break from fights, but from unexpressed daily exhaustion.",
-    "opening_direction": "रात के 2 बजे जब घर शांत होता है, तब सिर्फ घड़ियाँ नहीं चलतीं, कुछ पुरानी शिकायतें भी जाग जाती हैं।",
-    "twist_direction": "वो जो तुमसे कहती है 'मुझे कुछ नहीं कहना', असल में वो हार मान चुकी होती है कि तुम कभी समझोगे।",
-    "duration_seconds": 35,
-    "posting_window": "01:00 PM - 03:00 PM",
-    "reason": "Capitalizes on the proven high-performing husband-wife relationship and late-night reflection niche while adhering to the simple-to-twist relatable narrative structure."
+    "concept": "A husband quietly sitting alone late at night after a minor argument, putting away his wife's uncharged phone so her alarm works for morning.",
+    "opening_direction": "Show a dinner table left silent after a disagreement, focused on a small routine action.",
+    "twist_direction": "The silence isn't resentment; it's the quiet guilt of loving someone deeply while failing to explain your tiredness.",
+    "duration_seconds": 25,
+    "posting_window": "13:00 - 14:00 UTC",
+    "reason": "Leverages the proven high-performing Husband-Wife relationship vertical with high retention potential through specific emotional storytelling."
   },
-  "experiment": "Testing if pairing a late-night overthinking theme with a core husband-wife relationship dynamic can replicate the 1,500+ view success of previous marital relationship shorts.",
-  "updated_at": "2026-11-29T19:29:12.071188+00:00",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-11-29T19:29:14.765034+00:00"
+  "experiment": "Testing if silent actions of care perform better than verbal confrontation dialogues in marital relationship shorts.",
+  "updated_at": "2026-11-30T01:34:03.298925+00:00",
+  "model_used": "gemini-3.6-flash",
+  "generated_at": "2026-11-30T01:34:10.442269+00:00"
 }
