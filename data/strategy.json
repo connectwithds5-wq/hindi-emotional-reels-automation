@@ -1,35 +1,45 @@
 {
-  "confidence": "60%",
+  "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "Husband-wife relationship emotional themes significantly outperform family shayari and generic self-motivation videos, driving 80%+ of total channel views.",
+  "overall_summary": "The channel 'Dil Ki Diary' sees its highest engagement by far when focusing on complex, realistic relationship dynamics—specifically husband-wife bonds and relationship realities (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1,770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1,679 views). Pure abstract sad shayari or niche family member videos perform significantly lower, indicating viewers want grounded, relatable relationship psychology rather than generalized melancholy.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife / Marital Dynamic Insights",
-      "evidence": "'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,679 views) are top performers.",
-      "action": "Focus core content strategy around marriage, subtle unspoken relationship conflicts, and emotional gaps between partners."
+      "pattern": "Husband-Wife / Long-term Relationship Realities",
+      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,679 views) drastically outperform all other topics.",
+      "action": "Double down on mature relationship dynamics, unspoken emotional gaps in marriage, and mutual understanding between partners."
+    },
+    {
+      "pattern": "Direct Question-Based Hooks",
+      "evidence": "Titles framed as direct psychological or emotional questions about shared experiences drive higher click-through and view counts.",
+      "action": "Open titles and hooks with relatable questions that force the viewer to reflect on their own relationship status."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Sibling Shayari & Abstract Poetic Lines",
-      "evidence": "'बहन सिर्फ घर की रौनक होती है' got 19 views and abstract shayari 'जिस दिन सच लिखूंगा' got 21 views.",
-      "action": "Avoid abstract poetic lines without explicit real-life situational context."
+      "pattern": "Abstract or Pure Sad Shayari",
+      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received only 21 views.",
+      "action": "Avoid heavily poetic or overly dramatic abstract shayari; anchor the emotions in concrete everyday situations."
+    },
+    {
+      "pattern": "Niche Family Member One-Offs",
+      "evidence": "Sister/Brother specific emotional shorts (e.g., 'बहन सिर्फ घर की रौनक होती है' with 19 views) showed very low traction compared to core relationship content.",
+      "action": "Limit isolated family member tributes and keep the focus broad on couple dynamics and universal emotional loneliness."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "Heartache and Silent Care",
-    "hook_style": "Situational Curiosity Hook",
+    "emotion": "अधूरापन और समझदारी",
+    "hook_style": "direct question addressing a common silent conflict in marriage",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A husband quietly sitting alone late at night after a minor argument, putting away his wife's uncharged phone so her alarm works for morning.",
-    "opening_direction": "Show a dinner table left silent after a disagreement, focused on a small routine action.",
-    "twist_direction": "The silence isn't resentment; it's the quiet guilt of loving someone deeply while failing to explain your tiredness.",
-    "duration_seconds": 25,
-    "posting_window": "13:00 - 14:00 UTC",
-    "reason": "Leverages the proven high-performing Husband-Wife relationship vertical with high retention potential through specific emotional storytelling."
+    "concept": "A short exploring how couples stop fighting not because things are fine, but because they have stopped caring enough to argue—silence as the real death of a relationship.",
+    "opening_direction": "जब दो लोगों के बीच झगड़े बंद हो जाएं, तो समझो प्यार नहीं, रिश्ता खत्म हो रहा है।",
+    "twist_direction": "लड़ाइयाँ गवाही देती हैं कि उम्मीद बाकी है, खामोशी बता देती है कि अब सब खत्म हो चुका है।",
+    "duration_seconds": 35,
+    "posting_window": "13:00 - 15:00",
+    "reason": "Leverages the proven high-performing husband-wife/relationship reality niche while addressing a deeply relatable emotional truth that triggers high retention and shares."
   },
-  "experiment": "Testing if silent actions of care perform better than verbal confrontation dialogues in marital relationship shorts.",
-  "updated_at": "2026-11-30T01:34:03.298925+00:00",
-  "model_used": "gemini-3.6-flash",
-  "generated_at": "2026-11-30T01:34:10.442269+00:00"
+  "experiment": "Testing if a focus on relationship silence and lack of arguments performs equally well as direct questions about post-marriage romance.",
+  "updated_at": "2026-11-30T12:03:26.988997+00:00",
+  "model_used": "gemini-3.5-flash-lite",
+  "generated_at": "2026-11-30T12:03:30.229245+00:00"
 }
