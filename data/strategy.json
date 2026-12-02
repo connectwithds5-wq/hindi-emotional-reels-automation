@@ -1,40 +1,45 @@
 {
   "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "Analysis of historical performance shows that content centered around complex family and marital relationship dynamics (specifically husband-wife dynamics like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' and 'पत्नी की ये बात हर पति को समझनी चाहिए') significantly outperforms abstract shayaris or broad emotional statements by generating 5x to 10x more views.",
+  "overall_summary": "Analysis of historical performance clearly indicates that content focused on husband-wife relationships and marriage dynamics significantly outperforms generic relationship advice or isolated family member spotlights, achieving views above 1,600 compared to averages of 150-300 for other topics.",
   "winning_patterns": [
     {
-      "pattern": "Marital/Husband-Wife Relationship Dilemmas",
-      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,679 views) are massive outliers compared to standard views of 150-300.",
-      "action": "Focus heavily on everyday couple realities, unexpressed expectations, and post-marriage relationship shifts."
+      "pattern": "Husband-Wife Relationship Dynamics",
+      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,679 views) massively outperformed all other uploads.",
+      "action": "Double down on married life realities, unsaid expectations, and post-marriage emotional shifts."
     },
     {
-      "pattern": "Direct Relatable Human Question Hooks",
-      "evidence": "Titles framed as a direct question about unspoken household or relationship truths perform exceptionally well in driving curiosity and watch time.",
-      "action": "Open scripts with an uncomfortable or universally relatable question that targets everyday life friction."
+      "pattern": "Direct Relatable Questions as Hooks",
+      "evidence": "Titles framing a common internal debate or direct question ('Har Baar Sorry Bolne Wala Galat Nahi Hota', 393 views) drive better engagement than generic statements.",
+      "action": "Use specific, questioning hooks that address hidden emotional guilt or everyday arguments."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract or Pure Shayari/Poetry Format",
-      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा 💔' received only 21 views, indicating low engagement for heavy poetry without a concrete narrative anchor.",
-      "action": "Avoid abstract shayari formats; ground every emotional point in a tangible household or relationship scenario."
+      "pattern": "Overly Generic Family/Shayari Topics",
+      "evidence": "Videos focusing on sister bonds ('बहन सिर्फ घर की रौनक होती है', 19 views) or general sad poetry ('जिस दिन सच लिखूंगा', 21 views) failed to gain traction.",
+      "action": "Avoid broad family generalizations unless tied to a specific marital or deep personal regret angle."
+    },
+    {
+      "pattern": "Low-effort or overly abstract emotional titles",
+      "evidence": "Abstract or purely poetic titles resulted in flat line views below 50.",
+      "action": "Ground every emotional script in a concrete, recognizable household or relationship scenario."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "Melancholy & Realization",
-    "hook_style": "Direct question about unspoken emotional distance in a house",
+    "emotion": "अधूरी सी समझ और दूरियां",
+    "hook_style": "Direct real-life observation about silence after an argument",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A couple sitting in complete silence in the living room after a long day, realizing they know each other's entire life history yet haven't had a real conversation in weeks.",
-    "opening_direction": "Start with the sound of television noise filling an empty room while a husband and wife sit scrolling their phones on opposite ends of the sofa.",
-    "twist_direction": "The realization hits that they talk about grocery lists and kids all day, but the person they miss the most is the one sitting right next to them.",
-    "duration_seconds": 45,
-    "posting_window": "01:00 PM - 02:30 PM",
-    "reason": "Aligns with the proven high-performing husband-wife relationship topic cluster while testing a poignant everyday scenario that drives high retention."
+    "concept": "A short exploration of how the person who stays quiet during a fight isn't necessarily calm, but is often just tired of explaining themselves.",
+    "opening_direction": "Start with the sound of a ticking clock in a silent room late at night after a minor argument.",
+    "twist_direction": "Reveal that the silence isn't ego; it's the realization that words have stopped mattering to the other person.",
+    "duration_seconds": 35,
+    "posting_window": "13:00 - 15:00 IST",
+    "reason": "Matches the proven high-performing window of successful relationship shorts like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya'."
   },
-  "experiment": "Testing if silent household companionship dynamics can replicate the high view counts achieved by direct advice-style husband-wife videos.",
-  "updated_at": "2026-12-01T21:48:21.770628+00:00",
+  "experiment": "Testing if shifting the husband-wife relationship angle toward 'post-argument emotional exhaustion' retains the high view counts of domestic relationship videos.",
+  "updated_at": "2026-12-02T17:43:07.962351+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-01T21:48:24.310553+00:00"
+  "generated_at": "2026-12-02T17:43:10.658441+00:00"
 }
