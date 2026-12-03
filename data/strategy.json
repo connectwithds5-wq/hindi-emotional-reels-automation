@@ -1,45 +1,45 @@
 {
   "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "Analysis of historical performance clearly indicates that content focused on husband-wife relationships and marriage dynamics significantly outperforms generic relationship advice or isolated family member spotlights, achieving views above 1,600 compared to averages of 150-300 for other topics.",
+  "overall_summary": "Data clearly shows that complex poetic shayari or general philosophical topics underperform (e.g., 21 views), while relationship dynamics and domestic life realities, specifically husband-wife topics, drastically outperform everything else on the channel (getting 1,600+ to 1,700+ views). Family emotional moments (Maa, Papa) show moderate stable performance.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Dynamics",
-      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,679 views) massively outperformed all other uploads.",
-      "action": "Double down on married life realities, unsaid expectations, and post-marriage emotional shifts."
+      "pattern": "Husband-Wife Relationship Realities",
+      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,679 views) achieved the highest traction by far.",
+      "action": "Produce more deep-dive relationship conflict or reflection videos focused on married life dynamics."
     },
     {
-      "pattern": "Direct Relatable Questions as Hooks",
-      "evidence": "Titles framing a common internal debate or direct question ('Har Baar Sorry Bolne Wala Galat Nahi Hota', 393 views) drive better engagement than generic statements.",
-      "action": "Use specific, questioning hooks that address hidden emotional guilt or everyday arguments."
+      "pattern": "Actionable Emotional Advice for Men/Husbands",
+      "evidence": "'Har Baar Sorry Bolne Wala Galat Nahi Hota' received solid mid-tier engagement (393 views).",
+      "action": "Use conversational, empathetic phrasing directed at relationship compromises."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Overly Generic Family/Shayari Topics",
-      "evidence": "Videos focusing on sister bonds ('बहन सिर्फ घर की रौनक होती है', 19 views) or general sad poetry ('जिस दिन सच लिखूंगा', 21 views) failed to gain traction.",
-      "action": "Avoid broad family generalizations unless tied to a specific marital or deep personal regret angle."
+      "pattern": "High-brow Abstract Shayari",
+      "evidence": "'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received only 21 views.",
+      "action": "Avoid overly dramatic, poetic, or abstract vocabulary; stay grounded in everyday scenarios."
     },
     {
-      "pattern": "Low-effort or overly abstract emotional titles",
-      "evidence": "Abstract or purely poetic titles resulted in flat line views below 50.",
-      "action": "Ground every emotional script in a concrete, recognizable household or relationship scenario."
+      "pattern": "Generic Single-Word Hooks",
+      "evidence": "Videos without a clear real-life relational trigger or context struggle for initial impressions.",
+      "action": "Ensure the first sentence immediately names a recognizable person, setting, or daily interaction."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "अधूरी सी समझ और दूरियां",
-    "hook_style": "Direct real-life observation about silence after an argument",
+    "emotion": "अधूरी मोहब्बत / समझदारी",
+    "hook_style": "Real-life observation about unsaid words in a long-term relationship",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A short exploration of how the person who stays quiet during a fight isn't necessarily calm, but is often just tired of explaining themselves.",
-    "opening_direction": "Start with the sound of a ticking clock in a silent room late at night after a minor argument.",
-    "twist_direction": "Reveal that the silence isn't ego; it's the realization that words have stopped mattering to the other person.",
-    "duration_seconds": 35,
+    "concept": "A couple sitting in complete silence in the living room, neither arguing nor talking, realizing that the silence hurts more than a fight.",
+    "opening_direction": "जब घर में झगड़े खत्म हो जाएं और सिर्फ खामोशी बचे, तो समझ लेना रिश्ता टूट नहीं रहा, अंदर से सूना हो रहा है।",
+    "twist_direction": "झगड़े तो फिर भी बात शुरू करने का मौका देते हैं, ये खामोशी सब कुछ खत्म कर देती है।",
+    "duration_seconds": 15,
     "posting_window": "13:00 - 15:00 IST",
-    "reason": "Matches the proven high-performing window of successful relationship shorts like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya'."
+    "reason": "Matches the proven high-performing husband-wife / relationship friction theme that drove 1,700+ views in past uploads."
   },
-  "experiment": "Testing if shifting the husband-wife relationship angle toward 'post-argument emotional exhaustion' retains the high view counts of domestic relationship videos.",
-  "updated_at": "2026-12-02T17:43:07.962351+00:00",
+  "experiment": "Testing if subtle emotional domestic silence performs as well as direct marital relationship questions.",
+  "updated_at": "2026-12-03T19:50:14.894113+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-02T17:43:10.658441+00:00"
+  "generated_at": "2026-12-03T19:50:18.015712+00:00"
 }
