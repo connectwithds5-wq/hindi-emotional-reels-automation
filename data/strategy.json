@@ -1,45 +1,40 @@
 {
-  "confidence": "65%",
+  "confidence": "75%",
   "data_points": 14,
-  "overall_summary": "Data clearly shows that complex poetic shayari or general philosophical topics underperform (e.g., 21 views), while relationship dynamics and domestic life realities, specifically husband-wife topics, drastically outperform everything else on the channel (getting 1,600+ to 1,700+ views). Family emotional moments (Maa, Papa) show moderate stable performance.",
+  "overall_summary": "The channel shows a clear preference for 'Husband-Wife' and 'Relationship Reality' content, which significantly outperforms generic family or motivational content. High-performing videos (1.7k+ views) focus on specific, relatable marital dynamics rather than broad emotional tropes.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Realities",
-      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,679 views) achieved the highest traction by far.",
-      "action": "Produce more deep-dive relationship conflict or reflection videos focused on married life dynamics."
+      "pattern": "Husband-Wife Relationship Dynamics",
+      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya' and 'Patni ki ye baat...' received 10x more views than other topics.",
+      "action": "Double down on marital communication and unspoken expectations."
     },
     {
-      "pattern": "Actionable Emotional Advice for Men/Husbands",
-      "evidence": "'Har Baar Sorry Bolne Wala Galat Nahi Hota' received solid mid-tier engagement (393 views).",
-      "action": "Use conversational, empathetic phrasing directed at relationship compromises."
+      "pattern": "Relatable Emotional Reality",
+      "evidence": "Content addressing 'Har Baar Sorry Bolne Wala' performed better than generic motivational videos.",
+      "action": "Focus on specific, small-scale relationship conflicts."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "High-brow Abstract Shayari",
-      "evidence": "'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received only 21 views.",
-      "action": "Avoid overly dramatic, poetic, or abstract vocabulary; stay grounded in everyday scenarios."
-    },
-    {
-      "pattern": "Generic Single-Word Hooks",
-      "evidence": "Videos without a clear real-life relational trigger or context struggle for initial impressions.",
-      "action": "Ensure the first sentence immediately names a recognizable person, setting, or daily interaction."
+      "pattern": "Generic Family Sentiment",
+      "evidence": "Videos about sisters and general motivational quotes received low engagement (19-140 views).",
+      "action": "Move away from broad family tributes unless they contain a specific, sharp conflict."
     }
   ],
   "next_video": {
-    "topic": "रिश्ते",
-    "emotion": "अधूरी मोहब्बत / समझदारी",
-    "hook_style": "Real-life observation about unsaid words in a long-term relationship",
+    "topic": "Husband Wife Relationship",
+    "emotion": "Bittersweet realization",
+    "hook_style": "Direct question about a common silent habit",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A couple sitting in complete silence in the living room, neither arguing nor talking, realizing that the silence hurts more than a fight.",
-    "opening_direction": "जब घर में झगड़े खत्म हो जाएं और सिर्फ खामोशी बचे, तो समझ लेना रिश्ता टूट नहीं रहा, अंदर से सूना हो रहा है।",
-    "twist_direction": "झगड़े तो फिर भी बात शुरू करने का मौका देते हैं, ये खामोशी सब कुछ खत्म कर देती है।",
-    "duration_seconds": 15,
-    "posting_window": "13:00 - 15:00 IST",
-    "reason": "Matches the proven high-performing husband-wife / relationship friction theme that drove 1,700+ views in past uploads."
+    "concept": "The silence between a couple after a fight is often more painful than the fight itself.",
+    "opening_direction": "Start with the visual of two people sitting in the same room but looking at different directions.",
+    "twist_direction": "The realization that the one who stays silent is actually waiting for the other to break the ice, but both are too ego-driven to speak.",
+    "duration_seconds": 45,
+    "posting_window": "07:00 AM - 08:30 AM IST",
+    "reason": "Matches the high-performing time slots and the proven interest in marital relationship dynamics."
   },
-  "experiment": "Testing if subtle emotional domestic silence performs as well as direct marital relationship questions.",
-  "updated_at": "2026-12-03T19:50:14.894113+00:00",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-03T19:50:18.015712+00:00"
+  "experiment": "Testing if a 'visual-first' silent opening (no music, just ambient sound) increases retention compared to the usual voiceover-heavy intros.",
+  "updated_at": "2026-12-04T10:23:24.903778+00:00",
+  "model_used": "gemini-3.1-flash-lite",
+  "generated_at": "2026-12-04T10:23:26.861739+00:00"
 }
