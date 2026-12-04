@@ -1,40 +1,45 @@
 {
-  "confidence": "75%",
+  "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "The channel shows a clear preference for 'Husband-Wife' and 'Relationship Reality' content, which significantly outperforms generic family or motivational content. High-performing videos (1.7k+ views) focus on specific, relatable marital dynamics rather than broad emotional tropes.",
+  "overall_summary": "Analysis of historical performance shows a clear outlier success in husband-wife/relationship dynamics (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1,770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1,679 views). General family dynamics (Maa, Papa) perform moderately well, while abstract poetry or generic sad shayari underperforms significantly.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Dynamics",
-      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya' and 'Patni ki ye baat...' received 10x more views than other topics.",
-      "action": "Double down on marital communication and unspoken expectations."
+      "pattern": "Husband-Wife Relationship Realities",
+      "evidence": "Videos focusing on post-marriage love and partner understanding ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?', 'पत्नी की ये बात हर पति को समझनी चाहिए') achieved the highest views on the channel (~1,700+ views).",
+      "action": "Prioritize relationship dynamics, unspoken marital expectations, and modern couple psychology."
     },
     {
-      "pattern": "Relatable Emotional Reality",
-      "evidence": "Content addressing 'Har Baar Sorry Bolne Wala' performed better than generic motivational videos.",
-      "action": "Focus on specific, small-scale relationship conflicts."
+      "pattern": "Direct, Action-Oriented Call Prompts",
+      "evidence": "Videos like 'आज किसी अपने को Call कर लेना' (288 views) and 'Har Baar Sorry Bolne Wala Galat Nahi Hota' (393 views) outperform standard poetry because they address everyday behavioral guilt or empathy.",
+      "action": "Use conversational prompts that trigger immediate introspection about someone close to the viewer."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Family Sentiment",
-      "evidence": "Videos about sisters and general motivational quotes received low engagement (19-140 views).",
-      "action": "Move away from broad family tributes unless they contain a specific, sharp conflict."
+      "pattern": "Abstract or High-Flown Sad Shayari",
+      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received only 21 views, indicating poor initial hook pickup.",
+      "action": "Avoid overly dramatic, poetic, or abstract vocabulary in titles and hooks; ground them in tangible everyday situations."
+    },
+    {
+      "pattern": "Niche Family Members Outside Core Core",
+      "evidence": "Sister-focused videos ('बहन सिर्फ घर की रौनक होती है') stalled at 19 and 140 views compared to parents and partners.",
+      "action": "Limit sister/brother niche content and shift focus heavily toward partner and parental emotional pain points."
     }
   ],
   "next_video": {
-    "topic": "Husband Wife Relationship",
-    "emotion": "Bittersweet realization",
-    "hook_style": "Direct question about a common silent habit",
+    "topic": "रिश्ते",
+    "emotion": "guilt and unspoken love",
+    "hook_style": "situational realization",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "The silence between a couple after a fight is often more painful than the fight itself.",
-    "opening_direction": "Start with the visual of two people sitting in the same room but looking at different directions.",
-    "twist_direction": "The realization that the one who stays silent is actually waiting for the other to break the ice, but both are too ego-driven to speak.",
-    "duration_seconds": 45,
-    "posting_window": "07:00 AM - 08:30 AM IST",
-    "reason": "Matches the high-performing time slots and the proven interest in marital relationship dynamics."
+    "concept": "A realization about how couples stop sharing small details of their day after a few years of marriage, mistaking silence for peace.",
+    "opening_direction": "Start with the quiet sound of tea being poured in a silent kitchen where a husband and wife sit scrolling on their phones without speaking.",
+    "twist_direction": "Reveal that they aren't fighting; they just ran out of things to say to each other, proving that the scariest part of a relationship isn't a loud breakup, but quiet distance.",
+    "duration_seconds": 35,
+    "posting_window": "13:00 - 15:00 IST",
+    "reason": "Capitalizes on the proven high-performing husband-wife relationship niche while testing a deeper psychological emotional beat."
   },
-  "experiment": "Testing if a 'visual-first' silent opening (no music, just ambient sound) increases retention compared to the usual voiceover-heavy intros.",
-  "updated_at": "2026-12-04T10:23:24.903778+00:00",
-  "model_used": "gemini-3.1-flash-lite",
-  "generated_at": "2026-12-04T10:23:26.861739+00:00"
+  "experiment": "Testing if shifting relationship content from generalized advice to a specific micro-moment of modern emotional detachment retains high view counts like previous marital hits.",
+  "updated_at": "2026-12-04T19:20:42.716352+00:00",
+  "model_used": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-04T19:20:49.654946+00:00"
 }
