@@ -1,45 +1,40 @@
 {
-  "confidence": "65%",
+  "confidence": "68%",
   "data_points": 14,
-  "overall_summary": "Analysis of the channel performance indicates clear audience interest in complex relational dynamics and family realities, particularly husband-wife relationships (outliers: 1770 and 1679 views). General sad poetry and single-line shayaris underperformed compared to grounded, highly relatable household observations.",
+  "overall_summary": "Husband-Wife relationship topics drastically outperform general family, sister/brother shayari, and abstract motivational content, generating over 80% of total channel views across 14 shorts.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relational Dynamics",
-      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1679 views) significantly outperformed all other content.",
-      "action": "Double down on husband-wife psychological and emotional realities rather than abstract heartbreak."
+      "pattern": "Husband-Wife & Marriage Dynamics",
+      "evidence": "'Shaadi Ke Baad Pyaar...' got 1,770 views and 'Patni Ki Ye Baat...' got 1,679 views, vastly outperforming all other topics (<400 views).",
+      "action": "Focus heavily on marital emotional nuance and unspoken expectations between partners."
     },
     {
-      "pattern": "Grounded Relatable Observations",
-      "evidence": "Content touching on daily life nuances (e.g., 'Har Baar Sorry Bolne Wala Galat Nahi Hota' at 393 views) performs better than heavy poetic sorrow.",
-      "action": "Use specific, recognizable micro-moments from everyday married or domestic life as hooks."
+      "pattern": "Question/Relatable Conflict Hooks",
+      "evidence": "Titles framing everyday marital dilemmas or quiet emotional distance drive the highest engagement and likes (50-61 likes).",
+      "action": "Use conversational opening hooks that state a subtle household moment rather than overly theatrical poetry."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract or Pure Shayari Format",
-      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received only 21 views.",
-      "action": "Avoid abstract poetic rants; anchor every piece of writing to a tangible real-life situation."
-    },
-    {
-      "pattern": "Low Sample Outliers in Family/Sibling Topics",
-      "evidence": "Sister emotional video scored 19 views on one upload and 140 on another, showing inconsistency in niche execution.",
-      "action": "Limit experimental deviation into extended family topics until core relationship format is fully established."
+      "pattern": "Abstract Shayari & Generic Family Shorts",
+      "evidence": "Sister videos ('behan sirf ghar ki raunak...') scored 19 and 140 views; abstract shayari ('jis din sach likhunga...') got 21 views.",
+      "action": "Pause generic sister/brother content and pure abstract shayari until subscriber base expands."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "निराशा और समझ (Disappointment and Realization)",
-    "hook_style": "Observation-based question about unspoken habits in a marriage",
+    "emotion": "Quiet Realization / Unspoken Love",
+    "hook_style": "Observational Daily Life Routine",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A short exploration of how silence slowly enters a marriage after years of being together, where arguments are replaced by quietness.",
-    "opening_direction": "Start with a quiet kitchen scene and the line: 'शादी के कुछ साल बाद झगड़े खत्म क्यों हो जाते हैं?'",
-    "twist_direction": "Reveal that the fights didn't stop because love grew, but because both stopped caring enough to argue.",
+    "concept": "A husband coming home late tired, noticing his wife sleeping next to a cold plate of food she kept waiting for him.",
+    "opening_direction": "Start with the quiet sound of a door opening late at night and a screen text: 'रात के 11 बजे जब वो बिना खाए सो जाती है...'",
+    "twist_direction": "He realizes she didn't sleep out of anger, but left a small handwritten note under the plate reminding him to heat the food before eating.",
     "duration_seconds": 35,
-    "posting_window": "13:00 - 15:00 IST",
-    "reason": "Matches the proven high-performing husband-wife relationship format while tapping into an emotional, highly relatable domestic reality."
+    "posting_window": "12:30 PM - 2:00 PM IST (07:00 - 08:30 UTC)",
+    "reason": "Leverages the proven high-performing husband-wife emotional niche while testing grounded micro-moments over dramatic conflict."
   },
-  "experiment": "Testing if deep emotional quietness in marriage drives higher retention and comment engagement compared to direct conflict topics.",
-  "updated_at": "2026-12-05T11:00:22.990714+00:00",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-05T11:00:28.431051+00:00"
+  "experiment": "Testing if quiet late-night empathy moments perform as well as conflict-driven marriage topics (e.g. 'Shaadi ke baad pyaar...').",
+  "updated_at": "2026-12-05T19:26:48.565462+00:00",
+  "model_used": "gemini-3.6-flash",
+  "generated_at": "2026-12-05T19:26:54.983199+00:00"
 }
