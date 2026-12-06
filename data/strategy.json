@@ -1,40 +1,45 @@
 {
-  "confidence": "68%",
+  "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "Husband-Wife relationship topics drastically outperform general family, sister/brother shayari, and abstract motivational content, generating over 80% of total channel views across 14 shorts.",
+  "overall_summary": "Data clearly shows that husband-wife relationship dynamics and domestic life realities (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya' and 'पत्नी की ये बात') significantly outperform general heartbreak shayari or family member spotlights, generating nearly 6x to 10x more views.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife & Marriage Dynamics",
-      "evidence": "'Shaadi Ke Baad Pyaar...' got 1,770 views and 'Patni Ki Ye Baat...' got 1,679 views, vastly outperforming all other topics (<400 views).",
-      "action": "Focus heavily on marital emotional nuance and unspoken expectations between partners."
+      "pattern": "Husband-Wife Relationship Realities",
+      "evidence": "Videos focusing on married life friction and understanding ('Shaadi Ke Baad Pyaar...' and 'पत्नी की ये बात') pulled 1,770 and 1,679 views respectively, far above channel average.",
+      "action": "Double down on mature relationship dilemmas, unsaid expectations, and emotional distance in marriage."
     },
     {
-      "pattern": "Question/Relatable Conflict Hooks",
-      "evidence": "Titles framing everyday marital dilemmas or quiet emotional distance drive the highest engagement and likes (50-61 likes).",
-      "action": "Use conversational opening hooks that state a subtle household moment rather than overly theatrical poetry."
+      "pattern": "Direct Question Hooks about Relatable Pain",
+      "evidence": "Titles formatted as direct emotional questions ('Har Baar Sorry Bolne Wala...') perform respectably (393 views) compared to generic statements.",
+      "action": "Use provocative, introspective relationship questions as titles and visual hooks."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract Shayari & Generic Family Shorts",
-      "evidence": "Sister videos ('behan sirf ghar ki raunak...') scored 19 and 140 views; abstract shayari ('jis din sach likhunga...') got 21 views.",
-      "action": "Pause generic sister/brother content and pure abstract shayari until subscriber base expands."
+      "pattern": "Heavy Poetic/Shayari phrasing",
+      "evidence": "Videos leaning heavily into abstract poetic formatting ('जिस दिन सच लिखूंगा…') severely underperformed with only 21 views.",
+      "action": "Avoid overly dramatic or literary shayari; stick to grounded, conversational observations."
+    },
+    {
+      "pattern": "Low-sample family tributes",
+      "evidence": "Random individual family member spotlights outside core relationship themes (like sister tributes) averaged very low views (~19 to 140).",
+      "action": "Limit pure family nostalgia unless tied directly to shared couple or household relationship dynamics."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "Quiet Realization / Unspoken Love",
-    "hook_style": "Observational Daily Life Routine",
+    "emotion": "Melancholy and realization",
+    "hook_style": "Direct observation about unspoken distance between partners",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A husband coming home late tired, noticing his wife sleeping next to a cold plate of food she kept waiting for him.",
-    "opening_direction": "Start with the quiet sound of a door opening late at night and a screen text: 'रात के 11 बजे जब वो बिना खाए सो जाती है...'",
-    "twist_direction": "He realizes she didn't sleep out of anger, but left a small handwritten note under the plate reminding him to heat the food before eating.",
-    "duration_seconds": 35,
-    "posting_window": "12:30 PM - 2:00 PM IST (07:00 - 08:30 UTC)",
-    "reason": "Leverages the proven high-performing husband-wife emotional niche while testing grounded micro-moments over dramatic conflict."
+    "concept": "A couple sitting in complete silence in the same room, scrolling phones, realizing they know everything about their office colleagues' lives but nothing about each other's day anymore.",
+    "opening_direction": "Start with the visual of two tea cups getting cold on the table while both partners stare into glowing phone screens.",
+    "twist_direction": "The realization hits that silence used to mean comfort, but now silence means they have finally run out of things to pretend about.",
+    "duration_seconds": 10,
+    "posting_window": "13:00 - 15:00 IST",
+    "reason": "Matches the proven high-performing husband-wife relationship theme while leaning into overthinking and modern emotional disconnect."
   },
-  "experiment": "Testing if quiet late-night empathy moments perform as well as conflict-driven marriage topics (e.g. 'Shaadi ke baad pyaar...').",
-  "updated_at": "2026-12-05T19:26:48.565462+00:00",
-  "model_used": "gemini-3.6-flash",
-  "generated_at": "2026-12-05T19:26:54.983199+00:00"
+  "experiment": "Testing if micro-habits of modern married life (phone distraction vs emotional intimacy) drive higher comment engagement than broader relationship questions.",
+  "updated_at": "2026-12-06T01:08:51.248424+00:00",
+  "model_used": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-06T01:08:54.123257+00:00"
 }
