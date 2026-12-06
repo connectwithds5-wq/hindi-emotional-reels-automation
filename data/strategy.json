@@ -1,45 +1,45 @@
 {
   "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "Data clearly shows that husband-wife relationship dynamics and domestic life realities (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya' and 'पत्नी की ये बात') significantly outperform general heartbreak shayari or family member spotlights, generating nearly 6x to 10x more views.",
+  "overall_summary": "Analysis of the performance data reveals clear outliers in husband-wife relationship themes (Shaadi Ke Baad Pyaar Kahan Chala Gaya with 1770 views and the Wife Emotional Video with 1679 views), significantly outperforming generic heartbreak poetry or family member spotlights. Relatable domestic reality and relationship dynamics drive the highest engagement.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Realities",
-      "evidence": "Videos focusing on married life friction and understanding ('Shaadi Ke Baad Pyaar...' and 'पत्नी की ये बात') pulled 1,770 and 1,679 views respectively, far above channel average.",
-      "action": "Double down on mature relationship dilemmas, unsaid expectations, and emotional distance in marriage."
+      "pattern": "Husband-Wife Relatable Realities",
+      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,679 views) heavily outperformed all other content.",
+      "action": "Focus more content on post-marriage dynamics, unspoken marital expectations, and everyday relationship friction."
     },
     {
-      "pattern": "Direct Question Hooks about Relatable Pain",
-      "evidence": "Titles formatted as direct emotional questions ('Har Baar Sorry Bolne Wala...') perform respectably (393 views) compared to generic statements.",
-      "action": "Use provocative, introspective relationship questions as titles and visual hooks."
+      "pattern": "Direct Relatable Question Hooks",
+      "evidence": "Titles formatted as direct questions about everyday emotional states (e.g., 'Har Baar Sorry Bolne Wala Galat Nahi Hota') garnered steady views (~393 views).",
+      "action": "Use inquiry-based hooks that force the viewer to reflect on their own behavior or partner's actions."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Heavy Poetic/Shayari phrasing",
-      "evidence": "Videos leaning heavily into abstract poetic formatting ('जिस दिन सच लिखूंगा…') severely underperformed with only 21 views.",
-      "action": "Avoid overly dramatic or literary shayari; stick to grounded, conversational observations."
+      "pattern": "Pure Abstract Poetry & Sad Shayari",
+      "evidence": "'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' generated only 21 views, showing low interest in overly dramatic or generic poetry without a grounded scenario.",
+      "action": "Avoid abstract, heavy literary heartbreak shayari; anchor emotional pain to recognizable everyday situations."
     },
     {
-      "pattern": "Low-sample family tributes",
-      "evidence": "Random individual family member spotlights outside core relationship themes (like sister tributes) averaged very low views (~19 to 140).",
-      "action": "Limit pure family nostalgia unless tied directly to shared couple or household relationship dynamics."
+      "pattern": "Niche Family Member Spotlights",
+      "evidence": "Individual videos on sisters ('बहन सिर्फ घर की रौनक होती है') struggled with very low traction (19 and 140 views).",
+      "action": "Broaden relationship content from specific relatives to core romantic and immediate household dynamics."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "Melancholy and realization",
-    "hook_style": "Direct observation about unspoken distance between partners",
+    "emotion": "अहसास / ठहराव",
+    "hook_style": "Relatable realization",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A couple sitting in complete silence in the same room, scrolling phones, realizing they know everything about their office colleagues' lives but nothing about each other's day anymore.",
-    "opening_direction": "Start with the visual of two tea cups getting cold on the table while both partners stare into glowing phone screens.",
-    "twist_direction": "The realization hits that silence used to mean comfort, but now silence means they have finally run out of things to pretend about.",
-    "duration_seconds": 10,
-    "posting_window": "13:00 - 15:00 IST",
-    "reason": "Matches the proven high-performing husband-wife relationship theme while leaning into overthinking and modern emotional disconnect."
+    "concept": "A short look at how couples stop fighting after a few years of marriage, not because everything is fixed, but because they have stopped caring enough to argue.",
+    "opening_direction": "जब लड़ाई होना बंद हो जाए, तो समझ जाना रिश्ता सुधरा नहीं है, बल्कि उम्मीदें खत्म हो गई हैं।",
+    "twist_direction": "खामोशी सुकून नहीं देती, दूरियां बढ़ा देती है।",
+    "duration_seconds": 35,
+    "posting_window": "13:00 - 15:00",
+    "reason": "Building directly on the high-performing husband-wife relationship format to maximize retention and repeat success."
   },
-  "experiment": "Testing if micro-habits of modern married life (phone distraction vs emotional intimacy) drive higher comment engagement than broader relationship questions.",
-  "updated_at": "2026-12-06T01:08:51.248424+00:00",
+  "experiment": "Testing if shifting from overt marital conflict to the subtle emotional danger of 'silence/giving up' retains the high view counts seen in previous relationship shorts.",
+  "updated_at": "2026-12-06T09:12:45.678358+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-06T01:08:54.123257+00:00"
+  "generated_at": "2026-12-06T09:12:48.419692+00:00"
 }
