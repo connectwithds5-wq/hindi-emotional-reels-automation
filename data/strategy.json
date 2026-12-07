@@ -1,35 +1,35 @@
 {
   "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "Husband-wife emotional dynamics and marital relationship topics are clearly outperforming general family or generic shayari content on the channel by over 5x-10x views.",
+  "overall_summary": "Husband-wife dynamic content generates significantly higher audience retention and views (~1,700+ views vs ~200 view channel average). Abstract poetic shayari and static family tributes perform poorly.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Reality",
-      "evidence": "'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,679 views) are the top 2 performing videos.",
-      "action": "Double down on relatable marital dynamics, silent sacrifices, and unsaid emotional distance between partners."
+      "pattern": "Husband-Wife Relationship Reality & Communication Gaps",
+      "evidence": "'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात...' (1,679 views) are the clear top performers.",
+      "action": "Double down on subtle, everyday married-life emotional friction and misunderstandings."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Sister/Family Shayari & Abstract Sad Poetry",
-      "evidence": "Sister videos averaged 19-140 views and abstract sad shayari ('जिस दिन सच लिखऊंगा...') received only 22 views.",
-      "action": "Avoid broad family appreciation posts and highly abstract poetic lines without a grounded scenario."
+      "pattern": "Overly Abstract Shayari and Generic Sibling Tributes",
+      "evidence": "'जिस दिन सच लिखूंगा…' (22 views) and 'बहन सिर्फ घर की रौनक...' (19 & 140 views) underperformed drastically.",
+      "action": "Avoid generic family appreciation posts and high-flown poetic vocabulary that lacks a specific relatable scenario."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "Silent understanding / Bittersweet realization",
-    "hook_style": "Relatable observational moment",
+    "emotion": "Poignancy / Silent Understanding",
+    "hook_style": "Everyday domestic observation",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A husband comes home late and finds dinner warm, but realizes silent care often gets mistaken for distance.",
-    "opening_direction": "रात के 11 बजे जब पति थका-हारा घर लौटता है और टेबल पर ढका हुआ गरम खाना देखता है...",
-    "twist_direction": "प्यार कम नहीं हुआ था, बस वो शिकायतों के पीछे छुप गया था।",
+    "concept": "A husband notices his wife putting extra sugar in his tea without asking, realizing how deeply she knows him despite their daily silence.",
+    "opening_direction": "Show a tea cup being placed quietly on a table next to a working husband late at night.",
+    "twist_direction": "He realizes they haven't spoken a full conversation all week, yet she remembered the exact level of sugar he prefers when he's stressed.",
     "duration_seconds": 25,
-    "posting_window": "07:00 AM - 08:30 AM IST",
-    "reason": "Top videos were published around morning to early afternoon slots. Early morning aligns well with working adults reflecting on relationship dynamics."
+    "posting_window": "13:00 - 14:00 UTC",
+    "reason": "Top performing video 'Shaadi Ke Baad Pyaar...' was published around 13:12 UTC and tapped into married audience reflection time."
   },
-  "experiment": "Testing if framing a marital video around quiet care rather than complaint increases comments and shareability.",
-  "updated_at": "2026-12-06T18:05:00.860069+00:00",
+  "experiment": "Testing if silent observational moments in married life retain higher engagement than explicit relationship advice podcasts.",
+  "updated_at": "2026-12-07T00:30:19.611416+00:00",
   "model_used": "gemini-3.6-flash",
-  "generated_at": "2026-12-06T18:06:00.286442+00:00"
+  "generated_at": "2026-12-07T00:30:25.771287+00:00"
 }
