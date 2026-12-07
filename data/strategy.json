@@ -1,35 +1,40 @@
 {
-  "confidence": "65%",
+  "confidence": "70%",
   "data_points": 14,
-  "overall_summary": "Husband-wife dynamic content generates significantly higher audience retention and views (~1,700+ views vs ~200 view channel average). Abstract poetic shayari and static family tributes perform poorly.",
+  "overall_summary": "The channel shows a clear performance gap: content focused on 'Husband-Wife' relationship dynamics significantly outperforms generic family or sad shayari content. The top two videos (1770 and 1679 views) revolve around marital empathy and communication, suggesting the audience is looking for relatable adult relationship advice rather than general emotional poetry.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Reality & Communication Gaps",
-      "evidence": "'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात...' (1,679 views) are the clear top performers.",
-      "action": "Double down on subtle, everyday married-life emotional friction and misunderstandings."
+      "pattern": "Husband-Wife Relationship Dynamics",
+      "evidence": "Videos 'Shaadi Ke Baad...' and 'Patni ki ye baat...' received 10x more views than other topics.",
+      "action": "Double down on marital communication and unspoken expectations."
+    },
+    {
+      "pattern": "Direct Address to the Viewer",
+      "evidence": "Titles using '...samajhni chahiye' or '...kahan chala gaya' drive higher engagement.",
+      "action": "Use titles that pose a question or a realization about a specific relationship role."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Overly Abstract Shayari and Generic Sibling Tributes",
-      "evidence": "'जिस दिन सच लिखूंगा…' (22 views) and 'बहन सिर्फ घर की रौनक...' (19 & 140 views) underperformed drastically.",
-      "action": "Avoid generic family appreciation posts and high-flown poetic vocabulary that lacks a specific relatable scenario."
+      "pattern": "Generic Sad Shayari",
+      "evidence": "Videos like 'Jis din sach likhunga...' received only 22 views.",
+      "action": "Move away from abstract, poetic sadness toward grounded, situational reality."
     }
   ],
   "next_video": {
-    "topic": "रिश्ते",
-    "emotion": "Poignancy / Silent Understanding",
-    "hook_style": "Everyday domestic observation",
-    "story_structure": "simple -> relatable -> twist",
-    "concept": "A husband notices his wife putting extra sugar in his tea without asking, realizing how deeply she knows him despite their daily silence.",
-    "opening_direction": "Show a tea cup being placed quietly on a table next to a working husband late at night.",
-    "twist_direction": "He realizes they haven't spoken a full conversation all week, yet she remembered the exact level of sugar he prefers when he's stressed.",
-    "duration_seconds": 25,
-    "posting_window": "13:00 - 14:00 UTC",
-    "reason": "Top performing video 'Shaadi Ke Baad Pyaar...' was published around 13:12 UTC and tapped into married audience reflection time."
+    "topic": "रिश्ते (Husband-Wife)",
+    "emotion": "Empathy/Realization",
+    "hook_style": "Questioning a common marital habit",
+    "story_structure": "A husband ignores a small request from his wife -> The wife stops asking altogether -> The husband realizes the silence is more dangerous than the nagging.",
+    "concept": "The silence after the arguments is not peace, it is the end of caring.",
+    "opening_direction": "Start with a visual of a quiet kitchen or a phone screen with no messages.",
+    "twist_direction": "Reveal that the lack of complaints is actually a sign of emotional detachment.",
+    "duration_seconds": 45,
+    "posting_window": "07:00 AM - 08:00 AM IST",
+    "reason": "Matches the high-performing 'Husband-Wife' topic and leverages the morning routine audience."
   },
-  "experiment": "Testing if silent observational moments in married life retain higher engagement than explicit relationship advice podcasts.",
-  "updated_at": "2026-12-07T00:30:19.611416+00:00",
-  "model_used": "gemini-3.6-flash",
-  "generated_at": "2026-12-07T00:30:25.771287+00:00"
+  "experiment": "Testing if 'Relationship Reality' (Hard Truths) performs better than 'Emotional Advice' (Soft Tips) within the marital niche.",
+  "updated_at": "2026-12-07T10:15:43.026897+00:00",
+  "model_used": "gemini-3.1-flash-lite",
+  "generated_at": "2026-12-07T10:15:46.843815+00:00"
 }
