@@ -1,40 +1,35 @@
 {
-  "confidence": "70%",
+  "confidence": "75%",
   "data_points": 14,
-  "overall_summary": "Husband-Wife relationship topics ('रिश्ते') are clear performance drivers, generating ~1,700 views compared to the channel baseline of 150-300 views. Family topics (sister/brother) and generic sad shayari underperform significantly.",
+  "overall_summary": "The channel shows a clear preference for 'Husband-Wife' relationship dynamics over generic family or motivational content. The two highest-performing videos (1770 and 1679 views) focus on marital complexities, suggesting the audience is looking for relatable, adult-oriented emotional content rather than broad family tropes.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife / Married Life Emotional Dynamics",
-      "evidence": "'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,679 views) are the top 2 performing videos by a wide margin.",
-      "action": "Focus core content strategy on post-marriage emotional nuances, silent sacrifices, and daily relationship miscommunications."
+      "pattern": "Marital/Relationship Reality",
+      "evidence": "Videos about husband-wife dynamics significantly outperformed all other categories.",
+      "action": "Double down on mature relationship conflicts and unspoken domestic realities."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Sibling / Family Love Quotes",
-      "evidence": "'बहन सिर्फ घर की रौनक होती है' received 19 and 140 views across uploads; 'भाई से एक बात जरूर कहना' got 129 views.",
-      "action": "Avoid surface-level family praise; switch to specific narrative conflict if covering family."
-    },
-    {
-      "pattern": "Abstract Sad Shayari without Relatable Anchors",
-      "evidence": "'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' generated only 22 views.",
-      "action": "Eliminate pure poetic/abstract lines in favor of situational everyday scenarios."
+      "pattern": "Generic Family Sentiment",
+      "evidence": "Videos about sisters and general motivational quotes received significantly lower engagement.",
+      "action": "Shift focus away from generic 'sister/brother' content unless it involves a high-tension emotional conflict."
     }
   ],
   "next_video": {
-    "topic": "रिश्ते",
-    "emotion": "Bittersweet / Unspoken Realization",
-    "hook_style": "Observational Real-Life Situation",
+    "topic": "रिश्ते (Husband-Wife)",
+    "emotion": "Melancholy/Reflection",
+    "hook_style": "Direct question about a common domestic habit",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A husband noticing how his wife keeps quiet during late-night tea after a small fight, leading to an emotional realization about silent care.",
-    "opening_direction": "Show a daily micro-moment: serving tea quietly after a disagreement without looking in the eyes.",
-    "twist_direction": "Reveal that despite the silence, she still remembered to add extra cardamom just the way he likes.",
-    "duration_seconds": 25,
-    "posting_window": "13:00 - 14:00 IST (aligned with lunch-break engagement seen in top video 'Shaadi Ke Baad Pyaar')",
-    "reason": "Capitalizes on the proven Husband-Wife relationship hook while keeping the story grounded in an authentic, subtle daily occurrence rather than melodrama."
+    "concept": "The silence between a couple after a long day of work.",
+    "opening_direction": "Start with the sound of a key in the door and the lack of greeting.",
+    "twist_direction": "Reveal that the silence isn't anger, but the exhaustion of two people who have forgotten how to talk to each other.",
+    "duration_seconds": 35,
+    "posting_window": "07:00 AM - 08:00 AM IST",
+    "reason": "Matches the high-performing time slots and thematic success of previous relationship-focused content."
   },
-  "experiment": "Testing conversational daily micro-narrative pacing instead of traditional audio-over-quote format in the Husband-Wife niche.",
-  "updated_at": "2026-12-07T23:56:47.924767+00:00",
-  "model_used": "gemini-3.6-flash",
-  "generated_at": "2026-12-07T23:57:10.758243+00:00"
+  "experiment": "Testing if 'unspoken silence' performs better than 'explicit conflict' in relationship content.",
+  "updated_at": "2026-12-08T11:08:07.268161+00:00",
+  "model_used": "gemini-3.1-flash-lite",
+  "generated_at": "2026-12-08T11:08:18.689075+00:00"
 }
