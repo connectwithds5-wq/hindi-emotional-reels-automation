@@ -1,35 +1,45 @@
 {
-  "confidence": "75%",
+  "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "The channel shows a strong preference for 'Husband-Wife' relationship dynamics, which significantly outperform generic family or sad shayari content. High-performing videos focus on specific, relatable marital tensions rather than broad emotional statements.",
+  "overall_summary": "Analysis of the historical data reveals a clear outlier in performance for husband-wife relationship dynamics ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1,770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1,679 views). General relationship advice and heavy emotional weight life moments also perform decently compared to abstract poetry or niche family topics which underperformed.",
   "winning_patterns": [
     {
-      "pattern": "Marital/Relationship Reality",
-      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1679 views) are the top performers.",
-      "action": "Double down on husband-wife relationship nuances."
+      "pattern": "Husband-Wife Relatable Dynamics",
+      "evidence": "Videos focusing on post-marriage love and partner understanding (my5mP9feI7s, or5gtaBpRVY) heavily outperformed everything else, pulling in 1,600+ views.",
+      "action": "Produce more micro-narratives focused on married life realities, unsaid expectations, and partner empathy."
+    },
+    {
+      "pattern": "Direct, Real-Life Relatable Questions",
+      "evidence": "Titles framed as a direct question or common emotional dilemma (e.g., NO5fdHLxFL4, rl_ycNbXZ_g) outperform vague poetic titles.",
+      "action": "Use conversational, direct hooks that make the viewer instantly reflect on their personal life."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Sad Shayari",
-      "evidence": "Videos like 'जिस दिन सच लिखूंगा' (22 views) show that abstract, poetic sadness performs significantly worse than grounded, real-life scenarios.",
-      "action": "Shift focus from abstract poetry to specific, observable life situations."
+      "pattern": "Abstract or Pure Shayari/Poetry",
+      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा 💔' (YdWh4cDOE64) only got 22 views, indicating poor hook-rate for heavy abstract text.",
+      "action": "Avoid abstract, overly dramatic poetry hooks; ground the emotion in tangible everyday scenarios."
+    },
+    {
+      "pattern": "Under-explored Family Segments",
+      "evidence": "Specific family member tokens like sister-focused shorts (jfmMztnam_A) generated very low traction (19 views).",
+      "action": "Pivot away from niche family roles and concentrate on core romantic and universal self-reflection themes."
     }
   ],
   "next_video": {
-    "topic": "रिश्ते (Husband-Wife)",
-    "emotion": "Empathy/Realization",
-    "hook_style": "Direct question about a common domestic habit",
-    "story_structure": "Simple: A husband ignoring a small request -> Relatable: The wife's silent expectation of help -> Twist: The realization that 'help' wasn't the point, 'being seen' was.",
-    "concept": "The unspoken expectation in a marriage",
-    "opening_direction": "Start with a close-up of a cup of tea getting cold on a table while the husband is on his phone.",
-    "twist_direction": "End with the realization that the wife didn't want the tea to be drunk, she wanted the 5 minutes of conversation that came with it.",
-    "duration_seconds": 35,
-    "posting_window": "07:00 AM - 08:00 AM IST",
-    "reason": "Matches the high-performing 'Husband-Wife' topic and leverages the morning routine slot that worked for previous successful videos."
+    "topic": "रिश्ते",
+    "emotion": "नुकसान और पछतावा",
+    "hook_style": "Conversational realization",
+    "story_structure": "simple -> relatable -> twist",
+    "concept": "A short look at how couples slowly stop fighting and start ignoring each other, which is actually the death of a relationship.",
+    "opening_direction": "जब इंसान झगड़ना बंद कर दे, तो समझो रिश्ता सुधर नहीं रहा, खत्म हो रहा है।",
+    "twist_direction": "खामोशी सुकून नहीं लाती, दूरियां ले आती है।",
+    "duration_seconds": 15,
+    "posting_window": "13:00 - 14:00",
+    "reason": "Aligns with the proven high-performing husband-wife and relationship reality niche while testing a fresh emotional angle on silence in relationships."
   },
-  "experiment": "Testing if 'silent observation' (visual storytelling) performs better than 'voice-over heavy' narration in relationship content.",
-  "updated_at": "2026-12-08T22:32:01.516734+00:00",
-  "model_used": "gemini-3.1-flash-lite",
-  "generated_at": "2026-12-08T22:32:03.816082+00:00"
+  "experiment": "Testing if shifting the husband-wife relationship angle from 'love fading' to 'danger of silent indifference' retains high view counts.",
+  "updated_at": "2026-12-09T07:48:42.838229+00:00",
+  "model_used": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-09T07:48:46.213677+00:00"
 }
