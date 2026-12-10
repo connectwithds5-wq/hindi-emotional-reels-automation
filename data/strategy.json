@@ -1,40 +1,45 @@
 {
-  "confidence": "75%",
+  "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "The channel shows a clear preference for 'Husband-Wife Relationship' dynamics, which significantly outperformed generic family or sad shayari content. High-performing videos (1770 and 1679 views) focus on specific, relatable marital tensions rather than broad emotional statements.",
+  "overall_summary": "Analysis of the performance data reveals clear outliers in husband-wife relationship dynamics (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1,770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1,680 views), significantly outperforming standalone family shayaris or general abstract heartbreak quotes. Relatable marital reality and unspoken compromises drive much higher engagement.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Dynamics",
-      "evidence": "Videos focusing on marriage (my5mP9feI7s, or5gtaBpRVY) received 10x more views than other topics.",
-      "action": "Double down on marital communication gaps and unspoken expectations."
+      "pattern": "Husband-Wife Relatable Dynamics",
+      "evidence": "Videos focusing on post-marriage reality and spousal understanding achieved the highest views on the channel (1,770 and 1,680 views respectively).",
+      "action": "Double down on mature relationship dynamics, everyday misunderstandings, and emotional shifts after marriage."
     },
     {
-      "pattern": "Direct Address to the viewer",
-      "evidence": "Titles starting with 'Patni ki ye baat...' or 'Shaadi ke baad...' drive higher engagement.",
-      "action": "Use titles that frame the content as a necessary lesson for a specific relationship role."
+      "pattern": "Direct, Question-Based Hooks",
+      "evidence": "Titles framed as direct relatable questions ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?') sparked curiosity and higher initial click-through and retention.",
+      "action": "Use conversational, piercing questions about everyday relationship struggles instead of generic poetic statements."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Sad Shayari/Poetry",
-      "evidence": "Videos like 'Jis din sach likhunga' (22 views) failed to gain traction compared to narrative-based content.",
-      "action": "Shift from abstract poetry to concrete, situational storytelling."
+      "pattern": "Abstract or Overly Poetic Shayari",
+      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received very low engagement (22 views).",
+      "action": "Avoid heavy, abstract philosophical poetry; ground emotional points in specific, recognizable domestic or interpersonal scenarios."
+    },
+    {
+      "pattern": "Low-Sample Niche Expansion",
+      "evidence": "Isolated family topics without immediate universal tension (like specific sibling clips with low views) underperformed.",
+      "action": "Prioritize broad emotional pain points that apply universally to couples and close bonds."
     }
   ],
   "next_video": {
-    "topic": "Husband Wife Relationship",
-    "emotion": "Reflective/Nostalgic",
-    "hook_style": "Problem-oriented question",
-    "story_structure": "Simple: A couple sitting in silence after a long day -> Relatable: The phone is the third person in the room -> Twist: Realizing they know each other's digital habits but not their current worries.",
-    "concept": "The silence between a couple is not always peace; sometimes it is a wall.",
-    "opening_direction": "Start with a visual of a couple scrolling on phones in bed.",
-    "twist_direction": "End with the husband realizing he hasn't asked 'How was your day?' in weeks.",
-    "duration_seconds": 45,
-    "posting_window": "07:00 AM - 08:00 AM",
-    "reason": "Historical data shows morning uploads (07:00-08:00) correlate with higher reach for relationship-based content."
+    "topic": "रिश्ते",
+    "emotion": "नस्टैल्जिया और अकेलापन (Nostalgia and silent distance)",
+    "hook_style": "Conversational observation about changing habits after a few years of marriage",
+    "story_structure": "simple -> relatable -> twist",
+    "concept": "A realization about how late-night conversations between a couple slowly turn into silent scrolling on separate phones, capturing the quiet drift in a long-term relationship.",
+    "opening_direction": "Start with a simple observation: 'शुरुआत में रातें बात करते-करते सुबह हो जाती थीं...'",
+    "twist_direction": "Reveal the painful current reality: '...अब बस गुड नाइट बोलकर दोनों अपने-अपने फोन की नीली रोशनी में खो जाते हैं। फासला दूरी का नहीं, ख़ामोशी का है।'",
+    "duration_seconds": 12,
+    "posting_window": "01:00 PM - 02:00 PM IST",
+    "reason": "Building directly upon the top-performing husband-wife relationship format while testing a subtler emotional nuance (silent emotional drift vs active conflict)."
   },
-  "experiment": "Testing if 'Digital Disconnect' in modern marriages performs as well as 'General Marital Advice'.",
-  "updated_at": "2026-12-09T23:37:33.656842+00:00",
-  "model_used": "gemini-3.1-flash-lite",
-  "generated_at": "2026-12-09T23:37:55.400299+00:00"
+  "experiment": "Testing whether subtle emotional distance in marriage performs as well as direct conflict-based relationship titles.",
+  "updated_at": "2026-12-10T14:43:39.310283+00:00",
+  "model_used": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-10T14:44:01.400152+00:00"
 }
