@@ -1,45 +1,45 @@
 {
   "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "Analysis of the performance data reveals clear outliers in husband-wife relationship dynamics (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1,770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1,680 views), significantly outperforming standalone family shayaris or general abstract heartbreak quotes. Relatable marital reality and unspoken compromises drive much higher engagement.",
+  "overall_summary": "Analysis of historical performance shows clear outperformance in husband-wife relationship and everyday family relationship dynamics compared to abstract sad shayari or general motivational shorts. Videos focusing on marital realities (Shaadi ke baad pyaar, Patni ki yeh baat) generated significantly higher views (1680-1770 views) than poetry or niche emotional monologues.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relatable Dynamics",
-      "evidence": "Videos focusing on post-marriage reality and spousal understanding achieved the highest views on the channel (1,770 and 1,680 views respectively).",
-      "action": "Double down on mature relationship dynamics, everyday misunderstandings, and emotional shifts after marriage."
+      "pattern": "Husband-Wife Relationship Dynamics",
+      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1680 views) heavily outperformed all other topics.",
+      "action": "Double down on married life realities, unsaid expectations, and emotional disconnects in modern relationships."
     },
     {
       "pattern": "Direct, Question-Based Hooks",
-      "evidence": "Titles framed as direct relatable questions ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?') sparked curiosity and higher initial click-through and retention.",
-      "action": "Use conversational, piercing questions about everyday relationship struggles instead of generic poetic statements."
+      "evidence": "Titles framing a relatable psychological or emotional question about everyday life drive higher curiosity clicks.",
+      "action": "Continue using direct, conversational questions addressing common domestic and emotional friction."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract or Overly Poetic Shayari",
+      "pattern": "Abstract Sad Shayari & Heavy Poetry",
       "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received very low engagement (22 views).",
-      "action": "Avoid heavy, abstract philosophical poetry; ground emotional points in specific, recognizable domestic or interpersonal scenarios."
+      "action": "Move away from overly poetic, bitter, or high-literary sad shayaris; keep the language grounded and conversational."
     },
     {
-      "pattern": "Low-Sample Niche Expansion",
-      "evidence": "Isolated family topics without immediate universal tension (like specific sibling clips with low views) underperformed.",
-      "action": "Prioritize broad emotional pain points that apply universally to couples and close bonds."
+      "pattern": "Generic Single-Word/Low-Context Family Tropes",
+      "evidence": "Early sister emotional videos (e.g., 'बहन सिर्फ घर की रौनक होती है' with 19 views) lacked a specific situational hook.",
+      "action": "If doing family content, anchor it to a specific real-life micro-moment rather than a blanket statement."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "नस्टैल्जिया और अकेलापन (Nostalgia and silent distance)",
-    "hook_style": "Conversational observation about changing habits after a few years of marriage",
+    "emotion": "निराशा और अपनापन (Realization & Emotional Distance)",
+    "hook_style": "Direct observational statement about unspoken distance between partners",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A realization about how late-night conversations between a couple slowly turn into silent scrolling on separate phones, capturing the quiet drift in a long-term relationship.",
-    "opening_direction": "Start with a simple observation: 'शुरुआत में रातें बात करते-करते सुबह हो जाती थीं...'",
-    "twist_direction": "Reveal the painful current reality: '...अब बस गुड नाइट बोलकर दोनों अपने-अपने फोन की नीली रोशनी में खो जाते हैं। फासला दूरी का नहीं, ख़ामोशी का है।'",
-    "duration_seconds": 12,
-    "posting_window": "01:00 PM - 02:00 PM IST",
-    "reason": "Building directly upon the top-performing husband-wife relationship format while testing a subtler emotional nuance (silent emotional drift vs active conflict)."
+    "concept": "A couple sitting in complete silence after a long day, scrolling phones, realizing they have nothing left to argue about—because indifference has replaced anger.",
+    "opening_direction": "जब गुस्से से ज्यादा खतरनाक किसी रिश्ते में 'चुप रहना' हो जाए...",
+    "twist_direction": "लड़ाई खत्म होना जीत नहीं होती, कई बार वो रिश्ते के खत्म होने की पहली खामोश चीख होती है।",
+    "duration_seconds": 35,
+    "posting_window": "13:00 - 15:00 IST",
+    "reason": "Leverages the proven high-performing husband-wife / relationship friction pattern while avoiding generic poetry in favor of a relatable, high-retention emotional micro-story."
   },
-  "experiment": "Testing whether subtle emotional distance in marriage performs as well as direct conflict-based relationship titles.",
-  "updated_at": "2026-12-10T14:43:39.310283+00:00",
+  "experiment": "Testing if shifting the husband-wife theme from external expectations to internal emotional silence increases retention and comments.",
+  "updated_at": "2026-12-11T07:44:07.550022+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-10T14:44:01.400152+00:00"
+  "generated_at": "2026-12-11T07:44:10.271769+00:00"
 }
