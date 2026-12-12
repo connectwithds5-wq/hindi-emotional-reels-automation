@@ -1,45 +1,35 @@
 {
-  "confidence": "65%",
+  "confidence": "70%",
   "data_points": 14,
-  "overall_summary": "Analysis of the performance data reveals clear outliers in husband-wife relationship dynamics (e.g., videos 'my5mP9feI7s' and 'or5gtaBpRVY' with 1,770 and 1,680 views respectively), vastly outperforming general family or generic sad poetry shorts. Family bonds like mothers and fathers also perform moderately well, while abstract or heavy poetry ('जिस दिन सच लिखूंगा') underperforms.",
+  "overall_summary": "The channel shows a clear preference for 'Husband-Wife' relationship dynamics over generic family or motivational content. High-performing videos (1770 and 1680 views) focus on specific, relatable marital tensions, while generic family content (sister/brother) underperforms significantly.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Realities",
-      "evidence": "Videos focusing on married life ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?' and 'पत्नी की ये बात हर पति को समझनी चाहिए') gained nearly 1,700 views each, the highest on the channel.",
-      "action": "Double down on domestic relationship complexities and partner expectations."
-    },
-    {
-      "pattern": "Relatable Family Check-ins",
-      "evidence": "Mom and dad shorts ('माँ जब पूछती है' and 'पापा कभी कहते नहीं') secured strong baseline engagement (140-270 views).",
-      "action": "Continue utilizing daily subtle parental sacrifices as reliable emotional anchors."
+      "pattern": "Husband-Wife Relationship Dynamics",
+      "evidence": "Videos regarding marriage (my5mP9feI7s, or5gtaBpRVY) received 10x more views than other topics.",
+      "action": "Double down on marital communication and unspoken expectations."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract or Cynical Poetry",
-      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' generated very low traction (22 views).",
-      "action": "Avoid overly dramatic, bitter, or generalized poetic rants; stick to grounded emotional observations."
-    },
-    {
-      "pattern": "Low-sample niche family segments",
-      "evidence": "Early sister/brother tests ('बहन सिर्फ घर की रौनक होती है') hovered around 19-140 views depending on execution.",
-      "action": "Limit pure sibling content until core relationship audience scales further."
+      "pattern": "Generic Sibling/Family Sentiment",
+      "evidence": "Sister/Brother-focused videos (jfmMztnam_A, fAAoIQCRMXU) consistently underperform, averaging <150 views.",
+      "action": "Shift focus away from generic family tributes toward specific, complex interpersonal conflicts."
     }
   ],
   "next_video": {
-    "topic": "रिश्ते",
-    "emotion": "nostalgia and realization",
-    "hook_style": "Observation about silent changes in long-term relationships",
-    "story_structure": "simple -> relatable -> twist",
-    "concept": "A working husband notices his wife saved his old phone number with a sweet nickname, but now it's just his first name, reflecting the quiet emotional distance in routine married life.",
-    "opening_direction": "Start with the small everyday act of scrolling through a phone screen late at night.",
-    "twist_direction": "Realizing that while living under the same roof, the titles we give each other in our hearts quietly change.",
+    "topic": "Husband-Wife Relationship",
+    "emotion": "Bittersweet realization",
+    "hook_style": "Direct question about a common household habit",
+    "story_structure": "Simple: A husband ignoring a small request -> Relatable: The wife stops asking because she's tired -> Twist: The husband realizes the silence is louder than the nagging.",
+    "concept": "The silence after the arguments",
+    "opening_direction": "Start with a visual of a quiet kitchen or living room at night.",
+    "twist_direction": "End with the realization that when she stops complaining, it's not peace, it's detachment.",
     "duration_seconds": 35,
-    "posting_window": "13:00 - 15:00 IST",
-    "reason": "Capitalizes on the proven high-performing husband-wife relationship topic while integrating a subtle, grounded emotional twist that drives high watch time."
+    "posting_window": "07:00 AM - 08:00 AM IST",
+    "reason": "Matches the high-performing time slots and successful topic cluster identified in the data."
   },
-  "experiment": "Testing if shifting from broad marital complaints to a specific physical micro-detail (contact names on a phone) increases comment engagement and retention.",
-  "updated_at": "2026-12-12T01:45:49.034677+00:00",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-12T01:45:51.558480+00:00"
+  "experiment": "Testing if 'Relationship Detachment' (a more mature theme) performs better than 'Relationship Advice' (the previous winning format).",
+  "updated_at": "2026-12-12T17:10:43.513926+00:00",
+  "model_used": "gemini-3.1-flash-lite",
+  "generated_at": "2026-12-12T17:10:49.101754+00:00"
 }
