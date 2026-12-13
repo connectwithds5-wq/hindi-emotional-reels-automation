@@ -1,35 +1,45 @@
 {
-  "confidence": "70%",
+  "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "The channel shows a clear preference for 'Husband-Wife' relationship dynamics over generic family or motivational content. High-performing videos (1770 and 1680 views) focus on specific, relatable marital tensions, while generic family content (sister/brother) underperforms significantly.",
+  "overall_summary": "Analysis of historical performance indicates that deep relationship dynamics between couples (husband-wife) significantly outperform generic poetry, religious, or sibling-focused content. Videos targeting marital life and relationship compromises achieved the highest reach and engagement (1.7k+ views), whereas high-minded poetry or hyper-niche family topics underperformed severely.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Dynamics",
-      "evidence": "Videos regarding marriage (my5mP9feI7s, or5gtaBpRVY) received 10x more views than other topics.",
-      "action": "Double down on marital communication and unspoken expectations."
+      "pattern": "Husband-Wife Relationship Realities",
+      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' and 'पत्नी की ये बात हर पति को समझनी चाहिए' received 1770 and 1680 views respectively, significantly higher than channel averages.",
+      "action": "Focus core production heavily on marital understanding, unsaid sacrifices, and emotional distance in modern relationships."
+    },
+    {
+      "pattern": "Relatable Behavioral Reality Checks",
+      "evidence": "Content focusing on everyday psychological truths in bonds ('Har Baar Sorry Bolne Wala Galat Nahi Hota') performs solidly with ~400 views compared to low poetry views.",
+      "action": "Frame titles around common relationship arguments or unacknowledged emotional burdens."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Sibling/Family Sentiment",
-      "evidence": "Sister/Brother-focused videos (jfmMztnam_A, fAAoIQCRMXU) consistently underperform, averaging <150 views.",
-      "action": "Shift focus away from generic family tributes toward specific, complex interpersonal conflicts."
+      "pattern": "Abstract Sad Shayari & Poetry",
+      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा 💔' received only 22 views, showing low appetite for vague poetic angst.",
+      "action": "Avoid generic sad poetry openings; anchor content in tangible daily domestic situations."
+    },
+    {
+      "pattern": "Low-performing Family Sub-niches",
+      "evidence": "Sister emotional videos ('बहन सिर्फ घर की रौनक होती है') stalled at 19 views.",
+      "action": "Deprioritize standalone sibling content unless tied to a broader marital or life partnership conflict."
     }
   ],
   "next_video": {
-    "topic": "Husband-Wife Relationship",
-    "emotion": "Bittersweet realization",
-    "hook_style": "Direct question about a common household habit",
-    "story_structure": "Simple: A husband ignoring a small request -> Relatable: The wife stops asking because she's tired -> Twist: The husband realizes the silence is louder than the nagging.",
-    "concept": "The silence after the arguments",
-    "opening_direction": "Start with a visual of a quiet kitchen or living room at night.",
-    "twist_direction": "End with the realization that when she stops complaining, it's not peace, it's detachment.",
+    "topic": "रिश्ते",
+    "emotion": "गुमसुम प्यार और अनकही दूरियां",
+    "hook_style": "Domestic observation hook",
+    "story_structure": "simple -> relatable -> twist",
+    "concept": "जब साल बीतने के साथ पति-पत्नी के बीच बातें खत्म हो जाती हैं और सिर्फ जिम्मेदारियां बचती हैं",
+    "opening_direction": "शुरुआत इस बात से करें कि कैसे कभी घंटों फोन पर बात करने वाले अब सिर्फ चाय कप की आवाज पर एक-दूसरे को देखते हैं।",
+    "twist_direction": "अंत में यह मोड़ दें कि असल दूरी कमरों की नहीं, बल्कि उस अनकहे डर की है कि 'कहीं वह बदल तो नहीं गया'।",
     "duration_seconds": 35,
-    "posting_window": "07:00 AM - 08:00 AM IST",
-    "reason": "Matches the high-performing time slots and successful topic cluster identified in the data."
+    "posting_window": "13:00 - 15:00",
+    "reason": "Capitalizes on the proven high-performing husband-wife relationship niche while testing a more mature, silent emotional angle."
   },
-  "experiment": "Testing if 'Relationship Detachment' (a more mature theme) performs better than 'Relationship Advice' (the previous winning format).",
-  "updated_at": "2026-12-12T17:10:43.513926+00:00",
-  "model_used": "gemini-3.1-flash-lite",
-  "generated_at": "2026-12-12T17:10:49.101754+00:00"
+  "experiment": "Testing if shifting from direct advice-based relationship titles to atmospheric silent-distance observation maintains the high view count of previous husband-wife hits.",
+  "updated_at": "2026-12-13T07:00:10.513394+00:00",
+  "model_used": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-13T07:00:13.545147+00:00"
 }
