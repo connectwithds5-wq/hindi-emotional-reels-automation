@@ -1,45 +1,35 @@
 {
-  "confidence": "70%",
+  "confidence": "75%",
   "data_points": 14,
-  "overall_summary": "Analysis of historical performance shows that complex, dramatic shayari and niche family topics (like sisters) underperformed, whereas relatable husband-wife relationship dynamics and everyday emotional realities ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?' - 1770 views, 'पत्नी की ये बात हर पति को समझनी चाहिए' - 1680 views) massively outperformed other content.",
+  "overall_summary": "The channel shows a clear preference for 'Husband-Wife Relationship' dynamics, which significantly outperformed other family-oriented or generic emotional content. High-performing videos focus on specific, relatable marital tensions rather than broad emotional quotes.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Realities",
-      "evidence": "Videos focusing on post-marriage dynamics and spousal understanding achieved the highest views on the channel (1,770 and 1,680 views).",
-      "action": "Double down on nuanced, everyday marital emotional challenges rather than generic heartbreak."
-    },
-    {
-      "pattern": "Direct Relatable Addressing",
-      "evidence": "Titles framing a common dilemma or realization about loved ones (e.g., 'Har Baar Sorry Bolne Wala Galat Nahi Hota') perform moderately well.",
-      "action": "Use conversational hooks that speak directly to the viewer's personal guilt or realization."
+      "pattern": "Husband-Wife Relationship Dynamics",
+      "evidence": "Videos 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1680 views) are the clear outliers.",
+      "action": "Double down on marital/relationship reality checks."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Heavy Poetic Shayari",
-      "evidence": "Videos relying heavily on dramatic poetry ('जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा') received very low engagement (22 views).",
-      "action": "Move away from abstract poetic wording and focus on grounded, real-life conversational scenarios."
-    },
-    {
-      "pattern": "Low-performing Family Segments",
-      "evidence": "Initial sister-focused videos received minimal traction (19 and 140 views compared to parent and partner topics).",
-      "action": "Pause deep-dive sister content for now and prioritize partner or parental bonds."
+      "pattern": "Generic Emotional/Shayari content",
+      "evidence": "Videos like 'जिस दिन सच लिखूंगा' (22 views) and 'बहन सिर्फ घर की रौनक होती है' (19 views) performed poorly compared to relationship-specific content.",
+      "action": "Avoid abstract poetry; focus on concrete, everyday relationship scenarios."
     }
   ],
   "next_video": {
-    "topic": "रिश्ते",
-    "emotion": "अहसास और दूरी",
-    "hook_style": "Realization-based direct address",
-    "story_structure": "simple -> relatable -> twist",
-    "concept": "A realization about how couples slowly stop fighting and start ignoring each other after a few years of marriage, mistaking peace for happiness.",
-    "opening_direction": "शुरुआत में कहें: 'लड़ाई होना बंद हो जाए ना, तो रिश्ता सुधरता नहीं… खत्म होने लगता है।'",
-    "twist_direction": "अंत में मोड़ दें कि जिस दिन पार्टनर ने कम बोलना शुरू कर दिया, समझ लेना वह अब आपको मनाने की उम्मीद छोड़ चुका है।",
-    "duration_seconds": 30,
-    "posting_window": "13:00 - 15:00",
-    "reason": "Aligns directly with the top-performing husband-wife relationship pattern while utilizing a fresh emotional angle on silent distance."
+    "topic": "Husband Wife Relationship",
+    "emotion": "Bittersweet realization",
+    "hook_style": "Direct question about a common household habit",
+    "story_structure": "Simple: A husband ignoring a small request -> Relatable: The wife stops asking after a while -> Twist: The silence is more painful than the argument.",
+    "concept": "The silence after a fight",
+    "opening_direction": "Start with a visual of a phone screen showing a missed text or a quiet dinner table.",
+    "twist_direction": "The realization that the lack of arguments means the partner has stopped caring enough to fix things.",
+    "duration_seconds": 45,
+    "posting_window": "13:00 - 14:00 IST",
+    "reason": "Matches the peak engagement time of the most successful videos (13:12 and 07:28) and targets the proven high-interest topic."
   },
-  "experiment": "Testing if shifting from high-drama marital problems to subtle emotional communication gaps maintains the high view count of previous relationship hits.",
-  "updated_at": "2026-12-13T23:00:05.234797+00:00",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-13T23:00:08.862902+00:00"
+  "experiment": "Testing if 'Relationship Silence' (a specific, painful nuance) performs better than 'Relationship Conflict' (the previous winning topic).",
+  "updated_at": "2026-12-14T10:55:24.626681+00:00",
+  "model_used": "gemini-3.1-flash-lite",
+  "generated_at": "2026-12-14T10:55:27.184041+00:00"
 }
