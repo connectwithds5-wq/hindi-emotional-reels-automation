@@ -1,40 +1,35 @@
 {
   "confidence": "75%",
   "data_points": 14,
-  "overall_summary": "The channel shows a clear preference for 'Husband-Wife' and 'Relationship Reality' content, which significantly outperforms family-based emotional content. High-performing videos (1770 and 1680 views) focus on marital dynamics and unspoken emotional burdens in relationships.",
+  "overall_summary": "The channel shows a clear preference for 'Husband-Wife' relationship dynamics, which significantly outperform family-centric or generic motivational content. Emotional depth regarding marital communication is the primary driver of engagement.",
   "winning_patterns": [
     {
-      "pattern": "Marital/Relationship Dynamics",
-      "evidence": "Videos about husband-wife relationships (my5mP9feI7s, or5gtaBpRVY) received 10x-15x more views than general family or motivational content.",
-      "action": "Double down on relationship-based emotional storytelling."
-    },
-    {
-      "pattern": "Direct Address Hooks",
-      "evidence": "Titles posing a question or addressing a specific person (e.g., 'Shaadi ke baad...', 'Patni ki ye baat...') drive higher engagement.",
-      "action": "Use conversational, question-based titles."
+      "pattern": "Husband-Wife Relationship Dynamics",
+      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1680 views) are the top performers.",
+      "action": "Double down on marital intimacy and communication struggles."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Family Sentiment",
-      "evidence": "Videos about sisters or general motivation (jfmMztnam_A, YdWh4cDOE64) have significantly lower reach.",
-      "action": "Shift focus away from generic family tropes unless they involve a specific, high-tension emotional conflict."
+      "pattern": "Generic Family/Motivational Content",
+      "evidence": "Videos about sisters or general self-motivation (e.g., 19 views, 174 views) show significantly lower reach compared to relationship-specific content.",
+      "action": "Shift focus away from general family tropes unless they involve a specific, high-tension emotional conflict."
     }
   ],
   "next_video": {
-    "topic": "Husband-Wife Relationship",
+    "topic": "रिश्ते (Husband-Wife)",
     "emotion": "Melancholy/Reflection",
-    "hook_style": "Question-based",
-    "story_structure": "Simple: A husband coming home late -> Relatable: The silence between the couple at dinner -> Twist: The realization that they are living together but have stopped 'talking'.",
-    "concept": "The silence in a room is louder than an argument.",
-    "opening_direction": "Start with the sound of a key in the door and the lack of a greeting.",
-    "twist_direction": "Reveal that the distance isn't physical, but emotional, and ask the viewer if they are also living with a stranger.",
-    "duration_seconds": 35,
-    "posting_window": "07:00 AM - 08:00 AM IST",
-    "reason": "Aligns with the proven high-performing niche of relationship reality while maintaining the channel's emotional tone."
+    "hook_style": "Direct question about a common silent struggle",
+    "story_structure": "Simple: A husband coming home late -> Relatable: The silence between the couple at dinner -> Twist: Realizing that the silence isn't anger, but the exhaustion of trying to keep the relationship alive.",
+    "concept": "The unspoken distance in a long-term marriage.",
+    "opening_direction": "Start with the sound of a key in the door and a clock ticking, followed by: 'क्या घर आने के बाद भी आप दोनों के बीच सन्नाटा रहता है?'",
+    "twist_direction": "End with the realization that 'बातें खत्म होने से रिश्ते खत्म नहीं होते, बस जज्बात थक जाते हैं'.",
+    "duration_seconds": 45,
+    "posting_window": "13:00 - 14:00 IST",
+    "reason": "Aligns with the high-performing 'Husband-Wife' category and targets the peak engagement window observed in successful videos."
   },
-  "experiment": "Testing if 'emotional distance' in relationships performs as well as 'misunderstanding' in relationships.",
-  "updated_at": "2026-12-16T04:30:21.464060+00:00",
+  "experiment": "Testing a 'silent observation' hook style versus the previous 'direct address' style to see if visual storytelling increases retention.",
+  "updated_at": "2026-12-16T15:35:15.771580+00:00",
   "model_used": "gemini-3.1-flash-lite",
-  "generated_at": "2026-12-16T04:30:24.236892+00:00"
+  "generated_at": "2026-12-16T15:35:20.651949+00:00"
 }
