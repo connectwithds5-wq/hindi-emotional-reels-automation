@@ -1,45 +1,45 @@
 {
   "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "Analysis of the performance data reveals clear outliers in content centered around complex husband-wife relationships and marriage dynamics, which significantly outperformed general family or standalone poetic shayari. Content focusing on everyday relationship tensions and partner perspectives generates the highest views and engagement.",
+  "overall_summary": "Data clearly shows that complex poetic shayari performs poorly compared to grounded, highly relatable husband-wife or relationship dynamic realities. Content focusing on domestic relationships (Husband-Wife) generates significantly higher views (1,600+), whereas abstract or niche emotional poetry struggles.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Dynamics",
-      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,680 views) achieved the highest viewership by far.",
-      "action": "Double down on husband-wife relationship themes, focusing on post-marriage reality, silent sacrifices, and emotional distance."
+      "pattern": "Husband-Wife Dynamics",
+      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,680 views) massively outperformed all other topics.",
+      "action": "Focus heavily on everyday relationship truths, unspoken expectations, and emotional distance between partners."
     },
     {
-      "pattern": "Relatable Everyday Partnership Dilemmas",
-      "evidence": "Titles framing common relationship misunderstandings ('Har Baar Sorry Bolne Wala Galat Nahi Hota') perform moderately well at 396 views.",
-      "action": "Use conversational premises that address unsaid feelings between partners instead of heavy, abstract poetry."
+      "pattern": "Direct Relatable Question Hooks",
+      "evidence": "Titles framing a common domestic or psychological dilemma drive higher initial click-through and watch time.",
+      "action": "Use conversational, inquisitive titles that force self-reflection on relationship realities."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract or Heavy Poetic Shayari",
-      "evidence": "Videos with overly poetic or dramatic phrasing like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' gained only 22 views.",
-      "action": "Avoid cryptic or overly literary titles and hooks; keep the language accessible and grounded in real-life scenarios."
+      "pattern": "Abstract / Poetic Sad Shayari",
+      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received only 22 views.",
+      "action": "Avoid overly dramatic, literary, or cryptic poetry hooks; ground the pain in everyday situations."
     },
     {
-      "pattern": "Low-Impact Sibling Content",
-      "evidence": "Sister-focused emotional videos ('बहन सिर्फ घर की रौनक होती है') yielded very low views (19 and 140).",
-      "action": "Temporarily pause or significantly pivot the angle on sibling content unless tied to a strong universal conflict."
+      "pattern": "Niche Family Member One-Offs",
+      "evidence": "Sister-focused emotional shorts ('बहन सिर्फ घर की रौनक होती है') stalled around 19 to 140 views.",
+      "action": "Deprioritize standalone family tribute videos unless tied to a universal relationship friction point."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "निराशा और अपनापन (Disappointment & Longing)",
-    "hook_style": "Direct observation about silent treatment in marriage",
+    "emotion": "निराशा और अपनापन (Resignation and unspoken affection)",
+    "hook_style": "Observation of daily routine silence",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A short piece on how couples stop fighting and start staying silent, realizing that absolute silence in a house is louder than arguments.",
-    "opening_direction": "जब घर में झगड़े बंद हो जाएं और सिर्फ खामोशी बचे...",
-    "twist_direction": "खामोशी का मतलब सुकून नहीं, बल्कि दिल का टूटकर उम्मीद छोड़ देना होता है।",
+    "concept": "A couple sitting in complete silence after a minor argument, where the wife silently keeps his favorite tea cup on the table without speaking a word.",
+    "opening_direction": "Start with the quiet sound of a tea cup placing on the wooden table and a text overlay about how arguments don't end with a fight, but with silence.",
+    "twist_direction": "Reveal that the silence isn't anger—it's the fear that speaking one more word might break what's left of the relationship.",
     "duration_seconds": 35,
-    "posting_window": "07:00 AM - 09:00 AM",
-    "reason": "Leverages the proven high-performing husband-wife / relationship theme while avoiding abstract poetry in favor of a relatable emotional reality."
+    "posting_window": "13:00 - 15:00",
+    "reason": "Aligns with the top-performing husband-wife relationship category while testing an observational, non-verbal emotional hook to improve retention."
   },
-  "experiment": "Testing if shifting relationship focus from general arguments to the psychological impact of 'silence' retains the high view counts seen in previous couple-centric shorts.",
-  "updated_at": "2026-12-17T16:47:43.363115+00:00",
+  "experiment": "Testing an observational, non-verbal situational hook in the proven husband-wife relationship niche to improve average view duration.",
+  "updated_at": "2026-12-17T21:27:01.943880+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-17T16:47:52.600891+00:00"
+  "generated_at": "2026-12-17T21:27:04.760390+00:00"
 }
