@@ -1,35 +1,45 @@
 {
-  "confidence": "75%",
+  "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "The channel shows a strong preference for 'Husband-Wife' relationship dynamics, which significantly outperform general family or generic emotional content. High-performing videos focus on specific interpersonal conflicts or realizations within marriage.",
+  "overall_summary": "Analysis of the performance data reveals clear outliers in content centered around complex husband-wife relationships and marriage dynamics, which significantly outperformed general family or standalone poetic shayari. Content focusing on everyday relationship tensions and partner perspectives generates the highest views and engagement.",
   "winning_patterns": [
     {
       "pattern": "Husband-Wife Relationship Dynamics",
-      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya' (1770 views) and 'Patni ki ye baat...' (1680 views) are the clear outliers.",
-      "action": "Double down on marital relationship insights and unspoken expectations."
+      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,680 views) achieved the highest viewership by far.",
+      "action": "Double down on husband-wife relationship themes, focusing on post-marriage reality, silent sacrifices, and emotional distance."
+    },
+    {
+      "pattern": "Relatable Everyday Partnership Dilemmas",
+      "evidence": "Titles framing common relationship misunderstandings ('Har Baar Sorry Bolne Wala Galat Nahi Hota') perform moderately well at 396 views.",
+      "action": "Use conversational premises that address unsaid feelings between partners instead of heavy, abstract poetry."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Family Sentimentality",
-      "evidence": "Videos about siblings (19 views) and generic motivational content (142-174 views) show significantly lower engagement compared to relationship-focused content.",
-      "action": "Avoid generic 'sister/brother' tributes unless they involve a specific, non-cliché conflict."
+      "pattern": "Abstract or Heavy Poetic Shayari",
+      "evidence": "Videos with overly poetic or dramatic phrasing like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' gained only 22 views.",
+      "action": "Avoid cryptic or overly literary titles and hooks; keep the language accessible and grounded in real-life scenarios."
+    },
+    {
+      "pattern": "Low-Impact Sibling Content",
+      "evidence": "Sister-focused emotional videos ('बहन सिर्फ घर की रौनक होती है') yielded very low views (19 and 140).",
+      "action": "Temporarily pause or significantly pivot the angle on sibling content unless tied to a strong universal conflict."
     }
   ],
   "next_video": {
-    "topic": "रिश्ते (Husband-Wife)",
-    "emotion": "Melancholy/Reflection",
-    "hook_style": "Direct question about a common silent habit",
-    "story_structure": "Simple: A husband coming home late -> Relatable: The silence between them while eating dinner -> Twist: The realization that they are both waiting for the other to start the conversation first.",
-    "concept": "The silence between a couple is not always anger; sometimes it is just exhaustion.",
-    "opening_direction": "Start with the sound of a door closing and the clinking of plates, no music initially.",
-    "twist_direction": "End on the thought: 'Hum dono ne baat nahi ki, par hum dono ne ek dusre ka intezaar kiya.'",
+    "topic": "रिश्ते",
+    "emotion": "निराशा और अपनापन (Disappointment & Longing)",
+    "hook_style": "Direct observation about silent treatment in marriage",
+    "story_structure": "simple -> relatable -> twist",
+    "concept": "A short piece on how couples stop fighting and start staying silent, realizing that absolute silence in a house is louder than arguments.",
+    "opening_direction": "जब घर में झगड़े बंद हो जाएं और सिर्फ खामोशी बचे...",
+    "twist_direction": "खामोशी का मतलब सुकून नहीं, बल्कि दिल का टूटकर उम्मीद छोड़ देना होता है।",
     "duration_seconds": 35,
-    "posting_window": "07:00 AM - 08:30 AM IST",
-    "reason": "Matches the high-performing 'Husband-Wife' theme and targets the morning reflection window where users are most likely to engage with emotional content."
+    "posting_window": "07:00 AM - 09:00 AM",
+    "reason": "Leverages the proven high-performing husband-wife / relationship theme while avoiding abstract poetry in favor of a relatable emotional reality."
   },
-  "experiment": "Testing if 'silent, atmospheric' openings (ASMR-style) perform better than 'text-heavy' hooks for relationship content.",
-  "updated_at": "2026-12-17T10:19:33.175651+00:00",
-  "model_used": "gemini-3.1-flash-lite",
-  "generated_at": "2026-12-17T10:19:35.461137+00:00"
+  "experiment": "Testing if shifting relationship focus from general arguments to the psychological impact of 'silence' retains the high view counts seen in previous couple-centric shorts.",
+  "updated_at": "2026-12-17T16:47:43.363115+00:00",
+  "model_used": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-17T16:47:52.600891+00:00"
 }
