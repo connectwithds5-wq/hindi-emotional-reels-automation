@@ -1,35 +1,45 @@
 {
-  "confidence": "75%",
+  "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "The channel shows a strong preference for 'Husband-Wife' relationship dynamics, which significantly outperform general family or generic sad shayari content. High-performing videos (1.7k+ views) focus on marital communication and unspoken emotional labor, whereas generic emotional poetry receives low engagement.",
+  "overall_summary": "Analysis of the performance data reveals clear outliers in the husband-wife relationship category (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1,770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1,680 views), which significantly outperform standard poetic or parental emotional shorts. General family and relationship reality checks perform moderately well, while abstract poetry or very low-sample niche videos underperform.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Dynamics",
-      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya' and 'Patni ki ye baat har pati ko samajhni chahiye' received 1.7k+ views.",
-      "action": "Prioritize content that addresses specific, relatable marital tensions or realizations."
+      "pattern": "Husband-Wife Relationship Realities",
+      "evidence": "Videos focusing on post-marriage dynamics ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?', 'पत्नी की ये बात हर पति को समझनी चाहिए') garnered the highest views on the channel (1,600-1,800+ views).",
+      "action": "Double down on husband-wife emotional dynamics and unspoken marital realities."
+    },
+    {
+      "pattern": "Relatable Compromise and Accountability",
+      "evidence": "'Har Baar Sorry Bolne Wala Galat Nahi Hota' performed above average (396 views) compared to generic shayari.",
+      "action": "Incorporate subtle relationship compromises and everyday misunderstandings into the hooks."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Sad Shayari",
-      "evidence": "Videos like 'Jis din sach likhunga' received only 22 views.",
-      "action": "Stop producing abstract poetry; pivot to narrative-based storytelling."
+      "pattern": "Abstract or Heavy Poetry",
+      "evidence": "'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received only 22 views.",
+      "action": "Avoid overly dramatic or abstract philosophical poetry; stick to grounded, everyday scenarios."
+    },
+    {
+      "pattern": "Low Sample Niche Vibe",
+      "evidence": "Sister emotional video ('बहन सिर्फ घर की रौनक होती है') stalled at 19 views on its first iteration.",
+      "action": "Restructure niche family dynamics into broader relational conflict formats before revisiting."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "Melancholy/Reflection",
-    "hook_style": "Direct question about a common marital habit",
-    "story_structure": "Start with the routine of a couple ignoring each other after work -> Describe the silence in the room -> The twist is that they are both waiting for the other to initiate the apology.",
-    "concept": "The silence between a couple after a minor argument.",
-    "opening_direction": "Start with the sound of a ticking clock or a phone notification being ignored.",
-    "twist_direction": "Reveal that the silence isn't anger, but a fear of losing the argument.",
+    "emotion": "Nostalgia and silent regret",
+    "hook_style": "Direct observation of a changing daily habit between partners",
+    "story_structure": "simple -> relatable -> twist",
+    "concept": "A couple who used to talk for hours on the phone before marriage now scrolling silently side-by-side on the bed, realizing distance isn't physical anymore.",
+    "opening_direction": "Start with the sound of tapping phone screens in a quiet dark room.",
+    "twist_direction": "The realization that they are closer than ever in distance, yet completely strangers in conversation.",
     "duration_seconds": 35,
-    "posting_window": "07:00 AM - 08:30 AM IST",
-    "reason": "Matches the high-performing time slots and the proven interest in husband-wife relationship content."
+    "posting_window": "13:00 - 14:00 IST",
+    "reason": "Matches the proven high-performing husband-wife relationship format while tapping into relatable overthinking and silent distance."
   },
-  "experiment": "Testing a 'narrative-first' approach (storytelling) versus 'quote-first' (shayari) to see if narrative retention improves.",
-  "updated_at": "2026-12-18T14:14:39.038190+00:00",
-  "model_used": "gemini-3.1-flash-lite",
-  "generated_at": "2026-12-18T14:14:40.970913+00:00"
+  "experiment": "Testing if shifting the husband-wife theme from external advice to internal silent observation increases retention and comments.",
+  "updated_at": "2026-12-18T19:11:03.366585+00:00",
+  "model_used": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-18T19:11:05.767192+00:00"
 }
