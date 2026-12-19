@@ -1,45 +1,45 @@
 {
-  "confidence": "65%",
+  "confidence": "55%",
   "data_points": 14,
-  "overall_summary": "Analysis of the historical performance indicates that deep relationship dynamics, specifically husband-wife dynamics and everyday relationship realizations, vastly outperform generalized poetry or family member spotlights. Videos focusing on 'Shaadi Ke Baad Pyaar Kahan Chala Gaya' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,680 views) generated significantly higher engagement than standard sad shayari or niche family clips.",
+  "overall_summary": "Data shows a distinct breakout pattern around Husband-Wife relationship topics ('Shaadi Ke Baad Pyaar...' with 1,770 views and 'पत्नी की ये बात...' with 1,680 views), outperforming general family/sibling shayari and generic motivation which average under 200 views. However, overall dataset size is low (14 videos), requiring controlled exploration.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Realities",
-      "evidence": "Videos addressing marital life and mutual understanding (my5mP9feI7s and or5gtaBpRVY) gained 1,600+ views, which is 5x to 10x higher than average.",
-      "action": "Double down on mature relationship struggles, post-marriage emotional shifts, and unspoken household tensions."
+      "pattern": "Husband & Wife / Post-Marriage Relationship Dynamics",
+      "evidence": "Top 2 videos ('Shaadi Ke Baad Pyaar...' and 'पत्नी की ये बात...') reached ~1.7k+ views each, driving 70%+ of total channel engagements.",
+      "action": "Double down on real-life marital emotional nuance and unspoken gaps between couples."
     },
     {
-      "pattern": "Direct Relatable Hooks about Everyday Life",
-      "evidence": "Clips starting with specific relatable behavioral observations (e.g., apologizing first, checking up on someone) perform better than abstract poetry.",
-      "action": "Open scripts with a painfully familiar domestic or romantic observation."
+      "pattern": "Conversational / Query-driven Relationship Truths",
+      "evidence": "Videos asking direct relatable questions ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?') or emphasizing relationship empathy hit highest views.",
+      "action": "Frame hooks as direct situational observations rather than traditional poetry."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract Sad Shayari / Heavy Metaphors",
-      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' (YdWh4cDOE64) received only 22 views.",
-      "action": "Avoid overly dramatic, poetic, or cryptic phrasing in titles and hooks; keep the language grounded and conversational."
+      "pattern": "Generic Sibling / Sister Quotes",
+      "evidence": "'बहन सिर्फ घर की रौनक होती है' received only 19 views on first upload and 140 views on re-attempt.",
+      "action": "Pause generic sibling appreciation shayari unless grounded in a specific conflict or story."
     },
     {
-      "pattern": "Low-traction Family Spotlights",
-      "evidence": "General sister/brother tribute videos without a core conflict or emotional twist (e.g., jfmMztnam_A) flatlined below 20 views.",
-      "action": "Avoid purely praise-based family videos unless tied to a strong relational regret or unexpressed feeling."
+      "pattern": "Abstract Deep Shayari without Narrative Context",
+      "evidence": "'जिस दिन सच लिखूंगा…' received only 22 views.",
+      "action": "Avoid abstract poetic lines that lack a immediate everyday situation."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "गिल्ट और अपनापन (Guilt & Relatable Warmth)",
-    "hook_style": "Behavioral observation about late-night arguments",
+    "emotion": "Bittersweet / Empathy",
+    "hook_style": "Observational Real Life Moment",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A short piece on how arguments between partners usually end not with a resolution, but with one person silently making tea or placing a glass of water, showing love without saying sorry.",
-    "opening_direction": "लड़ाई खत्म होने के बाद जो खामोशी घर में आती है ना... वो बहुत कुछ कह जाती है।",
-    "twist_direction": "और अजीब बात ये है कि गलती चाहे किसी की भी हो, झुकता वही है जिसे खोने का डर सबसे ज्यादा होता है।",
-    "duration_seconds": 35,
-    "posting_window": "13:00 - 14:00 (Mid-day engagement window observed in top performers)",
-    "reason": "Capitalizes on the proven high-performing husband-wife/relationship dynamic while introducing a subtle emotional twist regarding ego and silent care."
+    "concept": "A husband notices his wife saving the last piece of sweet for him, realizing how silent sacrifices replace spoken romance over time.",
+    "opening_direction": "Show a simple dinner scene where she quietly pushes the plate towards him while cleaning the kitchen.",
+    "twist_direction": "Shift perspective: It wasn't about the food; it was her way of saying 'I still care', even though they haven't talked properly in weeks.",
+    "duration_seconds": 25,
+    "posting_window": "13:00 - 14:00 IST or 07:30 - 08:30 IST based on historical peak performance times of top performing videos.",
+    "reason": "Leverages the proven high-performing Husband-Wife relational theme while grounding it in a hyper-relatable micro-moment rather than a generic quote."
   },
-  "experiment": "Testing if adding a silent domestic care element ('glass of water / making tea after a fight') increases comment engagement and retention compared to pure dialogue.",
-  "updated_at": "2026-12-18T22:59:55.298066+00:00",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-18T22:59:58.357634+00:00"
+  "experiment": "Testing if micro-situational storytelling (specific dinner moment) outperforms broad reflective queries on marriage.",
+  "updated_at": "2026-12-19T02:27:04.602136+00:00",
+  "model_used": "gemini-3.6-flash",
+  "generated_at": "2026-12-19T02:28:09.969030+00:00"
 }
