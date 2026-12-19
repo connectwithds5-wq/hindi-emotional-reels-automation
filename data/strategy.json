@@ -1,45 +1,45 @@
 {
   "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "Analysis of the performance data reveals that relationship dynamics, specifically husband-wife topics and practical emotional realities (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?', 'पत्नी की ये बात हर पति को समझनी चाहिए'), significantly outperform abstract poetry, generic quotes, or niche family relationships (like sister videos). Viewers engage best with content addressing mature, everyday relationship struggles rather than high-concept sadness.",
+  "overall_summary": "Analysis of the performance data reveals that relationship dynamics, particularly husband-wife bonds and marriage reality checks ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?', 'पत्नी की ये बात हर पति को समझनी चाहिए'), significantly outperform general shayari, abstract sadness, or secondary family member videos. Core relationship struggles and communication gaps drive the highest views and engagement.",
   "winning_patterns": [
     {
       "pattern": "Husband-Wife Relationship Realities",
-      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1680 views) generated the highest views by a massive margin compared to the rest of the catalog.",
-      "action": "Produce more narrative-driven shorts focused on modern marriage dynamics, unspoken expectations, and emotional distance between couples."
+      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1680 views) generated the highest views on the channel by far.",
+      "action": "Focus more content on marital relationships, unmet expectations, and subtle love erosion after marriage."
     },
     {
-      "pattern": "Direct Relatable Hooks about Communication",
-      "evidence": "'Har Baar Sorry Bolne Wala Galat Nahi Hota' (396 views) and 'आज किसी अपने को Call कर लेना' (288 views) performed well above average by targeting universal emotional compromises.",
-      "action": "Use conversational, direct-address titles that validate everyday relationship exhaustion or compromises."
+      "pattern": "Direct Relatable Addressing",
+      "evidence": "Titles addressing a specific situation or universal interpersonal truth (e.g., 'Har Baar Sorry Bolne Wala Galat Nahi Hota', 396 views) perform better than abstract poetry.",
+      "action": "Use specific, everyday relationship friction points as the core theme instead of generic heartbreak."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract or Niche Family Shayari",
-      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' (22 views) and sibling-specific videos like 'बहन सिर्फ घर की रौनक होती है' (19 views) severely underperformed.",
-      "action": "Avoid overly dramatic, poetic, or niche family tropes; stick to universal relational dynamics."
+      "pattern": "Abstract Sad Shayari & Heavy Poetry",
+      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received only 22 views.",
+      "action": "Avoid overly poetic, dark, or vague captions that lack a concrete grounded situation."
     },
     {
-      "pattern": "Generic Sad/Poetic Openings",
-      "evidence": "Vague emotional statements without a concrete everyday anchor resulted in low traction (under 50-150 views).",
-      "action": "Always ground the opening in a specific, highly recognizable micro-moment of daily life."
+      "pattern": "Niche Family Relations",
+      "evidence": "Secondary family member videos (e.g., sister-focused videos like jfmMztnam_A) heavily underperformed with under 20 views.",
+      "action": "Deprioritize standalone sibling content and center narratives back on romantic bonds, core relationships, and personal struggles."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "हल्का सा दर्द और समझ (Mild melancholy and realization)",
-    "hook_style": "Observation on unspoken distance in a relationship",
+    "emotion": "नर्म एहसास और अनकहा दर्द",
+    "hook_style": "situational observation",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A short exploring how couples sitting in the same room stop talking, not out of anger, but because they have run out of things they can safely say without starting a fight.",
-    "opening_direction": "Start with the quiet sound of a TV playing while two people scroll on their phones on opposite sides of the bed.",
-    "twist_direction": "The realization that silence isn't peace anymore; it's just two strangers sharing the same rent.",
+    "concept": "A short look at how long-married couples stop fighting and start staying silent, realizing that quietness is sometimes worse than arguments.",
+    "opening_direction": "जब घर में झगड़े होना बंद हो जाएं, तो समझ लेना प्यार नहीं, उम्मीद खत्म हो चुकी है।",
+    "twist_direction": "खामोशी सुकून नहीं, बल्कि इस बात का सबूत होती है कि अब फर्क पड़ना बंद हो गया है।",
     "duration_seconds": 35,
-    "posting_window": "13:00 - 14:00 IST",
-    "reason": "Building directly on the proven high-performance pattern of husband-wife and relationship reality shorts, targeting everyday emotional exhaustion."
+    "posting_window": "07:00 PM - 09:00 PM",
+    "reason": "Leverages the proven high-performing husband-wife / relationship dynamics theme with a relatable emotional twist about marital silence."
   },
-  "experiment": "Testing if shifting the husband-wife focus from post-marriage love to the silent emotional burnout/distance increases comment engagement.",
-  "updated_at": "2026-12-19T08:22:37.962513+00:00",
+  "experiment": "Testing if shifting the husband-wife relationship narrative from active conflict to emotional detachment (silence) retains high view counts.",
+  "updated_at": "2026-12-19T14:29:08.739060+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-19T08:22:41.102771+00:00"
+  "generated_at": "2026-12-19T14:29:11.473629+00:00"
 }
