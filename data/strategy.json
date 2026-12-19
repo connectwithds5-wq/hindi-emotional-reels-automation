@@ -1,45 +1,40 @@
 {
-  "confidence": "65%",
+  "confidence": "75%",
   "data_points": 14,
-  "overall_summary": "Analysis of the performance data reveals that relationship dynamics, particularly husband-wife bonds and marriage reality checks ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?', 'पत्नी की ये बात हर पति को समझनी चाहिए'), significantly outperform general shayari, abstract sadness, or secondary family member videos. Core relationship struggles and communication gaps drive the highest views and engagement.",
+  "overall_summary": "The channel shows a clear performance gap: content focused on 'Husband-Wife' relationship dynamics significantly outperforms generic family or sad shayari content. High-performing videos (1770 and 1680 views) utilize specific, relatable domestic scenarios that touch on emotional neglect or unspoken appreciation.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Realities",
-      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1680 views) generated the highest views on the channel by far.",
-      "action": "Focus more content on marital relationships, unmet expectations, and subtle love erosion after marriage."
+      "pattern": "Husband-Wife Relationship Dynamics",
+      "evidence": "Videos regarding marriage (my5mP9feI7s, or5gtaBpRVY) received 10x-15x more views than other topics.",
+      "action": "Double down on relationship-based emotional storytelling."
     },
     {
-      "pattern": "Direct Relatable Addressing",
-      "evidence": "Titles addressing a specific situation or universal interpersonal truth (e.g., 'Har Baar Sorry Bolne Wala Galat Nahi Hota', 396 views) perform better than abstract poetry.",
-      "action": "Use specific, everyday relationship friction points as the core theme instead of generic heartbreak."
+      "pattern": "Direct Address Hooks",
+      "evidence": "Titles addressing the viewer or a specific family role (e.g., 'पत्नी की ये बात...') perform better than abstract shayari.",
+      "action": "Maintain titles that frame the video as a necessary lesson or realization."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract Sad Shayari & Heavy Poetry",
-      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received only 22 views.",
-      "action": "Avoid overly poetic, dark, or vague captions that lack a concrete grounded situation."
-    },
-    {
-      "pattern": "Niche Family Relations",
-      "evidence": "Secondary family member videos (e.g., sister-focused videos like jfmMztnam_A) heavily underperformed with under 20 views.",
-      "action": "Deprioritize standalone sibling content and center narratives back on romantic bonds, core relationships, and personal struggles."
+      "pattern": "Abstract/Generic Shayari",
+      "evidence": "Videos like 'जिस दिन सच लिखूंगा' (22 views) failed to gain traction compared to narrative-driven content.",
+      "action": "Move away from poetic abstraction toward grounded, real-life scenarios."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "नर्म एहसास और अनकहा दर्द",
-    "hook_style": "situational observation",
-    "story_structure": "simple -> relatable -> twist",
-    "concept": "A short look at how long-married couples stop fighting and start staying silent, realizing that quietness is sometimes worse than arguments.",
-    "opening_direction": "जब घर में झगड़े होना बंद हो जाएं, तो समझ लेना प्यार नहीं, उम्मीद खत्म हो चुकी है।",
-    "twist_direction": "खामोशी सुकून नहीं, बल्कि इस बात का सबूत होती है कि अब फर्क पड़ना बंद हो गया है।",
+    "emotion": "Nostalgia/Regret",
+    "hook_style": "Direct question about a common domestic habit",
+    "story_structure": "Wife waiting for husband to come home -> The silence of the house/cold tea -> The realization that they are becoming strangers in the same room.",
+    "concept": "The silent distance between a couple who stopped talking about their day.",
+    "opening_direction": "Start with the sound of a door opening and the wife not looking up from her phone.",
+    "twist_direction": "The husband realizes the silence isn't peace, it's the end of their connection.",
     "duration_seconds": 35,
-    "posting_window": "07:00 PM - 09:00 PM",
-    "reason": "Leverages the proven high-performing husband-wife / relationship dynamics theme with a relatable emotional twist about marital silence."
+    "posting_window": "07:00 AM - 08:00 AM IST",
+    "reason": "Aligns with the proven 'Husband-Wife' success pattern while tapping into the 'अधूरी मोहब्बत' and 'रिश्ते' topics."
   },
-  "experiment": "Testing if shifting the husband-wife relationship narrative from active conflict to emotional detachment (silence) retains high view counts.",
-  "updated_at": "2026-12-19T14:29:08.739060+00:00",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-19T14:29:11.473629+00:00"
+  "experiment": "Testing if a 'silent' visual storytelling approach (less voiceover, more ambient sound) increases watch time compared to previous dialogue-heavy shorts.",
+  "updated_at": "2026-12-19T18:41:39.818061+00:00",
+  "model_used": "gemini-3.1-flash-lite",
+  "generated_at": "2026-12-19T18:41:41.951566+00:00"
 }
