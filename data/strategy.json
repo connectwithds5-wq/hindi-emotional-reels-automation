@@ -1,45 +1,45 @@
 {
-  "confidence": "85%",
+  "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "Analysis of the historical performance indicates that deep relationship dynamics, specifically husband-wife complexities and relatable domestic compromises (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?', 'पत्नी की ये बात हर पति को समझनी चाहिए'), significantly outperform generic sadness or niche family setups, pulling in nearly 10x to 80x more views than low-performing poetic or sister/brother emotional pieces.",
+  "overall_summary": "The channel 'Dil Ki Diary' sees its highest engagement by far when targeting mature, relatable relationship dynamics—specifically husband-wife bonds (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1,770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1,680 views). Generic or poetry-heavy deep sad shayari underperforms, and family bond videos show moderate traction when anchored in realistic household tension.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Realities",
-      "evidence": "Videos centered on marital evolution and spouse understanding generated the highest views on the channel (1,770 and 1,680 views respectively).",
-      "action": "Double down on mature relationship dilemmas, post-marriage emotional shifts, and unspoken compromises between partners."
+      "pattern": "Husband-Wife Relatable Dynamic",
+      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,680 views) dramatically outperform all other topics.",
+      "action": "Produce more content focusing on unspoken marital realities, emotional distance after marriage, and mutual understanding."
     },
     {
-      "pattern": "Direct, Question-Based Hooks on Domestic Pain",
-      "evidence": "Titles framed around direct conversational questions about everyday emotional blindspots ('Shaadi Ke Baad Pyaar...') get high engagement.",
-      "action": "Use conversational second-person questioning that hits close to home for married or committed couples."
+      "pattern": "Direct Question/Hook Addressing a Partner",
+      "evidence": "Titles framing a direct interpersonal inquiry drive significantly higher click-through and watch time.",
+      "action": "Use conversational, direct-address questions in titles that target relationship pain points."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Poetry and Heavy Metaphors",
-      "evidence": "Poetic or heavy metaphorical titles like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received almost no traction (22 views).",
-      "action": "Avoid cryptic, overly literary shayaris; stick to grounded, recognizable everyday situations."
+      "pattern": "Abstract Sad Shayari",
+      "evidence": "Video 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received only 22 views.",
+      "action": "Avoid overly dramatic, poetic, or abstract lines; ground the emotion in concrete everyday scenarios."
     },
     {
-      "pattern": "Underperforming Niche Family Segments",
-      "evidence": "Sister-focused emotional shorts ('बहन सिर्फ घर की रौनक होती है') severely underperformed compared to core parental or marital themes (19-140 views).",
-      "action": "Shift focus away from extended family tropes and re-allocate resources to core domestic and romantic relationships."
+      "pattern": "Low-Sample Niche Experiments",
+      "evidence": "Sister emotional videos (e.g., 'बहन सिर्फ घर की रौनक होती है…') stalled around 19 to 140 views.",
+      "action": "Limit broad family sub-niches unless tied to a strong daily-life conflict hook."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "निराशा और अनकहा दर्द (Unexpressed domestic exhaustion)",
-    "hook_style": "Second-person real-life observation about how silence creeps into a long-term relationship",
+    "emotion": "Melancholy yet comforting realization",
+    "hook_style": "Direct observation about silent routines in long-term relationships",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A reflection on how after years of marriage, couples stop fighting and start staying quietly in separate rooms, missing the time when small arguments meant they still cared enough to fight.",
-    "opening_direction": "Start with the sound of a TV playing softly in an empty room while two people sit on opposite ends of the bed without looking at each other.",
-    "twist_direction": "Reveal that the scariest part of a broken relationship isn't the screaming matches, but the day you realize you both stopped caring enough to even be angry.",
+    "concept": "A couple sitting in absolute silence after years of marriage, not out of anger, but because everything that needed to be said has already been discussed a hundred times.",
+    "opening_direction": "Start with the sound of ticking clocks and the visual of two tea cups kept untouched on the table.",
+    "twist_direction": "Reveal that silence isn't a sign of a dying love, but the comfort of two people who no longer need words to feel each other's exhaustion.",
     "duration_seconds": 35,
-    "posting_window": "13:00 - 14:00 IST",
-    "reason": "Matches the proven high-performing husband-wife relationship format with a mature, relatable emotional anchor that drives high watch time."
+    "posting_window": "07:00 PM - 09:00 PM (Evening prime time when mature audiences review their day)",
+    "reason": "Capitalizes on the proven high-performing husband-wife relationship niche while shifting the emotional tone from conflict to a mature, comforting emotional twist."
   },
-  "experiment": "Testing if shifting the marriage dynamic angle from 'wife advice' to a shared 'silent distance between partners' preserves the high view counts of top performers.",
-  "updated_at": "2026-12-20T18:42:39.699823+00:00",
+  "experiment": "Testing if shifting the husband-wife theme from conflict ('Pyaar kahan chala gaya') to quiet emotional maturity and companionship maintains high view counts.",
+  "updated_at": "2026-12-20T22:39:25.303298+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-20T18:42:44.355570+00:00"
+  "generated_at": "2026-12-20T22:39:29.326592+00:00"
 }
