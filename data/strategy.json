@@ -1,40 +1,45 @@
 {
   "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "Analysis of historical performance reveals that relationship dynamics between husbands and wives significantly outperform other topics, generating massive view counts compared to general poetry or family member tributes.",
+  "overall_summary": "The channel shows clear breakout potential in husband-wife relationship dynamics ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1770 views, 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1680 views). Generic poetic/shayari formats perform poorly, while grounded real-life relationship friction points drive the highest views and engagement.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Dilemmas",
-      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,680 views) achieved the highest engagement and views on the channel.",
-      "action": "Produce more content focusing on everyday post-marriage realities, communication gaps, and emotional bonds between couples."
+      "pattern": "Husband-Wife Relationship Realities",
+      "evidence": "Videos about post-marriage love and wives' perspectives received 1770 and 1680 views respectively, significantly outperforming all other content.",
+      "action": "Double down on marriage, unspoken daily misunderstandings, and emotional disconnect between partners."
     },
     {
-      "pattern": "Direct Relatable Questions",
-      "evidence": "Titles framed as a direct question about relationship realities drive higher curiosity and watch time.",
-      "action": "Use thought-provoking relationship questions as hooks."
+      "pattern": "Direct Relatable Family/Relationship Advice",
+      "evidence": "Actionable emotional moments like calling a loved one ('आज किसी अपने को Call कर लेना') and relationship accountability ('Har Baar Sorry Bolne Wala Galat Nahi Hota') performed solidly compared to abstract poetry.",
+      "action": "Frame emotional hooks around everyday conversational dilemmas rather than heavy verses."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract or Heavy Sad Shayari",
-      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received very low views (22 views), showing that abstract poetic bitterness fails to connect as well as grounded life moments.",
-      "action": "Avoid overly dramatic or abstract shayaris; ground the emotions in real, recognizable domestic situations."
+      "pattern": "Abstract Sad Shayari / Poetry Format",
+      "evidence": "Videos relying purely on heavy poetic phrasing like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' generated very low views (22 views).",
+      "action": "Avoid high-brow or overly dramatic poetic hooks; keep the vocabulary conversational."
+    },
+    {
+      "pattern": "Low-Sample Niche Explorations",
+      "evidence": "Sister emotional videos ('बहन सिर्फ घर की रौनक होती है') stalled at 19 views.",
+      "action": "Pause sibling-focused concepts and focus budget strictly on core relationship dynamics."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "Melancholy yet comforting",
-    "hook_style": "Observational everyday life question",
+    "emotion": "guilt and realization",
+    "hook_style": "conversational daily realization",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A silent argument between a couple where neither speaks, but their actions in the kitchen reveal they still care deeply.",
-    "opening_direction": "Start with the quiet tension of two people sitting in the same room scrolling through their phones without talking.",
-    "twist_direction": "Reveal that despite the silent treatment, one partner quietly keeps the other's favorite tea warm on the stove.",
-    "duration_seconds": 35,
-    "posting_window": "13:00 - 15:00",
-    "reason": "Leverages the proven high-performing husband-wife relationship topic while capturing a grounded, highly relatable domestic moment."
+    "concept": "A husband realizes his wife stopped sharing her small daily updates because he stopped reacting to them.",
+    "opening_direction": "शाम को घर लौटते ही वो फोन में लग जाता है, और वो बिना कुछ कहे बस चाय रख देती है।",
+    "twist_direction": "फर्क सिर्फ इतना है कि कल तक वो अपनी हर बात बताती थी, आज उसने खामोशी से सब समेट लिया है।",
+    "duration_seconds": 12,
+    "posting_window": "13:00 - 14:00 (Based on top performing peak traffic times)",
+    "reason": "Leverages the proven high-performing husband-wife relationship format by tapping into silent emotional drift rather than dramatic fights."
   },
-  "experiment": "Testing if silent domestic observation performs as well as direct dialogue-heavy relationship questions.",
-  "updated_at": "2026-12-19T22:27:56.283695+00:00",
+  "experiment": "Testing if silent emotional withdrawal in marriage outperforms direct verbal conflict hooks.",
+  "updated_at": "2026-12-20T01:18:25.343080+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-19T22:27:58.540999+00:00"
+  "generated_at": "2026-12-20T01:18:27.969771+00:00"
 }
