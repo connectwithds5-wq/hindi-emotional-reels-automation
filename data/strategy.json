@@ -1,40 +1,40 @@
 {
-  "confidence": "85%",
+  "confidence": "75%",
   "data_points": 14,
-  "overall_summary": "Analysis of historical performance indicates clear outliers driven by relatable husband-wife relationship dynamics (videos 'my5mP9feI7s' with 1770 views and 'or5gtaBpRVY' with 1680 views). Generic or overly poetic sad shayari underperforms compared to grounded, highly specific domestic and emotional relationship insights.",
+  "overall_summary": "The channel shows a clear preference for 'Husband-Wife' relationship dynamics, which significantly outperform general family or generic emotional content. High-performing videos focus on specific, relatable marital tensions rather than broad life lessons.",
   "winning_patterns": [
     {
       "pattern": "Husband-Wife Relationship Dynamics",
-      "evidence": "Videos focusing on spouse perspectives ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?' and 'पत्नी की ये बात हर पति को समझनी चाहिए') achieved the highest views (1770 and 1680 respectively).",
-      "action": "Double down on core relationship nuances, domestic expectations, and unspoken partner dynamics."
+      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya' (1770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1680 views) are the clear outliers.",
+      "action": "Double down on marital intimacy, communication gaps, and unspoken expectations."
     },
     {
-      "pattern": "Relatable Real-Life Family Observations",
-      "evidence": "Parent-focused content ('माँ जब पूछती है...' and 'पापा कभी कहते नहीं...') performed respectably compared to abstract poetry.",
-      "action": "Maintain everyday family empathy tropes as a secondary content pillar."
+      "pattern": "Direct Address to the Viewer",
+      "evidence": "Titles using '...समझनी चाहिए' or '...जरूर कहना' perform better than abstract poetry.",
+      "action": "Use titles that frame the video as an essential piece of advice for a specific person."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract Sad Shayari / Heavy Metaphors",
-      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received very low engagement (22 views).",
-      "action": "Avoid abstract, overly dramatic, or poetic venting; ground everything in tangible human situations."
+      "pattern": "Generic Emotional Shayari",
+      "evidence": "Videos like 'जिस दिन सच लिखूंगा' (22 views) show that abstract, non-situational poetry fails to capture attention.",
+      "action": "Move away from abstract poetry toward grounded, narrative-based emotional storytelling."
     }
   ],
   "next_video": {
-    "topic": "रिश्ते",
-    "emotion": "Melancholic realization / Nostalgia",
-    "hook_style": "Observation about unspoken distance between long-married couples",
-    "story_structure": "simple -> relatable -> twist",
-    "concept": "A couple sitting in absolute silence in a car or living room, no fights, just two people who have run out of things to say to each other, realizing that living together doesn't mean sharing a life anymore.",
-    "opening_direction": "Start with the quiet sound of turning off a car engine after a long drive in complete silence.",
-    "twist_direction": "The realization that a loud fight is sometimes better than the terrifying peace of two strangers sharing the same pillow.",
-    "duration_seconds": 35,
-    "posting_window": "13:00 - 14:00 IST",
-    "reason": "Capitalizes on the proven high-performing husband-wife relationship theme while invoking a mature, deep emotional chord that drives high watch time and comment engagement."
+    "topic": "रिश्ते (Husband-Wife)",
+    "emotion": "Melancholy/Reflection",
+    "hook_style": "Situational observation",
+    "story_structure": "Wife waiting for husband to return home -> The silence of the house/unspoken fatigue -> The realization that they are living together but not talking.",
+    "concept": "The silence between a couple after a long day.",
+    "opening_direction": "Start with the sound of a door opening and the lack of a greeting.",
+    "twist_direction": "The realization that the distance isn't physical, but emotional, and it started with a small, ignored conversation.",
+    "duration_seconds": 45,
+    "posting_window": "07:00 AM - 08:30 AM IST",
+    "reason": "Matches the high-performing time slots and thematic success of previous relationship-focused content."
   },
-  "experiment": "Testing if shifting the husband-wife theme from general advice to a raw, silent slice-of-life observation maintains the high view counts of previous top performers.",
-  "updated_at": "2026-12-21T02:27:32.768792+00:00",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-21T02:27:35.928809+00:00"
+  "experiment": "Testing if a 'silent/atmospheric' start performs better than a 'direct question' hook for the same relationship topic.",
+  "updated_at": "2026-12-21T09:27:26.901744+00:00",
+  "model_used": "gemini-3.1-flash-lite",
+  "generated_at": "2026-12-21T09:27:29.465508+00:00"
 }
