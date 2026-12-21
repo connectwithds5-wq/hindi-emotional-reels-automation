@@ -1,45 +1,40 @@
 {
-  "confidence": "65%",
+  "confidence": "85%",
   "data_points": 14,
-  "overall_summary": "The channel 'Dil Ki Diary' sees its highest engagement by far when targeting mature, relatable relationship dynamics—specifically husband-wife bonds (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1,770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1,680 views). Generic or poetry-heavy deep sad shayari underperforms, and family bond videos show moderate traction when anchored in realistic household tension.",
+  "overall_summary": "Analysis of historical performance indicates clear outliers driven by relatable husband-wife relationship dynamics (videos 'my5mP9feI7s' with 1770 views and 'or5gtaBpRVY' with 1680 views). Generic or overly poetic sad shayari underperforms compared to grounded, highly specific domestic and emotional relationship insights.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relatable Dynamic",
-      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,680 views) dramatically outperform all other topics.",
-      "action": "Produce more content focusing on unspoken marital realities, emotional distance after marriage, and mutual understanding."
+      "pattern": "Husband-Wife Relationship Dynamics",
+      "evidence": "Videos focusing on spouse perspectives ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?' and 'पत्नी की ये बात हर पति को समझनी चाहिए') achieved the highest views (1770 and 1680 respectively).",
+      "action": "Double down on core relationship nuances, domestic expectations, and unspoken partner dynamics."
     },
     {
-      "pattern": "Direct Question/Hook Addressing a Partner",
-      "evidence": "Titles framing a direct interpersonal inquiry drive significantly higher click-through and watch time.",
-      "action": "Use conversational, direct-address questions in titles that target relationship pain points."
+      "pattern": "Relatable Real-Life Family Observations",
+      "evidence": "Parent-focused content ('माँ जब पूछती है...' and 'पापा कभी कहते नहीं...') performed respectably compared to abstract poetry.",
+      "action": "Maintain everyday family empathy tropes as a secondary content pillar."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract Sad Shayari",
-      "evidence": "Video 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received only 22 views.",
-      "action": "Avoid overly dramatic, poetic, or abstract lines; ground the emotion in concrete everyday scenarios."
-    },
-    {
-      "pattern": "Low-Sample Niche Experiments",
-      "evidence": "Sister emotional videos (e.g., 'बहन सिर्फ घर की रौनक होती है…') stalled around 19 to 140 views.",
-      "action": "Limit broad family sub-niches unless tied to a strong daily-life conflict hook."
+      "pattern": "Abstract Sad Shayari / Heavy Metaphors",
+      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received very low engagement (22 views).",
+      "action": "Avoid abstract, overly dramatic, or poetic venting; ground everything in tangible human situations."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "Melancholy yet comforting realization",
-    "hook_style": "Direct observation about silent routines in long-term relationships",
+    "emotion": "Melancholic realization / Nostalgia",
+    "hook_style": "Observation about unspoken distance between long-married couples",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A couple sitting in absolute silence after years of marriage, not out of anger, but because everything that needed to be said has already been discussed a hundred times.",
-    "opening_direction": "Start with the sound of ticking clocks and the visual of two tea cups kept untouched on the table.",
-    "twist_direction": "Reveal that silence isn't a sign of a dying love, but the comfort of two people who no longer need words to feel each other's exhaustion.",
+    "concept": "A couple sitting in absolute silence in a car or living room, no fights, just two people who have run out of things to say to each other, realizing that living together doesn't mean sharing a life anymore.",
+    "opening_direction": "Start with the quiet sound of turning off a car engine after a long drive in complete silence.",
+    "twist_direction": "The realization that a loud fight is sometimes better than the terrifying peace of two strangers sharing the same pillow.",
     "duration_seconds": 35,
-    "posting_window": "07:00 PM - 09:00 PM (Evening prime time when mature audiences review their day)",
-    "reason": "Capitalizes on the proven high-performing husband-wife relationship niche while shifting the emotional tone from conflict to a mature, comforting emotional twist."
+    "posting_window": "13:00 - 14:00 IST",
+    "reason": "Capitalizes on the proven high-performing husband-wife relationship theme while invoking a mature, deep emotional chord that drives high watch time and comment engagement."
   },
-  "experiment": "Testing if shifting the husband-wife theme from conflict ('Pyaar kahan chala gaya') to quiet emotional maturity and companionship maintains high view counts.",
-  "updated_at": "2026-12-20T22:39:25.303298+00:00",
+  "experiment": "Testing if shifting the husband-wife theme from general advice to a raw, silent slice-of-life observation maintains the high view counts of previous top performers.",
+  "updated_at": "2026-12-21T02:27:32.768792+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-20T22:39:29.326592+00:00"
+  "generated_at": "2026-12-21T02:27:35.928809+00:00"
 }
