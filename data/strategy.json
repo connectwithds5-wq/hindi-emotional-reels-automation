@@ -1,40 +1,45 @@
 {
-  "confidence": "65%",
+  "confidence": "85%",
   "data_points": 14,
-  "overall_summary": "Analysis of historical performance shows clear audience preference for relationship dynamics between husbands and wives (videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' and 'पत्नी की ये बात हर पति को समझनी चाहिए') outperforming all other topics by nearly 5x-10x views. Direct emotional queries, universal relationship pain points, and family dynamics perform moderately well, while abstract poetry or generic sad shayari underperforms.",
+  "overall_summary": "Analysis of historical performance shows that content centered around complex adult relationship dynamics and husband-wife emotional realism significantly outperforms general poetic or single-line shayari videos. Specifically, videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,680 views) generated nearly 5x-10x the traffic of general sad shayari or isolated poetry, proving that relatable domestic and marital pain points drive the highest engagement.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Realities",
-      "evidence": "Videos focusing on post-marriage love and spousal understanding (my5mP9feI7s, or5gtaBpRVY) gained 1,770 and 1,680 views respectively, significantly outperforming the channel average.",
-      "action": "Double down on core relationship and marriage tension themes."
+      "pattern": "Marital/Relationship Reality Check",
+      "evidence": "Videos focusing on husband-wife dynamics (e.g., 'Shaadi Ke Baad Pyaar...', 'पत्नी की ये बात...') hit 1,600+ views consistently.",
+      "action": "Produce more short-form storytelling focused on unspoken marital distance, routine love fading, or middle-class relationship compromises."
     },
     {
-      "pattern": "Direct Relatable Hooks about Communication",
-      "evidence": "Videos addressing daily emotional truths (NO5fdHLxFL4 - 396 views, DTLZsipq5JM - 303 views) outperformed abstract shayari (YdWh4cDOE64 - 22 views).",
-      "action": "Use conversational, grounded relationship hooks instead of heavy poetic verses."
+      "pattern": "Direct Address to Psychological Gray Areas",
+      "evidence": "Titles addressing moral complexities like 'Har Baar Sorry Bolne Wala Galat Nahi Hota' performed well above baseline (396 views).",
+      "action": "Use conversational, defensive, or perspective-shifting hooks that validate emotional labor."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract or Complex Sad Shayari",
-      "evidence": "'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' (YdWh4cDOE64) only managed 22 views.",
-      "action": "Avoid overly dramatic or literary poetry hooks; keep language simple and spoken-word style."
+      "pattern": "Abstract Sad Shayari & Heavy Poetry",
+      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received almost no traction (22 views).",
+      "action": "Avoid overly dramatic, literary, or vague poetic declarations; ground the emotion in tangible everyday situations."
+    },
+    {
+      "pattern": "Low-Sample Repetitive Family Reminders",
+      "evidence": "Duplicate sister content ('बहन सिर्फ घर की रौनक होती है') plummeted from its initial upload to 19 views on re-attempt.",
+      "action": "Do not recycle the exact same family tropes without a fresh narrative angle."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "अधूरी भावनाएं / पछतावा",
-    "hook_style": "conversational realization",
+    "emotion": "निराशा और अनकहा दर्द (Quiet Emotional Exhaustion in Marriage)",
+    "hook_style": "Conversational observation about silent living rooms after years of marriage",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A realization about how silence slowly kills long-term relationships when arguments stop and indifference takes over.",
-    "opening_direction": "जब घर में लड़ाई होना बंद हो जाए, तो समझ लेना रिश्ता कमजोर नहीं, खत्म होने की कगार पर है।",
-    "twist_direction": "लड़ाई इस बात का सबूत होती है कि परवाह अब भी बाकी है, खामोशी तो सब कुछ खत्म कर देती है।",
-    "duration_seconds": 25,
-    "posting_window": "13:00 - 15:00",
-    "reason": "Mid-day posting aligns with previous successful publication times (e.g., 13:12) and targets the relationship/marriage niche proven by top-performing content."
+    "concept": "A realization that arguments in a marriage are exhausting, but the terrifying part is when both partners stop fighting and just start living like polite strangers.",
+    "opening_direction": "Start with the sound of a TV playing softly in an empty room while two people sit on opposite ends of the bed scrolling phones without speaking.",
+    "twist_direction": "Reveal that they aren't angry with each other anymore; they just finally accepted that they are completely unknown to the person they sleep next to every night.",
+    "duration_seconds": 35,
+    "posting_window": "13:00 - 14:00 (consistent with previous high-performing relationship uploads)",
+    "reason": "Capitalizes on the proven high-engagement niche of marital realities while shifting the emotional core from routine stress to deep psychological alienation."
   },
-  "experiment": "Testing if shifting the husband-wife relationship angle toward daily communication psychology (silence vs arguments) sustains the high view counts of previous relationship hits.",
-  "updated_at": "2026-12-21T19:20:12.420972+00:00",
+  "experiment": "Testing if deep emotional alienation in marriage performs equally well or better than surface-level marital advice questions.",
+  "updated_at": "2026-12-22T01:43:39.191130+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-21T19:20:23.053002+00:00"
+  "generated_at": "2026-12-22T01:43:45.591465+00:00"
 }
