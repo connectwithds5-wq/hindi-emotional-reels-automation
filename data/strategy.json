@@ -1,40 +1,45 @@
 {
   "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "Analysis of the performance data reveals a clear outlier preference for husband-wife relationship dynamics ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1680 views). Family and relationship guilt hooks also perform decently, while overly poetic or abstract sad shayaris struggle significantly.",
+  "overall_summary": "The performance data clearly shows that core relationship topics—specifically husband-wife dynamics and deep emotional relationship realities—drastically outperform generic poetry, motivational quotes, or family member tributes. Content addressing marital bonds and mutual understanding achieved views ranging from 1,680 to 1,770, whereas generic shayari or other family videos stayed below 400 views.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Dilemmas",
-      "evidence": "Videos focusing on post-marriage reality and spouse understanding garnered the highest views on the channel (1770 and 1680 views respectively).",
-      "action": "Double down on realistic marital relationship dynamics and emotional misunderstandings between partners."
+      "pattern": "Husband-Wife Relationship Realities",
+      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,680 views) generated significantly higher engagement than any other topic.",
+      "action": "Focus future primary content slots on nuanced relationship struggles, unspoken marital expectations, and everyday compromises."
     },
     {
-      "pattern": "Direct Relatable Family Observations",
-      "evidence": "Content about mothers ('माँ जब पूछती है') and fathers ('पापा कभी कहते नहीं') performs solidly in the 140-300 view range compared to niche poetic rants.",
-      "action": "Maintain a sub-strand of grounded family affection moments."
+      "pattern": "Relatable Podcast-style Relationship Truths",
+      "evidence": "'Har Baar Sorry Bolne Wala Galat Nahi Hota' achieved a solid 396 views by addressing common psychological burdens in relationships.",
+      "action": "Use dialogue or podcast excerpts that unpack emotional intelligence and hidden sacrifices in partnerships."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract or Heavy Sad Shayari",
-      "evidence": "Titles like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received only 22 views, showing low initial hook strength.",
-      "action": "Avoid abstract, overly dark poetic statements; ground emotions in daily observable interactions."
+      "pattern": "Abstract Sad Shayari / Heavy Poetry",
+      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' generated only 22 views.",
+      "action": "Avoid overly dramatic, poetic, or generic sad shayari openings; ground the content in everyday observational reality."
+    },
+    {
+      "pattern": "Low-performing Family Tributes",
+      "evidence": "Sister-focused emotional videos struggled with low traction (19 and 140 views respectively) compared to parental or partner bonds.",
+      "action": "Limit non-performing niche family topics and reallocate production effort toward high-performing relationship dynamics."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "nostalgia and subtle regret",
-    "hook_style": "observational daily-life truth",
+    "emotion": "नुकसान का अहसास और आत्ममंथन (Realization & Regret)",
+    "hook_style": "Direct observational statement about relationship decay",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A short piece on how couples who used to talk for hours on the phone now sit in the same room scrolling silently on their phones, realizing the distance isn't physical, it's emotional.",
-    "opening_direction": "Start with the sound of phone notifications clicking in a quiet room at night.",
-    "twist_direction": "Reveal that the person sitting right next to them is the one they miss the most.",
+    "concept": "A short narrative exploring how small, unaddressed daily arguments slowly turn partners into strangers who live under the same roof.",
+    "opening_direction": "Start with the silence after a trivial fight where both partners are online on their phones but won't look at each other.",
+    "twist_direction": "The realization that the biggest heartbreaks in marriage aren't caused by big betrayals, but by a thousand quiet evenings of unsaid words.",
     "duration_seconds": 35,
-    "posting_window": "13:00 - 15:00 IST",
-    "reason": "Aligns directly with the highest-performing content category (husband-wife/relationship reality) while utilizing a relatable modern dilemma to drive watch time."
+    "posting_window": "13:00 - 14:00 IST",
+    "reason": "Matches the proven high-performing husband-wife and relationship reality pattern seen in top hits like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?'."
   },
-  "experiment": "Testing if shifting the husband-wife theme from general advice to modern digital-age emotional disconnect increases comment engagement.",
-  "updated_at": "2026-12-24T03:35:36.937903+00:00",
+  "experiment": "Testing if shifting the husband-wife relationship angle from a question-based hook to a silent-observation hook improves audience retention and comment activity.",
+  "updated_at": "2026-12-24T11:49:37.011225+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-24T03:35:43.526871+00:00"
+  "generated_at": "2026-12-24T11:49:43.815430+00:00"
 }
