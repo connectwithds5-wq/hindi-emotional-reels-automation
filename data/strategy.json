@@ -1,40 +1,40 @@
 {
-  "confidence": "75%",
+  "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "Analysis of the historical performance data clearly shows that core family and relationship relationship dynamics—specifically husband-wife bonds (Shaadi Ke Baad Pyaar Kahan Chala Gaya?, Patni ki yeh baat...)—drastically outperform abstract sad poetry, single-line shayari, or less common relationship setups. Videos centered around relatable domestic emotional insights yield 5x to 10x more views than general sad content.",
+  "overall_summary": "Analysis of the performance data reveals a clear outlier preference for husband-wife relationship dynamics ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1680 views). Family and relationship guilt hooks also perform decently, while overly poetic or abstract sad shayaris struggle significantly.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Dynamics",
-      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,680 views) achieved the highest traction by far on the channel.",
-      "action": "Focus heavily on everyday domestic relationship nuances, unspoken marital frustrations, and evolving love post-marriage."
+      "pattern": "Husband-Wife Relationship Dilemmas",
+      "evidence": "Videos focusing on post-marriage reality and spouse understanding garnered the highest views on the channel (1770 and 1680 views respectively).",
+      "action": "Double down on realistic marital relationship dynamics and emotional misunderstandings between partners."
     },
     {
-      "pattern": "Direct Relatable Family Appreciations",
-      "evidence": "Content targeting parental/family bonds like 'माँ जब पूछती है...' (279 views) and 'पापा कभी कहते नहीं...' (142 views) performed solidly compared to niche poetry.",
-      "action": "Continue utilizing grounded observations of everyday parental or domestic sacrifices."
+      "pattern": "Direct Relatable Family Observations",
+      "evidence": "Content about mothers ('माँ जब पूछती है') and fathers ('पापा कभी कहते नहीं') performs solidly in the 140-300 view range compared to niche poetic rants.",
+      "action": "Maintain a sub-strand of grounded family affection moments."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract or Hardcore Sad Shayari",
-      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received only 22 views.",
-      "action": "Avoid overly poetic, dramatic, or bitter shayari hooks that lack a grounded visual or situational anchor."
+      "pattern": "Abstract or Heavy Sad Shayari",
+      "evidence": "Titles like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received only 22 views, showing low initial hook strength.",
+      "action": "Avoid abstract, overly dark poetic statements; ground emotions in daily observable interactions."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "नस्टैल्जिया और गिल्ट",
-    "hook_style": "Realization-based everyday domestic observation",
+    "emotion": "nostalgia and subtle regret",
+    "hook_style": "observational daily-life truth",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A realization about how spouses stop texting each other sweet things after a few years of marriage, substituting them entirely with grocery lists and household chores.",
-    "opening_direction": "शादी के शुरुआती साल में हर मैसेज में 'अपना ख्याल रखना' होता था...",
-    "twist_direction": "...अब सालों बाद वही चैटबॉक्स सिर्फ 'दूध लेते आना' और 'बिजली बिल भर दिया?' पर आकर रुक गया है, पर मोहब्बत कम नहीं हुई, बस बोरियत ने जगह ले ली है।",
+    "concept": "A short piece on how couples who used to talk for hours on the phone now sit in the same room scrolling silently on their phones, realizing the distance isn't physical, it's emotional.",
+    "opening_direction": "Start with the sound of phone notifications clicking in a quiet room at night.",
+    "twist_direction": "Reveal that the person sitting right next to them is the one they miss the most.",
     "duration_seconds": 35,
-    "posting_window": "13:00 - 14:00 IST",
-    "reason": "Mid-day viewing aligns well with the high-performing marital/relationship slots (e.g., 'Shaadi Ke Baad' was posted around 13:12 UTC/IST matching lunchtime scroll habits)."
+    "posting_window": "13:00 - 15:00 IST",
+    "reason": "Aligns directly with the highest-performing content category (husband-wife/relationship reality) while utilizing a relatable modern dilemma to drive watch time."
   },
-  "experiment": "Testing if the proven high-converting husband-wife relationship format can sustain high retention when focused on digital/chat communication evolution over time.",
-  "updated_at": "2026-12-23T23:24:09.573220+00:00",
+  "experiment": "Testing if shifting the husband-wife theme from general advice to modern digital-age emotional disconnect increases comment engagement.",
+  "updated_at": "2026-12-24T03:35:36.937903+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-23T23:24:13.970305+00:00"
+  "generated_at": "2026-12-24T03:35:43.526871+00:00"
 }
