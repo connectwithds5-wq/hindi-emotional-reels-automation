@@ -1,45 +1,40 @@
 {
-  "confidence": "85%",
+  "confidence": "70%",
   "data_points": 14,
-  "overall_summary": "Analysis of historical performance shows that husband-wife relationship topics and deep emotional realities (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1680 views) significantly outperform general poetry, family member tributes, or abstract heartbreak shayari. Viewers strongly engage with marital dynamics and unspoken relationship burdens.",
+  "overall_summary": "Husband-wife relationship topics consistently drive the highest engagement and view counts (1,600+ views vs <300 for generic family/shayari content), indicating a strong target audience preference for marital emotional dynamics.",
   "winning_patterns": [
     {
       "pattern": "Husband-Wife Relationship Dynamics",
-      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,680 views) achieved massive view counts compared to the channel average (~200 views).",
-      "action": "Double down on core marital and long-term relationship tension topics rather than standalone poetry."
+      "evidence": "Both top-performing videos ('Shaadi Ke Baad Pyaar...' - 1,770 views and 'पत्नी की ये बात...' - 1,680 views) focus on post-marriage marital emotional realities.",
+      "action": "Focus core content strategy around subtle everyday marriage dynamics, silent expectations, and unspoken emotional bonds."
     },
     {
-      "pattern": "Relatable Relationship Reality Checks",
-      "evidence": "NO5fdHLxFL4 ('Har Baar Sorry Bolne Wala Galat Nahi Hota') hit 396 views, performing better than generic sad quotes.",
-      "action": "Frame hooks around common relationship misunderstandings and unspoken compromises."
+      "pattern": "Direct Relatable Question / Real-life Relationship Statements",
+      "evidence": "Titles framing real domestic situations ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?') achieved highest views and engagement (61 likes, 2 comments).",
+      "action": "Hook viewers with relatable married-life scenarios rather than general emotional declarations."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract or Niche Poetry / Shayari",
-      "evidence": "YdWh4cDOE64 ('जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा') only received 22 views.",
-      "action": "Avoid overly dramatic, poetic, or abstract lines as opening hooks; focus on grounded everyday realities."
-    },
-    {
-      "pattern": "Low-sample Family Member Tributes",
-      "evidence": "jfmMztnam_A ('बहन सिर्फ घर की रौनक होती है…') got only 19 views.",
-      "action": "Reduce generalized one-off family tribute shorts unless tied to a strong relationship conflict."
+      "pattern": "Generic Sibling & Abstract Shayari Content",
+      "evidence": "Sister/Brother topics and abstract shayari logged the lowest view counts (19 to 140 views, e.g., 'जिस दिन सच लिखूंगा…' with 22 views).",
+      "action": "Avoid abstract poetic rants or overly generic sibling quotes; replace with concrete interpersonal stories."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "निराशा और अपनापन (Quiet Longing & Realization)",
-    "hook_style": "Direct question about unspoken distance between partners",
+    "emotion": "Bittersweet / Empathy",
+    "hook_style": "Observation of daily habit",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A couple sitting in absolute silence after years of marriage, realizing they know everything about each other's schedules but nothing about each other's current feelings.",
-    "opening_direction": "शाम की चाय साथ पी जाती है, पर अब कप से आवाज के अलावा कोई बात नहीं होती।",
-    "twist_direction": "शक ये नहीं कि प्यार खत्म हो गया है, डर ये है कि अब खामोशी भी चुभती नहीं है।",
+    "concept": "A husband noticing how his wife eats cold food last every evening without complaining.",
+    "opening_direction": "Show a dinner table scene: 'वो रोज़ सबको गर्म खाना परोसती है, और खुद ठंडी रोटी खाती है...'",
+    "twist_direction": "Reveal that she doesn't care about the food temperature, she just waits until everyone is full so she knows her family is satisfied.",
     "duration_seconds": 35,
-    "posting_window": "13:00 - 14:00",
-    "reason": "Matches the proven high-performing husband-wife relationship topic cluster while integrating an emotional overthinking and unspoken reality angle."
+    "posting_window": "13:00 - 14:00 UTC (06:30 PM - 07:30 PM IST)",
+    "reason": "Top performer 'Shaadi Ke Baad...' was posted around 13:12 UTC, and marital care themes have proven repeatable high reach."
   },
-  "experiment": "Testing if shifting the husband-wife relationship format slightly toward modern emotional overthinking and silence (combining 'रिश्ते' and 'ओवरथिंकिंग' topics) maintains the 1500+ view baseline established by previous relationship videos.",
-  "updated_at": "2026-12-25T15:00:14.323789+00:00",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-25T15:00:17.205792+00:00"
+  "experiment": "Testing emotional payoff focused on unspoken micro-sacrifices in daily marriage routine.",
+  "updated_at": "2026-12-25T20:45:05.895274+00:00",
+  "model_used": "gemini-3.6-flash",
+  "generated_at": "2026-12-25T20:46:02.751267+00:00"
 }
