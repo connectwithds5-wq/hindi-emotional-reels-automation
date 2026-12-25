@@ -1,45 +1,45 @@
 {
-  "confidence": "75%",
+  "confidence": "45%",
   "data_points": 14,
-  "overall_summary": "Analysis of the channel's performance shows a clear audience preference for relationship dynamics and family realities. Husband-wife and intimate relationship videos (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1,770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1,680 views) significantly outperform generic poetry or abstract sad shayari. Pure relationship friction and everyday emotional realities drive much higher engagement and views compared to overly poetic or niche family topics.",
+  "overall_summary": "Data shows that relationship dynamics, particularly husband-wife topics (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?', 'पत्नी की ये बात हर पति को समझनी चाहिए'), significantly outperform general shayaris, family member shoutouts, or heavy sad poetry. Viewers engage best with relatable domestic and emotional truths.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife / Relationship Reality",
-      "evidence": "Videos focusing on married life and partner understanding ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?', 'पत्नी की ये बात हर पति को समझनी चाहिए') gained 1,680 to 1,770 views, heavily outperforming all other content.",
-      "action": "Double down on core relationship friction, unspoken expectations, and emotional distance between partners."
+      "pattern": "Husband-Wife Relationship Realities",
+      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and wife/husband videos (1,680 views) generated significantly higher views than other topics.",
+      "action": "Produce more content focused on modern marital struggles, silent expectations, and emotional gaps in relationships."
     },
     {
-      "pattern": "Direct, Question-Based Hooks",
-      "evidence": "Titles framing a direct, relatable question about everyday life ('Aaj kisi apne ko call kar lena', 'Har Baar Sorry Bolne Wala Galat Nahi Hota') capture moderate to high organic curiosity.",
-      "action": "Use conversational, direct-address framing in titles instead of abstract poetic verses."
+      "pattern": "Direct Question Hooks",
+      "evidence": "Titles framed as a direct question about relationships (e.g., 'Shaadi Ke Baad...', 'Har Baar Sorry Bolne Wala...') pull better curiosity clicks.",
+      "action": "Use conversational, piercing questions about daily relationship truths in titles and hooks."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract / Heavy Sad Shayari",
-      "evidence": "Titles like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' (22 views) and generic philosophical lines severely underperformed, indicating the audience wants grounded reality over melodrama.",
-      "action": "Avoid heavy, obscure poetic phrasing; keep language conversational and rooted in everyday scenarios."
+      "pattern": "Heavy Shifting to Abstract Poetry / Sad Shayari",
+      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा 💔' received very low engagement (22 views).",
+      "action": "Avoid overly poetic, dramatic, or abstract lines. Ground the emotions in everyday behavior."
     },
     {
-      "pattern": "Low-Sample Niche Family Segments",
-      "evidence": "Sidebar family topics like sister-focused videos ('बहन सिर्फ घर की रौनक होती है') stalled at 19 to 140 views.",
-      "action": "Shift focus away from extended family tropes and concentrate tightly on core romantic and immediate domestic relationships."
+      "pattern": "Low-sample Family Member Variations",
+      "evidence": "Standalone videos about sisters or general motivation (e.g., 19 views) scored poorly when not tied to a strong relationship dynamic.",
+      "action": "Focus away from isolated family shoutouts unless framed around a universal mutual struggle."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "अधूरी मोहब्बत / ओवरथिंकिंग",
-    "hook_style": "Conversational observation about unsaid words in a long-term relationship",
+    "emotion": "निराशा और अपनापन (Quiet Regret and Relatable Realization)",
+    "hook_style": "Direct observation about unsaid words in a long-term relationship",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A couple sitting in absolute silence in the same room, scrolling phones, realizing that the biggest distance isn't physical—it's when you have a million things to say to each other, but you choose to type them out to someone else or just swallow them entirely.",
-    "opening_direction": "Start with the sound of a phone tapping at night and a simple line: 'रात के दो बजे हैं, और दोनों जाग रहे हैं… बस फर्क इतना है कि बीच की दीवार अब फोन जितनी लंबी हो गई है।'",
-    "twist_direction": "The realization that keeping quiet to avoid a fight didn't save the relationship; it just made you complete strangers living under the same roof.",
+    "concept": "A couple sitting in absolute silence after a minor argument, where the wife is folding clothes and the husband is scrolling his phone, realizing how conversations have been replaced by chores.",
+    "opening_direction": "Start with the sound of a ticking clock and the visual of two people sitting inches apart but miles away.",
+    "twist_direction": "End with the thought: We aren't fighting anymore because we stopped caring who wins, and that silence is louder than any argument.",
     "duration_seconds": 35,
-    "posting_window": "13:00 - 14:00 (Early Afternoon / Post-Lunch engagement window based on top performing uploads)",
-    "reason": "Capitalizes on the proven high-performing 'relationship reality' format while introducing a subtle 'overthinking / night thoughts' twist that resonates deeply with the core audience."
+    "posting_window": "13:00 - 14:00 IST",
+    "reason": "Matches the proven high-performing husband-wife relationship niche while testing a deeper emotional realization instead of just an external question."
   },
-  "experiment": "Testing if combining 'night thoughts' (रात के ख्याल) with core 'husband-wife relationship reality' can bridge the gap to cross the 2,000-view threshold.",
-  "updated_at": "2026-12-24T23:42:14.815397+00:00",
+  "experiment": "Testing if shifting from a direct relationship question hook to an observational silence/micro-habit hook maintains high views in the husband-wife niche.",
+  "updated_at": "2026-12-25T06:44:16.795373+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-24T23:42:21.666904+00:00"
+  "generated_at": "2026-12-25T06:44:19.529734+00:00"
 }
