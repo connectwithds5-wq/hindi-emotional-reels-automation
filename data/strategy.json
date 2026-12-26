@@ -1,45 +1,45 @@
 {
   "confidence": "85%",
   "data_points": 14,
-  "overall_summary": "Analysis of the historical performance indicates that deep relationship dynamics, specifically husband-wife complexities and everyday emotional realities, dramatically outperform generic shayari or broad motivational quotes. The top-performing videos (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1,770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1,680 views) prove that relational friction and marital nostalgia resonate deeply with the audience.",
+  "overall_summary": "Data clearly shows that complex poetic shayari or general abstract topics (like 'जिस दिन सच लिखूंगा' with 22 views) underperform significantly, whereas concrete, deep-dive relationship dynamics between partners (Husband-Wife, Shaadi ke baad pyaar) achieve outlier success (1.7k+ views). Family emotional moments also perform well when tied to daily habits (Maa, Papa).",
   "winning_patterns": [
     {
-      "pattern": "Marital/Relationship Dynamics",
-      "evidence": "Videos focusing on husband-wife relationships generated the highest views on the channel (1,770 and 1,680 views respectively).",
-      "action": "Double down on mature relationship topics, balancing romance, unspoken expectations, and post-marriage realities."
+      "pattern": "Husband-Wife Relationship Dynamics",
+      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' and 'पत्नी की ये बात हर पति को समझनी चाहिए' hit 1,770 and 1,680 views respectively, outperforming all other topics.",
+      "action": "Produce more narrative content focused on modern marital realities, unsaid expectations, and emotional distance in marriage."
     },
     {
-      "pattern": "Direct, Question-Based Hooks",
-      "evidence": "Titles framing a direct, relatable question about everyday life issues drive higher curiosity and click-through.",
-      "action": "Use specific questioning hooks rather than poetic statements for relationship-themed videos."
+      "pattern": "Actionable Empathy Hooks",
+      "evidence": "'आज किसी अपने को Call कर लेना' (288 views) and 'Har Baar Sorry Bolne Wala Galat Nahi Hota' (396 views) outperform vague sad poetry.",
+      "action": "Use conversational prompts or defensive relationship truths as the core narrative hook."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract or Heavy Shayari Statements",
-      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received very low engagement (22 views).",
-      "action": "Avoid overly dramatic, obscure poetic lines; ground the emotions in tangible, everyday domestic or romantic situations."
+      "pattern": "Abstract Sad Shayari",
+      "evidence": "'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' generated only 22 views.",
+      "action": "Avoid heavy, generalized poetic bitterness; ground the sadness in specific domestic or relational situations."
     },
     {
-      "pattern": "Generic Sister Emotional Videos",
-      "evidence": "Sister-focused emotional shorts struggled to cross 20-140 views compared to spouse-focused content.",
-      "action": "Deprioritize sibling themes for now unless tied to a unique household conflict or turning point."
+      "pattern": "Generic Sibling Tropes",
+      "evidence": "Sister/Brother emotional videos without a specific narrative conflict got very low traction (e.g., 19 views).",
+      "action": "Shift focus away from generic family tributes unless tied to a specific relatable conflict or daily realization."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "Nostalgia and realization",
-    "hook_style": "Observation on changing post-work habits between partners",
+    "emotion": "नर्म एहसास (Gentle Melancholy / Marital Distance)",
+    "hook_style": "Conversational observation about silent evenings after marriage",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A short exploration of how late-night phone scrolling silently replaces late-night conversations between long-married couples, highlighting the distance that creeps in without a fight.",
-    "opening_direction": "Start with the sound of a phone screen glowing in a dark room while two people sit silently side-by-side.",
-    "twist_direction": "Reveal that they aren't fighting or ignoring each other out of anger; they are simply too exhausted to find the words they used to share freely.",
-    "duration_seconds": 10,
-    "posting_window": "13:00 - 14:00 UTC",
-    "reason": "Matches the historical upload window of top-performing relationship videos (like the 13:12 UTC hit) which successfully captured mid-day scrolling audiences."
+    "concept": "A realization of how long a husband and wife sit in the same room without looking at each other, scrolling phones, remembering when silence used to feel comfortable instead of heavy.",
+    "opening_direction": "शाम के वक्त जब चाय ठंडी हो रही होती है, और दोनों अपने फोन में देख रहे होते हैं...",
+    "twist_direction": "फर्क ये नहीं कि अब प्यार नहीं बचा, फर्क ये है कि अब शिकायत करने की ताकत भी खत्म हो चुकी है।",
+    "duration_seconds": 35,
+    "posting_window": "13:00 - 14:00 IST",
+    "reason": "Leverages the proven high-performing 'Husband-Wife / Relationship Reality' niche while avoiding abstract poetry in favor of a concrete, highly relatable domestic imagery."
   },
-  "experiment": "Testing if silent modern relationship habits (screen time vs. conversation) can replicate the high viewership of heavy marital topics.",
-  "updated_at": "2026-12-26T19:33:04.523603+00:00",
+  "experiment": "Testing if shifting the husband-wife relationship angle from conflict (Shaadi ke baad pyaar) to subtle emotional detachment (silent evenings) maintains high retention.",
+  "updated_at": "2026-12-26T23:53:12.070752+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-26T19:33:07.368691+00:00"
+  "generated_at": "2026-12-26T23:53:14.508322+00:00"
 }
