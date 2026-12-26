@@ -1,45 +1,45 @@
 {
-  "confidence": "65%",
+  "confidence": "85%",
   "data_points": 14,
-  "overall_summary": "Analysis of historical performance shows that broad relationship dynamics and husband-wife emotional realities significantly outperform standard general poetry or family-member specific content. Specifically, videos focusing on marital understanding (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' and 'पत्नी की ये बात हर पति को समझनी चाहिए') generated exceptionally high views (1,600+), whereas generic sad shayaris and niche family topics struggled. We will capitalize on this proven high-retention relationship theme while keeping the narrative tightly grounded in a realistic, everyday moment.",
+  "overall_summary": "Analysis of the historical performance indicates that deep relationship dynamics, specifically husband-wife complexities and everyday emotional realities, dramatically outperform generic shayari or broad motivational quotes. The top-performing videos (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1,770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1,680 views) prove that relational friction and marital nostalgia resonate deeply with the audience.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Realities",
-      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1680 views) are massive outliers compared to the average 150-300 view baseline.",
-      "action": "Produce more content centered on marital adjustments, unspoken love after marriage, and everyday couple psychology."
+      "pattern": "Marital/Relationship Dynamics",
+      "evidence": "Videos focusing on husband-wife relationships generated the highest views on the channel (1,770 and 1,680 views respectively).",
+      "action": "Double down on mature relationship topics, balancing romance, unspoken expectations, and post-marriage realities."
     },
     {
-      "pattern": "Relatable Everyday Observation",
-      "evidence": "Videos anchored in common behavioral observations (e.g., 'Har Baar Sorry Bolne Wala Galat Nahi Hota' with 396 views) outperform abstract poetry ('जिस दिन सच लिखूंगा' with 22 views).",
-      "action": "Use specific, recognizable micro-moments from daily life instead of generalized philosophical statements."
+      "pattern": "Direct, Question-Based Hooks",
+      "evidence": "Titles framing a direct, relatable question about everyday life issues drive higher curiosity and click-through.",
+      "action": "Use specific questioning hooks rather than poetic statements for relationship-themed videos."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract Sad Shayari & Heavy Poetry",
-      "evidence": "Titles relying purely on poetic or bitter relationship phrasing like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' gained only 22 views.",
-      "action": "Avoid overly dramatic, poetic, or negative phrasing in the title and hook; stick to observant emotional truths."
+      "pattern": "Abstract or Heavy Shayari Statements",
+      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received very low engagement (22 views).",
+      "action": "Avoid overly dramatic, obscure poetic lines; ground the emotions in tangible, everyday domestic or romantic situations."
     },
     {
-      "pattern": "Niche Family Member Segregation",
-      "evidence": "Individual focus on specific family members like sister emotional videos ('बहन सिर्फ घर की रौनक होती है') yielded very low engagement (19 to 140 views).",
-      "action": "Deprioritize single-family-member niches unless tied to a universal psychological or relational conflict."
+      "pattern": "Generic Sister Emotional Videos",
+      "evidence": "Sister-focused emotional shorts struggled to cross 20-140 views compared to spouse-focused content.",
+      "action": "Deprioritize sibling themes for now unless tied to a unique household conflict or turning point."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "Nostalgia and silent realization",
-    "hook_style": "Relatable observational question about unspoken communication in marriage",
+    "emotion": "Nostalgia and realization",
+    "hook_style": "Observation on changing post-work habits between partners",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A couple sitting in complete silence after a long day, neither fighting nor talking, leading to the realization that true comfort in a long-term relationship means not needing words to fill the quiet.",
-    "opening_direction": "Start with the quiet sound of tea being poured at 11 PM and the screen text highlighting how late-night kitchen silences between couples speak louder than arguments.",
-    "twist_direction": "The twist reveals that the silence isn't a sign of falling apart, but the ultimate proof of deep, unbreakable emotional safety.",
-    "duration_seconds": 35,
-    "posting_window": "07:00 PM - 09:00 PM",
-    "reason": "Aligns with the proven high-performing husband-wife relationship niche while testing a comforting emotional resolution rather than a sad or tragic ending."
+    "concept": "A short exploration of how late-night phone scrolling silently replaces late-night conversations between long-married couples, highlighting the distance that creeps in without a fight.",
+    "opening_direction": "Start with the sound of a phone screen glowing in a dark room while two people sit silently side-by-side.",
+    "twist_direction": "Reveal that they aren't fighting or ignoring each other out of anger; they are simply too exhausted to find the words they used to share freely.",
+    "duration_seconds": 10,
+    "posting_window": "13:00 - 14:00 UTC",
+    "reason": "Matches the historical upload window of top-performing relationship videos (like the 13:12 UTC hit) which successfully captured mid-day scrolling audiences."
   },
-  "experiment": "Testing if a positive/comforting emotional resolution in the husband-wife niche performs as well as the higher-conflict relationship titles.",
-  "updated_at": "2026-12-26T15:03:33.997324+00:00",
+  "experiment": "Testing if silent modern relationship habits (screen time vs. conversation) can replicate the high viewership of heavy marital topics.",
+  "updated_at": "2026-12-26T19:33:04.523603+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-26T15:03:38.160465+00:00"
+  "generated_at": "2026-12-26T19:33:07.368691+00:00"
 }
