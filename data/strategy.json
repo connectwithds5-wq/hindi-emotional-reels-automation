@@ -1,40 +1,45 @@
 {
-  "confidence": "65%",
+  "confidence": "75%",
   "data_points": 14,
-  "overall_summary": "Analysis of the performance data reveals clear outliers in husband-wife relationship dynamics (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1,770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1,680 views). General poetic or abstract sadness underperforms compared to grounded, highly relatable domestic and marital emotional struggles.",
+  "overall_summary": "Analysis of the historical data reveals that relationship and family dynamic content focused on husband-wife dynamics (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?', 'पत्नी की ये बात हर पति को समझनी चाहिए') significantly outperforms generic sad poetry or low-effort titles by nearly 5x to 10x in views. Simple relational struggles with strong emotional hooks perform best.",
   "winning_patterns": [
     {
-      "pattern": "Marital/Relationship Dynamics",
-      "evidence": "Videos focusing on husband-wife realities ('Shaadi Ke Baad...', 'पत्नी की ये बात...') generated 10x more views than average shorts.",
-      "action": "Produce more content centered around modern marriage communication gaps and unspoken marital expectations."
+      "pattern": "Husband-Wife Relationship Realities",
+      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,680 views) generated the highest viewership on the channel.",
+      "action": "Double down on mature relationship struggles, unspoken expectations, and emotional distance after marriage."
     },
     {
-      "pattern": "Direct Relatable Call-to-Action / Empathy Hooks",
-      "evidence": "Titles addressing specific relational realities ('Har Baar Sorry Bolne Wala Galat Nahi Hota', 'आज किसी अपने को Call कर लेना') pull steady baseline engagement.",
-      "action": "Use conversational, direct-address hooks that make the viewer immediately think of a specific person in their life."
+      "pattern": "Relatable Interpersonal Communication Hooks",
+      "evidence": "Titles addressing common unspoken communication barriers like 'Har Baar Sorry Bolne Wala Galat Nahi Hota' (396 views) and 'रिश्ते खत्म नहीं होते, बात बंद हो जाती है' (288 views) perform steadily.",
+      "action": "Use conversational hooks that highlight common household or relationship misunderstandings."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract or Generic Poetry",
-      "evidence": "Video 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' only generated 22 views.",
-      "action": "Avoid overly dramatic, poetic, or generalized philosophical statements; ground emotions in specific everyday scenarios."
+      "pattern": "Generic Sad Poetry / Abstract Shayari",
+      "evidence": "Videos with heavy abstract poetic phrasing like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received only 22 views.",
+      "action": "Avoid overly dramatic or literary poetic text; stick to grounded, everyday emotional dialogue."
+    },
+    {
+      "pattern": "Low-Sample Outliers",
+      "evidence": "Sister emotional videos with identical phrasing (e.g., 'बहन सिर्फ घर की रौनक होती है') stalled around 19 to 140 views when not paired with a strong narrative tension.",
+      "action": "Avoid repetitive topic execution without adding a specific, fresh emotional dilemma."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "नस्टैल्जिया और गिल्ट (Melancholy/Realization)",
-    "hook_style": "Direct observation about changing communication after a few years of marriage",
+    "emotion": "अफ़सोस और बेबसी",
+    "hook_style": "Day-to-day silent distance after years of marriage",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A realization about how husband and wife stop fighting and start staying silent, which is actually more dangerous than arguments.",
-    "opening_direction": "जब लड़ाई होना बंद हो जाए, समझ लेना रिश्ता कमजोर नहीं, खत्म होने की कगार पर है।",
-    "twist_direction": "खामोशी सुकून नहीं लाती, वो तो दूरियों का पहला पता होती है।",
-    "duration_seconds": 35,
-    "posting_window": "01:00 PM - 03:00 PM",
-    "reason": "Capitalizes on the proven high-performing 'Husband Wife Relationship' theme while testing a slightly deeper emotional angle on communication."
+    "concept": "A couple sitting in absolute silence in the living room after a small argument, where neither wants to break the silence because winning the ego has become more important than saving the day.",
+    "opening_direction": "Start with the sound of a ticking clock and a simple everyday visual: two cups of tea getting cold on the table while looking at phones.",
+    "twist_direction": "The realization hits that years ago they used to talk for hours over nothing, and today they have everything to say to each other except the one word 'Sorry'.",
+    "duration_seconds": 45,
+    "posting_window": "07:00 PM - 09:00 PM",
+    "reason": "Matches the proven high-performing husband-wife relationship topic cluster while testing a nuanced behavioral twist about ego vs. love during evening leisure hours when engagement peaks."
   },
-  "experiment": "Testing if shifting marital content from external behavior ('wife's talk') to internal psychological realization ('silence in marriage') maintains high retention.",
-  "updated_at": "2026-12-26T01:28:53.162394+00:00",
+  "experiment": "Testing if shifting from an explicit question hook to a silent observational everyday visual hook improves audience retention for relationship content.",
+  "updated_at": "2026-12-26T07:43:43.274886+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-26T01:28:59.182909+00:00"
+  "generated_at": "2026-12-26T07:43:45.977957+00:00"
 }
