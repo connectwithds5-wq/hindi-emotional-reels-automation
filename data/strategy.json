@@ -1,40 +1,40 @@
 {
-  "confidence": "70%",
+  "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "Husband-wife relationship topics consistently drive the highest engagement and view counts (1,600+ views vs <300 for generic family/shayari content), indicating a strong target audience preference for marital emotional dynamics.",
+  "overall_summary": "Analysis of the performance data reveals clear outliers in husband-wife relationship dynamics (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1,770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1,680 views). General poetic or abstract sadness underperforms compared to grounded, highly relatable domestic and marital emotional struggles.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Dynamics",
-      "evidence": "Both top-performing videos ('Shaadi Ke Baad Pyaar...' - 1,770 views and 'पत्नी की ये बात...' - 1,680 views) focus on post-marriage marital emotional realities.",
-      "action": "Focus core content strategy around subtle everyday marriage dynamics, silent expectations, and unspoken emotional bonds."
+      "pattern": "Marital/Relationship Dynamics",
+      "evidence": "Videos focusing on husband-wife realities ('Shaadi Ke Baad...', 'पत्नी की ये बात...') generated 10x more views than average shorts.",
+      "action": "Produce more content centered around modern marriage communication gaps and unspoken marital expectations."
     },
     {
-      "pattern": "Direct Relatable Question / Real-life Relationship Statements",
-      "evidence": "Titles framing real domestic situations ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?') achieved highest views and engagement (61 likes, 2 comments).",
-      "action": "Hook viewers with relatable married-life scenarios rather than general emotional declarations."
+      "pattern": "Direct Relatable Call-to-Action / Empathy Hooks",
+      "evidence": "Titles addressing specific relational realities ('Har Baar Sorry Bolne Wala Galat Nahi Hota', 'आज किसी अपने को Call कर लेना') pull steady baseline engagement.",
+      "action": "Use conversational, direct-address hooks that make the viewer immediately think of a specific person in their life."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Sibling & Abstract Shayari Content",
-      "evidence": "Sister/Brother topics and abstract shayari logged the lowest view counts (19 to 140 views, e.g., 'जिस दिन सच लिखूंगा…' with 22 views).",
-      "action": "Avoid abstract poetic rants or overly generic sibling quotes; replace with concrete interpersonal stories."
+      "pattern": "Abstract or Generic Poetry",
+      "evidence": "Video 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' only generated 22 views.",
+      "action": "Avoid overly dramatic, poetic, or generalized philosophical statements; ground emotions in specific everyday scenarios."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "Bittersweet / Empathy",
-    "hook_style": "Observation of daily habit",
+    "emotion": "नस्टैल्जिया और गिल्ट (Melancholy/Realization)",
+    "hook_style": "Direct observation about changing communication after a few years of marriage",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A husband noticing how his wife eats cold food last every evening without complaining.",
-    "opening_direction": "Show a dinner table scene: 'वो रोज़ सबको गर्म खाना परोसती है, और खुद ठंडी रोटी खाती है...'",
-    "twist_direction": "Reveal that she doesn't care about the food temperature, she just waits until everyone is full so she knows her family is satisfied.",
+    "concept": "A realization about how husband and wife stop fighting and start staying silent, which is actually more dangerous than arguments.",
+    "opening_direction": "जब लड़ाई होना बंद हो जाए, समझ लेना रिश्ता कमजोर नहीं, खत्म होने की कगार पर है।",
+    "twist_direction": "खामोशी सुकून नहीं लाती, वो तो दूरियों का पहला पता होती है।",
     "duration_seconds": 35,
-    "posting_window": "13:00 - 14:00 UTC (06:30 PM - 07:30 PM IST)",
-    "reason": "Top performer 'Shaadi Ke Baad...' was posted around 13:12 UTC, and marital care themes have proven repeatable high reach."
+    "posting_window": "01:00 PM - 03:00 PM",
+    "reason": "Capitalizes on the proven high-performing 'Husband Wife Relationship' theme while testing a slightly deeper emotional angle on communication."
   },
-  "experiment": "Testing emotional payoff focused on unspoken micro-sacrifices in daily marriage routine.",
-  "updated_at": "2026-12-25T20:45:05.895274+00:00",
-  "model_used": "gemini-3.6-flash",
-  "generated_at": "2026-12-25T20:46:02.751267+00:00"
+  "experiment": "Testing if shifting marital content from external behavior ('wife's talk') to internal psychological realization ('silence in marriage') maintains high retention.",
+  "updated_at": "2026-12-26T01:28:53.162394+00:00",
+  "model_used": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-26T01:28:59.182909+00:00"
 }
