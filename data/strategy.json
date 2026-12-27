@@ -1,45 +1,45 @@
 {
-  "confidence": "85%",
+  "confidence": "70%",
   "data_points": 14,
-  "overall_summary": "Data clearly shows that complex poetic shayari or general abstract topics (like 'जिस दिन सच लिखूंगा' with 22 views) underperform significantly, whereas concrete, deep-dive relationship dynamics between partners (Husband-Wife, Shaadi ke baad pyaar) achieve outlier success (1.7k+ views). Family emotional moments also perform well when tied to daily habits (Maa, Papa).",
+  "overall_summary": "Analysis of the historical performance indicates that deep relationship dynamics and household partner perspectives (Husband-Wife, family bonding) significantly outperform generic poetry or deep sad shayari. Specifically, partner relationship conflicts and mutual understanding topics achieved the highest views (1,770 and 1,680 views), whereas abstract poetic verses or generic single-line shayari underperformed drastically.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Dynamics",
-      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' and 'पत्नी की ये बात हर पति को समझनी चाहिए' hit 1,770 and 1,680 views respectively, outperforming all other topics.",
-      "action": "Produce more narrative content focused on modern marital realities, unsaid expectations, and emotional distance in marriage."
+      "pattern": "Husband-Wife / Partner Dynamics",
+      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,680 views) scored nearly 5x-10x higher than other topics.",
+      "action": "Produce more content revolving around married life, unspoken expectations, and emotional distance between partners."
     },
     {
-      "pattern": "Actionable Empathy Hooks",
-      "evidence": "'आज किसी अपने को Call कर लेना' (288 views) and 'Har Baar Sorry Bolne Wala Galat Nahi Hota' (396 views) outperform vague sad poetry.",
-      "action": "Use conversational prompts or defensive relationship truths as the core narrative hook."
+      "pattern": "Relatable Relational Realities",
+      "evidence": "'Har Baar Sorry Bolne Wala Galat Nahi Hota' (396 views) and 'आज किसी अपने को Call कर लेना' (288 views) outperformed abstract emotional statements.",
+      "action": "Frame hooks around universal relationship psychology and compromises made by one person."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract Sad Shayari",
-      "evidence": "'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' generated only 22 views.",
-      "action": "Avoid heavy, generalized poetic bitterness; ground the sadness in specific domestic or relational situations."
+      "pattern": "Abstract or Hardcore Sad Shayari",
+      "evidence": "'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' gained only 22 views.",
+      "action": "Avoid overly dramatic, poetic, or abstract vengeful lines; stick to grounded, everyday emotional truths."
     },
     {
-      "pattern": "Generic Sibling Tropes",
-      "evidence": "Sister/Brother emotional videos without a specific narrative conflict got very low traction (e.g., 19 views).",
-      "action": "Shift focus away from generic family tributes unless tied to a specific relatable conflict or daily realization."
+      "pattern": "Niche/Low-Interest Family Members (Single low-sample trials)",
+      "evidence": "'बहन सिर्फ घर की रौनक होती है' received only 19 views on one of its iterations.",
+      "action": "Reserve broader family dynamics strictly for core parents or partner content unless heavily hooked."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "नर्म एहसास (Gentle Melancholy / Marital Distance)",
-    "hook_style": "Conversational observation about silent evenings after marriage",
+    "emotion": "अहसास / गिल्ट",
+    "hook_style": "Realization of a partner's silent sacrifice",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A realization of how long a husband and wife sit in the same room without looking at each other, scrolling phones, remembering when silence used to feel comfortable instead of heavy.",
-    "opening_direction": "शाम के वक्त जब चाय ठंडी हो रही होती है, और दोनों अपने फोन में देख रहे होते हैं...",
-    "twist_direction": "फर्क ये नहीं कि अब प्यार नहीं बचा, फर्क ये है कि अब शिकायत करने की ताकत भी खत्म हो चुकी है।",
+    "concept": "A short piece highlighting how a husband notices his wife's unexpressed tiredness only when she stops complaining and stays completely quiet.",
+    "opening_direction": "Start with a quiet kitchen scene late at night, focusing on small details like a half-folded pile of clothes.",
+    "twist_direction": "The realization that a partner's silence isn't peace, it's emotional exhaustion and giving up on being heard.",
     "duration_seconds": 35,
-    "posting_window": "13:00 - 14:00 IST",
-    "reason": "Leverages the proven high-performing 'Husband-Wife / Relationship Reality' niche while avoiding abstract poetry in favor of a concrete, highly relatable domestic imagery."
+    "posting_window": "07:30 PM - 09:00 PM",
+    "reason": "Aligns with the proven high-performing husband-wife relationship category while tapping into a fresh, highly relatable emotional twist."
   },
-  "experiment": "Testing if shifting the husband-wife relationship angle from conflict (Shaadi ke baad pyaar) to subtle emotional detachment (silent evenings) maintains high retention.",
-  "updated_at": "2026-12-26T23:53:12.070752+00:00",
+  "experiment": "Testing if emotional exhaustion/silence in relationships performs as well as explicit arguments or direct questions.",
+  "updated_at": "2026-12-27T06:17:43.710883+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-26T23:53:14.508322+00:00"
+  "generated_at": "2026-12-27T06:17:48.647875+00:00"
 }
