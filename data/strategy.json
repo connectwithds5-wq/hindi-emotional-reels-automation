@@ -1,45 +1,35 @@
 {
-  "confidence": "70%",
+  "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "Analysis of historical performance shows that relationship and marriage-centric emotional content (specifically husband-wife dynamics) significantly outperforms general sad shayaris or specific family member tributes. Content focusing on everyday relationship misunderstandings drives substantially higher views (1,600+ views) compared to abstract poetry or poetry on grief (25-300 views).",
+  "overall_summary": "Husband-wife emotional dynamics and marital relationship reality videos show significantly higher reach (1.6k-1.7k+ views) compared to generic family topics or abstract sad shayari which struggle below 300 views.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife / Relationship Reality",
-      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,680 views) achieved the highest views on the channel.",
-      "action": "Focus more core video concepts on marital and long-term relationship realities and unspoken emotional distance."
-    },
-    {
-      "pattern": "Question-based Emotional Hooks",
-      "evidence": "Titles framed as a direct psychological question or realization ('Har Baar Sorry Bolne Wala Galat Nahi Hota') perform steadily (396 views).",
-      "action": "Use curious, thought-provoking questions about relationship behaviors instead of generic statements."
+      "pattern": "Husband-Wife / Married Relationship Dynamics",
+      "evidence": "Top 2 performers ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1,770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1,680 views) account for the vast majority of channel engagement.",
+      "action": "Double down on real-life marital misunderstandings and emotional gaps between partners."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract / Heavy Sad Shayari",
-      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received only 25 views.",
-      "action": "Avoid overly dramatic, poetic, or abstract vengeance/sadness lines that lack grounded daily life context."
-    },
-    {
-      "pattern": "Low Sample Family Member Tributes",
-      "evidence": "Sister emotional videos ('बहन सिर्फ घर की रौनक होती है') stalled at 19 to 140 views.",
-      "action": "Deprioritize niche family member content unless tied to a broader relationship or household dynamic conflict."
+      "pattern": "Generic Sibling & Abstract Shayari Content",
+      "evidence": "Sister videos scored 19 and 140 views; Sad Hindi Shayari scored 25 views.",
+      "action": "Avoid generic family appreciation clips and abstract poetic lines without strong contextual narrative hooks."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "अहसास और दूरी (Realization and emotional distance)",
-    "hook_style": "Psychological relationship observation",
+    "emotion": "Silent heartache and realization",
+    "hook_style": "Everyday relatable habit query",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A routine evening where two people sit in the same room scrolling phones, highlighting how physical closeness doesn't mean emotional connection anymore.",
-    "opening_direction": "घर के एक ही कमरे में बैठे दो लोग, पर बीच की खामोशी मीलों लंबी है...",
-    "twist_direction": "दूरियां तब नहीं बढ़तीं जब लोग शहर छोड़ जाते हैं, दूरियां तब बढ़ती हैं जब पास बैठकर भी बातें खत्म हो जाती हैं।",
+    "concept": "A husband notices his wife has stopped complaining about small things, mistaking her silence for peace until he realizes it means she gave up.",
+    "opening_direction": "Show a partner coming home to quiet routine: 'जब पत्नी शिकायत करना बंद कर दे, तो समझो शांति नहीं आई है...'",
+    "twist_direction": "Reveal that her silence isn't calm agreement, but the quiet sign that she stopped expecting him to listen.",
     "duration_seconds": 35,
-    "posting_window": "07:00 PM - 08:30 PM",
-    "reason": "Aligns with the top-performing husband-wife and relationship dynamic themes that previously drove 1,600+ views, targeting evening reflection hours."
+    "posting_window": "07:00 AM - 09:00 AM IST or 01:00 PM - 02:00 PM IST based on top performing video release times",
+    "reason": "Leverages the proven high-performing husband-wife dynamic while introducing a subtle psychological insight on silence."
   },
-  "experiment": "Testing if shifting the highest-performing relationship theme from marital conflict to silent emotional detachment in modern routines maintains high view velocity.",
-  "updated_at": "2026-12-27T23:06:56.326373+00:00",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-27T23:07:00.366147+00:00"
+  "experiment": "Testing if framing silent behavior in marriages drives high comment engagement and shares compared to explicit questioning.",
+  "updated_at": "2026-12-28T03:04:55.697034+00:00",
+  "model_used": "gemini-3.6-flash",
+  "generated_at": "2026-12-28T03:06:03.716741+00:00"
 }
