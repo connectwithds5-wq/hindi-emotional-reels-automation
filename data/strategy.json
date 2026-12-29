@@ -1,45 +1,45 @@
 {
   "confidence": "70%",
   "data_points": 14,
-  "overall_summary": "Analysis of historical performance indicates that deep, relatable relationship dynamics—specifically regarding husband-wife understanding and everyday emotional bonds—vastly outperform generic shayari, poetry, or niche family relationships.",
+  "overall_summary": "Analysis of the data reveals a clear outlier preference for husband-wife/relationship reality dynamics (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1,770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1,680 views), significantly outperforming general shayari, family members, or self-motivation shorts.",
   "winning_patterns": [
     {
       "pattern": "Husband-Wife Relationship Dynamics",
-      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,680 views) achieved significantly higher engagement than any other topics.",
-      "action": "Focus core production heavily on marriage, partner misunderstandings, and unspoken love between couples."
+      "evidence": "Videos focusing on post-marriage realities and partner understanding achieved peak views (1,680 to 1,770 views).",
+      "action": "Double down on married life nuances, communication gaps, and silent sacrifices between partners."
     },
     {
-      "pattern": "Direct, Action-Oriented Callout Hooks",
-      "evidence": "Titles addressing the viewer directly about relationship realities (e.g., 'Har Baar Sorry Bolne Wala Galat Nahi Hota' with 396 views) secure steady mid-tier viewership.",
-      "action": "Use conversational, direct-address opening lines that challenge common relationship assumptions."
+      "pattern": "Direct Relatable Relational Hook",
+      "evidence": "Titles framing a common internal query or realization ('Har Baar Sorry Bolne Wala Galat Nahi Hota') perform moderately well (396 views).",
+      "action": "Use conversational, thought-provoking questions as video hooks rather than generic statements."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract Shayari & Heavy Poetry",
-      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' (25 views) performed very poorly compared to narrative-driven relationship insights.",
-      "action": "Avoid overly dramatic, poetic, or abstract lines; ground the content in realistic, everyday domestic situations."
+      "pattern": "Generic Sister/Sibling emotional tropes",
+      "evidence": "Videos like 'बहन सिर्फ घर की रौनक होती है' received very low views (19 and 140 views).",
+      "action": "Deprioritize standalone sibling emotional tropes unless tied to a unique modern conflict."
     },
     {
-      "pattern": "Low-Sample Niche Family Segments",
-      "evidence": "Sister-focused shorts like 'बहन सिर्फ घर की रौनक होती है' received minimal traction (19 views), showing lower audience demand for this specific dynamic on this channel.",
-      "action": "Deprioritize standalone sibling content unless tied to broader life transitions."
+      "pattern": "Heavy formal Shayari / Poetry quotes",
+      "evidence": "Videos leaning heavily into abstract poetic phrasing like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' gained minimal traction (25 views).",
+      "action": "Avoid overly dramatic, poetic phrasing in favor of grounded, everyday conversational observations."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "नस्टैल्जिया और गिल्ट",
-    "hook_style": "दैनिक जीवन की एक अनदेखी सच्चाई",
+    "emotion": "अहसास / समझ",
+    "hook_style": "Conversational observation about silent fights in a marriage",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "जब पति-पत्नी महीनों बाद साथ बैठकर चाय पीते हैं और फोन को हाथ तक नहीं लगाते, तब समझ आता है कि असल दूरियां वक्त की नहीं, बातचीत की थीं।",
-    "opening_direction": "सुबह की चाय का कप और स्क्रीन पर शांत सा चेहरा, साथ में टेक्स्ट: 'शादी के 5 साल बाद जब दोनों के पास बातें खत्म हो जाती हैं...'",
-    "twist_direction": "फिर अचानक एक पुराने मैसेज का स्क्रीनशॉट सामने आता है जो बिना कुछ कहे सब कुछ याद दिला देता है।",
+    "concept": "A short look at how couples stop fighting and start staying quiet, making peace dangerous.",
+    "opening_direction": "जब लड़ाई होना बंद हो जाए, तो समझ लेना रिश्ता सुधर नहीं रहा, बल्कि खत्म हो रहा है।",
+    "twist_direction": "शोर से ज्यादा खतरनाक होती है वो खामोशी, जिसमें दोनों बस एक-दूसरे को खोने से डरना भूल जाते हैं।",
     "duration_seconds": 35,
-    "posting_window": "13:00 - 14:00 (午後) or 19:00 - 20:00 (शाम)",
-    "reason": "Leverages the proven high-performing husband-wife relationship niche while testing a poignant 'unspoken distance' angle to drive repeat views."
+    "posting_window": "07:00 AM - 09:00 AM",
+    "reason": "Capitalizes on the proven high-performing husband-wife and relationship dynamic category while shifting the angle to emotional silence rather than direct conflict."
   },
-  "experiment": "Testing whether a quiet, non-confrontational relationship observation (distance in marriage) matches the high performance of direct relationship advice videos.",
-  "updated_at": "2026-12-29T04:49:30.991380+00:00",
+  "experiment": "Testing if shifting the husband-wife relationship angle from overt complaints to subtle psychological observations (khamoshi/silence) retains high viewer retention.",
+  "updated_at": "2026-12-29T13:51:19.783033+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-29T04:49:34.042131+00:00"
+  "generated_at": "2026-12-29T13:51:22.843532+00:00"
 }
