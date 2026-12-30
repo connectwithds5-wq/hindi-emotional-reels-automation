@@ -1,45 +1,45 @@
 {
   "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "Analysis of the performance data reveals a clear outlier preference for husband-wife relationship dynamics ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1,770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1,680 views), significantly outperforming general poetry, family members, or generic sadness. However, due to limited sample size overall, a controlled exploration of core relationship topics is recommended.",
+  "overall_summary": "Analysis of historical performance indicates that deep relationship dynamics and everyday marital realities significantly outperform general poetry or broad family videos. Specifically, husband-wife relationship themes generated the highest engagement (1,770 and 1,680 views), whereas niche poetry and certain family tropes underperformed.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Dilemmas",
-      "evidence": "Videos focusing on post-marriage realities (my5mP9feI7s, or5gtaBpRVY) generated nearly 10x more views than other topics, hitting 1,680 and 1,770 views.",
-      "action": "Double down on domestic relationship nuances, unspoken compromises, and modern marital friction."
+      "pattern": "Marital/Relationship Realities",
+      "evidence": "Videos focusing on husband-wife dynamics ('Shaadi Ke Baad Pyaar Kahan Chala Gaya' and 'पत्नी की ये बात हर पति को समझनी चाहिए') gained 1,770 and 1,680 views respectively, outperforming all other topics.",
+      "action": "Produce more content centered on post-marriage unspoken emotional distance and relationship realities."
     },
     {
-      "pattern": "Relatable Interpersonal Communication",
-      "evidence": "Videos addressing communication gaps like apologies or checking in on loved ones (NO5fdHLxFL4, rl_ycNbXZ_g) performed moderately well (288-396 views).",
-      "action": "Frame emotional hooks around common everyday misunderstandings between close partners."
+      "pattern": "Relatable Daily Friction Points",
+      "evidence": "Videos addressing common psychological burdens or communication gaps like 'Har Baar Sorry Bolne Wala Galat Nahi Hota' received solid mid-tier views (396 views).",
+      "action": "Use specific, everyday relationship arguments as hooks to drive retention."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Sad Shayari / Heavy Poetry",
-      "evidence": "YdWh4cDOE64 ('जिस दिन सच लिखूंगा…') pulled only 25 views, showing low engagement for overly poetic or vague venting.",
-      "action": "Avoid abstract poetic rants; anchor the emotion in a concrete, observable everyday situation."
+      "pattern": "Abstract Sad Shayari / Heavy Poetry",
+      "evidence": "Poetry-focused videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received very low engagement (25 views).",
+      "action": "Reduce abstract or overly dramatic poetic writing; ground the emotions in real-life scenarios instead."
     },
     {
-      "pattern": "Low-Performing Family Sub-niches",
-      "evidence": "Specific family member tokens like sisters or general brotherhood (jfmMztnam_A, fAAoIQCRMXU) underperformed severely compared to parental or spousal angles.",
-      "action": "Keep family focus strictly limited to high-performing parental ties (Maa/Papa) or shift primary focus entirely to spousal dynamics."
+      "pattern": "Low-sample Family Tropes",
+      "evidence": "Specific family member tokens like the sister video ('बहन सिर्फ घर की रौनक होती है') stalled at 19 views.",
+      "action": "Pivot away from generic family compliments unless tied to an active, relatable emotional conflict."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "निराशा और अपनापन (Disappointment & Belonging)",
-    "hook_style": "Observation-based question about unspoken routines in marriage",
+    "emotion": "नुकसान और अफसोस (Regret and Unspoken Distance)",
+    "hook_style": "Direct observation about silent treatment in long-term relationships",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A couple sitting in complete silence after a long day, where the husband notices the wife wearing the old anklet he gifted years ago instead of the new expensive jewelry.",
-    "opening_direction": "शाम के वक्त चाय के कप के साथ वो खामोशी, जो अब हर बात से ज्यादा शोर करती है।",
-    "twist_direction": "नई चमकती चीज़ों के पीछे भागते-भागते, इंसान भूल जाता है कि असली सुकून पुरानी घिसी हुई चीज़ों में ही मिलता है।",
-    "duration_seconds": 35,
-    "posting_window": "07:00 PM - 09:00 PM",
-    "reason": "Leverages the proven high-performing husband-wife relationship format while testing a subtle sentimental twist on material expectations vs emotional value."
+    "concept": "A couple sitting in complete silence in the same room, neither willing to break the ego, realizing that silence is killing the relationship faster than fights.",
+    "opening_direction": "लड़ाई खत्म होने के बाद की वो खामोशी, जिसमें आवाज सिर्फ घड़ी की होती है।",
+    "twist_direction": "असली डर ये नहीं कि वो छोड़कर चली जाएगी, डर ये है कि अब उसे मनाने की इच्छा भी नहीं होती।",
+    "duration_seconds": 10,
+    "posting_window": "13:00 - 14:00 (Based on past successful afternoon publishing slots like husband-wife videos)",
+    "reason": "Capitalizes on the proven high-performing husband-wife relationship topic while integrating a relatable emotional twist about ego and silence."
   },
-  "experiment": "Testing if shifting the husband-wife high-performing topic from direct conflict/advice to a subtle nostalgic object-memory can sustain high view counts.",
-  "updated_at": "2026-12-30T09:42:02.472671+00:00",
+  "experiment": "Testing if shifting the husband-wife theme from general advice to an internal ego/silence conflict improves audience retention.",
+  "updated_at": "2026-12-30T17:53:15.042560+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-30T09:42:08.153874+00:00"
+  "generated_at": "2026-12-30T17:53:18.450928+00:00"
 }
