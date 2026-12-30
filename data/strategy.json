@@ -1,45 +1,45 @@
 {
-  "confidence": "75%",
+  "confidence": "85%",
   "data_points": 14,
-  "overall_summary": "Analysis of historical performance indicates that deep relationship dynamics, specifically husband-wife complexities, significantly outperform general poetry or standard family tropes (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1,770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1,680 views). Relatable everyday partnership friction and hidden emotional truths drive the highest engagement.",
+  "overall_summary": "Analysis of historical performance indicates that deep, relatable relationship dynamics and family/couple realities significantly outperform poetic or abstract sadness. Husband-wife relationship dynamics ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?' at 1770 views, 'पत्नी की ये बात हर पति को समझनी चाहिए' at 1680 views) and universal everyday emotional anchors (Mother, Relationships) drive the highest engagement. Purely poetic, abstract shayari ('जिस दिन सच लिखूंगा…') severely underperformed.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Realities",
-      "evidence": "Videos focusing on post-marriage dynamics ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?', 'पत्नी की ये बात हर पति को समझनी चाहिए') generated massive outlier views (1,770 and 1,680) compared to the channel average.",
-      "action": "Produce more content centered around modern marriage unspoken tensions, everyday adjustments, and fading romance."
+      "pattern": "Husband-Wife and Marriage Reality Dynamics",
+      "evidence": "Videos focusing on post-marriage love and partner understanding ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?', 'पत्नी की ये बात हर पति को समझनी चाहिए') garnered the highest views across the channel (1770 and 1680 views respectively).",
+      "action": "Double down on mature relationship dynamics, unspoken marriage grievances, and domestic emotional realities."
     },
     {
-      "pattern": "Direct Relatable Question Hooks",
-      "evidence": "Titles framing a direct, curious question about relational habits ('Har Baar Sorry Bolne Wala Galat Nahi Hota', 'आज किसी अपने को Call कर लेना') pull steady mid-tier views (300-400+).",
-      "action": "Use conversational, direct-address questions that trigger immediate introspection in the viewer."
+      "pattern": "Direct Relatable Family Anchors",
+      "evidence": "Content revolving around core family figures like mothers ('माँ जब पूछती है…') and relationship continuity ('रिश्ते खत्म नहीं होते, बात बंद हो जाती है') consistently performed well (284-396 views).",
+      "action": "Continue framing emotional hooks around common, everyday domestic observations."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract Sad Shayari & Heavy Melancholy",
-      "evidence": "Poetic and overly dramatic sad statements ('जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा') completely tanked, yielding only 25 views.",
-      "action": "Move away from abstract, bitter poetry and focus on grounded, observational emotional moments."
+      "pattern": "Abstract or Aggressive Poetic Shayari",
+      "evidence": "The video 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा 💔' yielded only 25 views.",
+      "action": "Avoid heavy, abstract, or overly cynical poetic phrasing; anchor content in grounded, observable human moments instead."
     },
     {
-      "pattern": "Low-Sample Niche Family Segments",
-      "evidence": "General isolated family videos like sister appreciation ('बहन सिर्फ घर की रौनक होती है') stalled near 19-140 views.",
-      "action": "Tie family narratives back to shared adult responsibilities or partner dynamics rather than generic praise."
+      "pattern": "Niche Family Members with Low Universal Resonance",
+      "evidence": "Videos specifically targeting siblings like sisters ('बहन सिर्फ घर की रौनक होती है…') struggled with low traction (19 and 140 views).",
+      "action": "Pivot broader family focus toward parents and romantic partners rather than extended sibling dynamics."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "नस्टैल्जिया और अकेलापन",
-    "hook_style": "Observation-based realization",
+    "emotion": "निराशा और समझ (Heartbreak & Mature Realization)",
+    "hook_style": "Direct observation about silent distance in long-term relationships",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A realization about how late-night chats with your partner slowly turn into silent scrolling next to each other in bed.",
-    "opening_direction": "Start with the simple everyday sight of two phones glowing in a dark room at 1 AM.",
-    "twist_direction": "The realization that you know everything happening on their phone screen, but you have no idea what's going on in their mind anymore.",
+    "concept": "A realization about how long-term relationships don't end with a massive fight, but rather when two people stop arguing and start agreeing just to finish the conversation.",
+    "opening_direction": "घर में जब बहस होना बंद हो जाए ना, तो समझ लेना रिश्ता कमजोर नहीं, थक गया है।",
+    "twist_direction": "जब कोई इंसान आपकी गलतियों पर गुस्सा करना छोड़ दे, समझो उसने आपको खोने का डर भी छोड़ दिया है।",
     "duration_seconds": 35,
-    "posting_window": "13:00 - 14:00 (Early Afternoon) or 19:00 - 20:00 (Evening)",
-    "reason": "Leverages the proven high-performing husband-wife relationship niche while tapping into 'रात के ख्याल' (night thoughts) and modern overthinking patterns."
+    "posting_window": "07:00 PM - 09:00 PM",
+    "reason": "Aligns directly with the top-performing relationship and maturity theme ('Shaadi Ke Baad Pyaar' and 'Har Baar Sorry Bolne Wala'), tapping into evening overthinking hours."
   },
-  "experiment": "Testing if shifting the husband-wife theme from external arguments to silent internal emotional distance improves retention and comments.",
-  "updated_at": "2026-12-29T21:26:35.830743+00:00",
+  "experiment": "Testing if shifting the husband-wife relationship angle toward a universal communication breakdown maintains the 1500+ view baseline established by top hits.",
+  "updated_at": "2026-12-30T02:03:43.948741+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-29T21:26:42.495059+00:00"
+  "generated_at": "2026-12-30T02:03:47.517745+00:00"
 }
