@@ -1,40 +1,45 @@
 {
-  "confidence": "75%",
+  "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "Analysis of the performance data reveals a massive outlier and clear winner in the husband-wife relationship dynamic (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1,770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1,680 views). Broad family dynamics (Maa, Papa, Call a loved one) perform moderately well (140-300 views), while heavy poetry/sad shayari and niche one-offs underperform significantly. The audience resonates deeply with relatable, ground-level marital and domestic relationship realities over abstract sadness.",
+  "overall_summary": "The data clearly shows that core relationship topics (specifically husband-wife dynamics and couple realities) massively outperform general family member tributes or abstract poetry/shayari. Videos focusing on marriage, communication, and emotional burdens in relationships ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?' and 'पत्नी की ये बात हर पति को समझनी चाहिए') garnered nearly 1,700+ views each, whereas poetry and niche family tributes struggled significantly.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relatable Dynamic",
-      "evidence": "Videos focusing on post-marriage realities and spousal understanding achieved the highest views on the channel (1,770 and 1,680 views).",
-      "action": "Double down on husband-wife psychological and emotional friction points to capture high engagement."
+      "pattern": "Husband-Wife Relationship & Marriage Realities",
+      "evidence": "Videos about marriage and spouse understanding achieved the highest views on the channel (1,770 and 1,680 views).",
+      "action": "Double down on husband-wife psychological micro-moments, unsaid expectations, and post-marriage realities."
     },
     {
-      "pattern": "Direct, Question-Based Hooks",
-      "evidence": "Titles framing a direct situational question about relationships ('Shaadi Ke Baad...', 'Har Baar Sorry Bolne Wala...') perform better than direct abstract poetry lines.",
-      "action": "Use conversational, thought-provoking questions that challenge common marital or relationship assumptions right in the title."
+      "pattern": "Direct, Question-Based Titles on Relatable Dilemmas",
+      "evidence": "Titles framing a common internal or marital question hook viewers much better than poetic or declarative titles.",
+      "action": "Use conversational, questioning hooks that address interpersonal friction or emotional fading."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Heavy Abstract Shayari/Poetry",
-      "evidence": "YdWh4cDOE64 ('जिस दिन सच लिखूंगा…') received only 25 views, showing a lack of immediate broad appeal compared to concrete situational storytelling.",
-      "action": "Avoid purely poetic or philosophical phrasing without grounding it in a recognizable everyday scenario."
+      "pattern": "Abstract or Heavy Poetry/Shayari",
+      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received very low views (25 views).",
+      "action": "Avoid overly dramatic, literary, or cryptic poetry hooks; ground the emotion in tangible, everyday domestic or romantic situations."
+    },
+    {
+      "pattern": "Generic Family Member Tributes without Conflict",
+      "evidence": "Sister emotional videos ('बहन सिर्फ घर की रौनक होती है') stalled around 19 to 140 views.",
+      "action": "Shift family or relationship content away from generalized praise toward specific behavioral observations and emotional tension."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "Nuanced understanding / Relatable marital guilt",
-    "hook_style": "Conversational observation about unsaid words in a long marriage",
+    "emotion": "नजरअंदाज, अहसास और पछतावा",
+    "hook_style": "Observation-based domestic micro-conflict",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A short look at how couples stop fighting and start staying silent, mistaking peace for happiness.",
-    "opening_direction": "Start with a quiet kitchen scene: the husband and wife eating dinner in absolute silence, scrolling phones.",
-    "twist_direction": "Reveal that they aren't angry at each other anymore; they've just stopped expecting the other to care about their day.",
-    "duration_seconds": 45,
-    "posting_window": "13:00 - 14:00 IST",
-    "reason": "Capitalizes on the proven husband-wife relationship high-performing pattern while exploring a deeper, highly relatable emotional pain point."
+    "concept": "A short piece on how a wife stops arguing not because she is happy, but because she has emotionally detached from expecting a change.",
+    "opening_direction": "शुरुआत इस बात से करें कि जब पत्नी गुस्सा करना बंद कर दे, तो समझो रिश्ता सुधर नहीं रहा, बल्कि खत्म हो रहा है।",
+    "twist_direction": "अंत में ये अहसास कराएं कि पति तब जाकर माफी मांगता है जब उसे आवाज नहीं, घर की खामोशियां चुभने लगती हैं।",
+    "duration_seconds": 35,
+    "posting_window": "13:00 - 14:00 (Based on top performing historical upload times)",
+    "reason": "Capitalizes on the proven high-performing husband-wife relationship niche while leveraging a relatable emotional twist about silence in marriage."
   },
-  "experiment": "Testing if shifting the husband-wife theme from external marital advice to internal emotional loneliness maintains the high view count of previous relationship hits.",
+  "experiment": "Testing emotional detachment and silence in marriage vs active arguments to see if quiet pain converts better than direct questions.",
   "updated_at": "2026-10-18T00:00:00.000000+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-31T15:36:26.593465+00:00"
+  "generated_at": "2026-12-31T22:04:09.162092+00:00"
 }
