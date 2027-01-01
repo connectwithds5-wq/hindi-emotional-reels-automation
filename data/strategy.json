@@ -1,45 +1,35 @@
 {
-  "confidence": "65%",
+  "confidence": "75%",
   "data_points": 14,
-  "overall_summary": "The data clearly shows that core relationship topics (specifically husband-wife dynamics and couple realities) massively outperform general family member tributes or abstract poetry/shayari. Videos focusing on marriage, communication, and emotional burdens in relationships ('Shaadi Ke Baad Pyaar Kahan Chala Gaya?' and 'पत्नी की ये बात हर पति को समझनी चाहिए') garnered nearly 1,700+ views each, whereas poetry and niche family tributes struggled significantly.",
+  "overall_summary": "The channel shows a clear preference for 'Husband-Wife' relationship dynamics, which significantly outperform generic motivational or family-member content. High-performing videos (1770 and 1680 views) focus on the unspoken emotional gaps in marriage, while generic 'shayari' or broad family topics struggle to gain traction.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship & Marriage Realities",
-      "evidence": "Videos about marriage and spouse understanding achieved the highest views on the channel (1,770 and 1,680 views).",
-      "action": "Double down on husband-wife psychological micro-moments, unsaid expectations, and post-marriage realities."
-    },
-    {
-      "pattern": "Direct, Question-Based Titles on Relatable Dilemmas",
-      "evidence": "Titles framing a common internal or marital question hook viewers much better than poetic or declarative titles.",
-      "action": "Use conversational, questioning hooks that address interpersonal friction or emotional fading."
+      "pattern": "Husband-Wife Relationship Dynamics",
+      "evidence": "Videos like 'Shaadi Ke Baad Pyaar Kahan Chala Gaya' and 'Patni ki ye baat...' received 10x more views than other content.",
+      "action": "Double down on marital emotional realities and unspoken expectations."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Abstract or Heavy Poetry/Shayari",
-      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received very low views (25 views).",
-      "action": "Avoid overly dramatic, literary, or cryptic poetry hooks; ground the emotion in tangible, everyday domestic or romantic situations."
-    },
-    {
-      "pattern": "Generic Family Member Tributes without Conflict",
-      "evidence": "Sister emotional videos ('बहन सिर्फ घर की रौनक होती है') stalled around 19 to 140 views.",
-      "action": "Shift family or relationship content away from generalized praise toward specific behavioral observations and emotional tension."
+      "pattern": "Generic Family/Shayari Content",
+      "evidence": "Videos about sisters or general sad shayari (e.g., 'Jis din sach likhunga') consistently underperform with <30 views.",
+      "action": "Shift focus away from generic family tributes and toward specific, high-tension relationship scenarios."
     }
   ],
   "next_video": {
-    "topic": "रिश्ते",
-    "emotion": "नजरअंदाज, अहसास और पछतावा",
-    "hook_style": "Observation-based domestic micro-conflict",
-    "story_structure": "simple -> relatable -> twist",
-    "concept": "A short piece on how a wife stops arguing not because she is happy, but because she has emotionally detached from expecting a change.",
-    "opening_direction": "शुरुआत इस बात से करें कि जब पत्नी गुस्सा करना बंद कर दे, तो समझो रिश्ता सुधर नहीं रहा, बल्कि खत्म हो रहा है।",
-    "twist_direction": "अंत में ये अहसास कराएं कि पति तब जाकर माफी मांगता है जब उसे आवाज नहीं, घर की खामोशियां चुभने लगती हैं।",
+    "topic": "रिश्ते (Husband-Wife)",
+    "emotion": "Melancholy/Reflection",
+    "hook_style": "Direct question about a common marital habit",
+    "story_structure": "Simple: A husband coming home late -> Relatable: The silence between the couple at dinner -> Twist: The realization that they are living together but not 'with' each other.",
+    "concept": "The silent dinner table: When 'How was your day?' becomes a formality.",
+    "opening_direction": "Start with the sound of a spoon hitting a plate in a quiet room, followed by a voiceover asking, 'Kya aapne kabhi notice kiya hai, ghar mein sabse zyada shor kahan hota hai? Sannate mein.'",
+    "twist_direction": "End with the thought that the distance between two people in the same room is the loudest silence of all.",
     "duration_seconds": 35,
-    "posting_window": "13:00 - 14:00 (Based on top performing historical upload times)",
-    "reason": "Capitalizes on the proven high-performing husband-wife relationship niche while leveraging a relatable emotional twist about silence in marriage."
+    "posting_window": "07:00 AM - 08:00 AM IST",
+    "reason": "Matches the peak performance window of the channel's most successful relationship-based videos."
   },
-  "experiment": "Testing emotional detachment and silence in marriage vs active arguments to see if quiet pain converts better than direct questions.",
-  "updated_at": "2026-10-18T00:00:00.000000+00:00",
-  "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-31T22:04:09.162092+00:00"
+  "experiment": "Testing a 'visual-first' narrative (using ambient sound) instead of text-heavy shayari to see if it increases retention.",
+  "updated_at": "2027-01-01T03:00:43.890430+00:00",
+  "model_used": "gemini-3.1-flash-lite",
+  "generated_at": "2027-01-01T03:00:45.894128+00:00"
 }
