@@ -1,45 +1,45 @@
 {
   "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "Analysis of historical performance reveals that relationship dynamics, specifically husband-wife complexities, significantly outperform other emotional angles (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1,770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1,680 views). General family bonds and generic sad shayari have lower relative engagement, indicating a preference for grounded, modern relationship dilemmas over broad emotional statements.",
+  "overall_summary": "Analysis of historical performance indicates that deep relationship dynamics, specifically husband-wife bonding and marital realizations, significantly outperform general family or generic sad poetry formats. Content focusing on domestic realities and mature relationship insights drives the highest view counts and engagement.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Dilemmas",
-      "evidence": "Videos focusing on post-marriage realities and spousal understanding achieved the highest view counts (1,770 and 1,680 views).",
-      "action": "Prioritize narrative concepts centered on modern couple dynamics, compromises, and unsaid expectations."
+      "pattern": "Husband-Wife Relationship Insights",
+      "evidence": "'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,680 views) achieved peak viewership compared to all other topics.",
+      "action": "Produce more narrative-driven shorts focused on modern marital realities, unspoken compromises, and evolving love after marriage."
     },
     {
-      "pattern": "Direct Question Hooks",
-      "evidence": "Titles framed as a direct question about daily relationship realities generate higher curiosity and clicks.",
-      "action": "Use conversational, inquisitive titles that provoke instant self-reflection."
+      "pattern": "Relatable Daily Emotional Check-ins",
+      "evidence": "Videos like 'माँ जब पूछती है' (287 views) and 'आज किसी अपने को Call कर लेना' (288 views) showed steady baseline performance above standard poetry.",
+      "action": "Use specific, everyday domestic moments as hooks rather than abstract philosophical statements."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Sad Shayari & Heavy Poetic Phrasing",
-      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' gained only 25 views.",
-      "action": "Avoid overly dramatic, literary poetry; stick to conversational, everyday observations."
+      "pattern": "Heavy Sad Poetry / Generic Shayari",
+      "evidence": "'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' received only 25 views.",
+      "action": "Avoid overly dramatic, cynical, or poetic phrasing in titles and hooks; lean into grounded emotional truth instead."
     },
     {
-      "pattern": "Niche Family Member Spotlights",
-      "evidence": "Individual spotlights on siblings (e.g., sisters) underperformed heavily compared to core relationship content.",
-      "action": "De-emphasize standalone sibling content and redirect effort toward universal relationship friction."
+      "pattern": "Low-Impact Family Tropes without Tension",
+      "evidence": "Initial sister emotional shorts like 'बहन सिर्फ घर की रौनक होती है' received minimal traction (19 views) compared to marital dynamics.",
+      "action": "Shift family-oriented content away from flat praise toward specific relatable tensions or sacrifices."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "अधूरी मोहब्बत",
-    "hook_style": "conversational realization",
+    "emotion": "nostalgia mixed with realization",
+    "hook_style": "observational reality about silent changes in long-term relationships",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A realization about how the person who used to text first every morning now only watches your status silently.",
-    "opening_direction": "Subah uthte hi sabse pehle phone check karne ki aadat ab badal gayi hai.",
-    "twist_direction": "Ab bas ek khamosh notification ka intezaar rehta hai jo kabhi nahi aayegi.",
+    "concept": "A short about how couples stop fighting after a few years of marriage, not because everything is fixed, but because they have stopped expecting things to change.",
+    "opening_direction": "Start with the silence in a living room at night where a husband and wife scroll on their phones without speaking a word.",
+    "twist_direction": "Reveal that the silence isn't a sign of anger anymore; it's the quiet acceptance that they know each other's next sentence before it's even spoken.",
     "duration_seconds": 35,
-    "posting_window": "01:00 PM - 02:00 PM",
-    "reason": "Capitalizes on the proven high-performing relationship/emotional engagement theme while testing a subtle personal longing hook rather than heavy poetry."
+    "posting_window": "13:00 - 14:00 IST",
+    "reason": "Capitalizes on the proven high-performing 'husband-wife relationship' cluster while testing a slightly more mature, bittersweet emotional tone."
   },
-  "experiment": "Testing if personal longing and silent observation hooks can match the high view counts achieved by husband-wife relationship dilemmas.",
-  "updated_at": "2027-01-02T01:26:46.064542+00:00",
+  "experiment": "Testing if shifting from marital conflict/questions to mature marital acceptance retains the high view counts seen in the husband-wife content cluster.",
+  "updated_at": "2027-01-02T08:11:20.619996+00:00",
   "model_used": "gemini-3.5-flash-lite",
-  "generated_at": "2027-01-02T01:26:48.300398+00:00"
+  "generated_at": "2027-01-02T08:11:23.027289+00:00"
 }
