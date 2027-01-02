@@ -1,35 +1,45 @@
 {
-  "confidence": "70%",
+  "confidence": "65%",
   "data_points": 14,
-  "overall_summary": "Husband-wife/marriage relationship dynamics clearly outperform all other topics (1,680–1,770 views vs. <400 views for generic shayari or sibling content). Audiences engage heavily with core domestic emotional realities.",
+  "overall_summary": "Analysis of historical performance reveals that relationship dynamics, specifically husband-wife complexities, significantly outperform other emotional angles (e.g., 'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' with 1,770 views and 'पत्नी की ये बात हर पति को समझनी चाहिए' with 1,680 views). General family bonds and generic sad shayari have lower relative engagement, indicating a preference for grounded, modern relationship dilemmas over broad emotional statements.",
   "winning_patterns": [
     {
-      "pattern": "Husband-Wife Relationship Insights",
-      "evidence": "'Shaadi Ke Baad Pyaar Kahan Chala Gaya?' (1,770 views, 61 likes) and 'पत्नी की ये बात हर पति को समझनी चाहिए' (1,680 views, 50 likes) generated 10x higher view counts than any generic emotional content.",
-      "action": "Focus on subtle, unsaid dynamics in marriage and long-term relationships, targeting relatable everyday situations."
+      "pattern": "Husband-Wife Relationship Dilemmas",
+      "evidence": "Videos focusing on post-marriage realities and spousal understanding achieved the highest view counts (1,770 and 1,680 views).",
+      "action": "Prioritize narrative concepts centered on modern couple dynamics, compromises, and unsaid expectations."
+    },
+    {
+      "pattern": "Direct Question Hooks",
+      "evidence": "Titles framed as a direct question about daily relationship realities generate higher curiosity and clicks.",
+      "action": "Use conversational, inquisitive titles that provoke instant self-reflection."
     }
   ],
   "weak_patterns": [
     {
-      "pattern": "Generic Sibling / Abstract Shayari",
-      "evidence": "'बहन सिर्फ घर की रौनक होती है' (19 views & 140 views) and 'जिस दिन सच लिखूंगा…' (25 views) performed poorly.",
-      "action": "Avoid abstract poetic shayari and cliché family tributes without a specific relatable storytelling arc."
+      "pattern": "Generic Sad Shayari & Heavy Poetic Phrasing",
+      "evidence": "Videos like 'जिस दिन सच लिखूंगा… रिश्तों को षड्यंत्र लिखूंगा' gained only 25 views.",
+      "action": "Avoid overly dramatic, literary poetry; stick to conversational, everyday observations."
+    },
+    {
+      "pattern": "Niche Family Member Spotlights",
+      "evidence": "Individual spotlights on siblings (e.g., sisters) underperformed heavily compared to core relationship content.",
+      "action": "De-emphasize standalone sibling content and redirect effort toward universal relationship friction."
     }
   ],
   "next_video": {
     "topic": "रिश्ते",
-    "emotion": "Bittersweet / Empathy",
-    "hook_style": "Observation of daily routine shift",
+    "emotion": "अधूरी मोहब्बत",
+    "hook_style": "conversational realization",
     "story_structure": "simple -> relatable -> twist",
-    "concept": "A husband notices his wife sleeping early without asking about his day, realizing how small neglected moments quietly drain emotional intimacy.",
-    "opening_direction": "Start with a quiet room scene: 'आज फिर उसने तुमसे ये नहीं पूछा कि ऑफिस में दिन कैसा रहा...'",
-    "twist_direction": "Reveal that she didn't stop caring out of anger, but because she got tired of waiting for him to ask about her day first.",
-    "duration_seconds": 25,
-    "posting_window": "07:00 AM - 08:30 AM IST (morning slot showed consistency across top performers) or 01:00 PM - 02:00 PM IST",
-    "reason": "Doubles down on the proven Husband-Wife emotional vertical while adding a soft self-reflection twist that encourages shares between couples."
+    "concept": "A realization about how the person who used to text first every morning now only watches your status silently.",
+    "opening_direction": "Subah uthte hi sabse pehle phone check karne ki aadat ab badal gayi hai.",
+    "twist_direction": "Ab bas ek khamosh notification ka intezaar rehta hai jo kabhi nahi aayegi.",
+    "duration_seconds": 35,
+    "posting_window": "01:00 PM - 02:00 PM",
+    "reason": "Capitalizes on the proven high-performing relationship/emotional engagement theme while testing a subtle personal longing hook rather than heavy poetry."
   },
-  "experiment": "Testing an empathy-shift perspective inside marriage dynamics (shifting fault from 'she changed' to mutual quiet neglect) to drive higher comment engagement.",
-  "updated_at": "2027-01-01T20:14:56.361253+00:00",
-  "model_used": "gemini-3.6-flash",
-  "generated_at": "2027-01-01T20:15:10.525552+00:00"
+  "experiment": "Testing if personal longing and silent observation hooks can match the high view counts achieved by husband-wife relationship dilemmas.",
+  "updated_at": "2027-01-02T01:26:46.064542+00:00",
+  "model_used": "gemini-3.5-flash-lite",
+  "generated_at": "2027-01-02T01:26:48.300398+00:00"
 }
